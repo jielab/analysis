@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>首次诊断日期核对</title>
+<style>
+:root{color-scheme:light;--ink:#172f36;--muted:#52676a;--border:#cbdad8;--teal:#146a64}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f5;color:var(--ink);font:15px/1.65 "Source Sans 3","Microsoft YaHei",system-ui,sans-serif}
+main,header>div,nav>div{max-width:1120px;margin:auto;padding:0 22px}header{background:#163538;color:white;padding:26px 0 20px}h1{font-size:clamp(25px,4vw,39px);margin:0}
+header a{color:#ccf3e8}h2{font-size:23px;margin:0 0 5px}h3{font-size:17px}p{margin:5px 0 13px}nav{background:white;border-bottom:1px solid var(--border)}
+nav>div{display:flex;gap:20px;flex-wrap:wrap;padding-block:10px}a{color:#11665e}section{margin:20px 0;padding:clamp(16px,3vw,28px);background:white;border:1px solid var(--border);border-radius:13px}
+.controls{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:12px 0}button{border:1px solid #91aba8;background:#f0f6f4;color:#174a46;padding:5px 12px;border-radius:5px;cursor:pointer;font:inherit}
+select{font:inherit;padding:4px;border:1px solid #91aba8;border-radius:4px;color:var(--ink);background:white}
+.muted,small{color:var(--muted)}.scroll{overflow:auto}table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;margin:10px 0}th,td{text-align:right;padding:6px 9px;border-bottom:1px solid #dbe4e1;white-space:nowrap}th{font-weight:650;background:#f3f7f5}th:first-child,td:first-child{text-align:left}
+.matrix small{display:block}.matrix td{min-width:72px}.diag{background:#e4f1eb}.change{background:#fae9da}.empty{color:#758984}
+details{margin:12px 0}summary{cursor:pointer;font-weight:600}.result{padding:12px 16px;border-left:3px solid var(--teal);background:#edf5f2}
+[hidden]{display:none!important}@media(max-width:600px){main{padding:0 10px}.scroll{max-width:100%}section{margin:12px 0}nav>div{gap:12px}}
+</style></head><body>
+<header><div><h1 id="title"></h1><a id="course">查看 AOD 病程、分群及全部日期来源 →</a></div></header>
+<nav><div><a href="#agreement">日期重叠与偏移</a><a href="#outcomes">终点归类</a><a href="#sources">差异来源</a><a href="#definitions">定义与输入</a></div></nav>
+<main>
+<section id="agreement"><h2>ANY 与 REF 的首次日期</h2>
+<div class="controls"><label>观察范围 <select id="scope"><option value="audit">AOD 证据人群 · 日期审计窗</option></select></label></div>
+<p id="scope-note" class="muted"></p><div id="date-pair"></div></section>
+<section id="outcomes"><h2>换一种日期，会改变谁被计为新发病例？</h2>
+<div id="presets" class="controls"></div>
+<div id="outcome-controls" class="controls"><label>行定义 <select id="dx-a"></select></label><label>列定义 <select id="dx-b"></select></label>
+<label><input id="off-diagonal" type="checkbox"> 只看归类不同的人</label></div>
+<div id="transition"></div><details id="counts-box"><summary>各定义的全队列计数、基线同日及删失后日期</summary><div id="counts"></div></details></section>
+<section id="sources"><h2>哪些来源伴随日期差异？</h2>
+<div id="srd-result"></div><h3>个人随访窗内的来源组合</h3><p>在全队列的个人随访窗内，按差值查看 ANY 最早记录的来源与 REF 配套字段的来源编码。并列最早来源保留在同一组合中。</p>
+<div id="source-controls" class="controls"><label>选择差值组 <select id="source-group"></select></label></div><div id="source-table"></div>
+<details id="legacy-measures"><summary>随访窗内的配对统计与来源汇总</summary><div id="measures"></div></details>
+<details id="first-sources"><summary>ANY 的最早来源分布</summary><div id="first-sources-table"></div></details>
+<details id="year-evidence"><summary>一年排除窗的全部来源组合</summary><div id="evidence"></div></details></section>
+<section id="definitions"><h2>定义与输入</h2>
+<p><b>ANY</b> 取官方映射下 ICD-10、ICD-9、GP Read v2 / CTV3、自报疾病和死因登记中最早的有效日期。手术记录用作病史线索。<b>REF</b> 取该表型配置的 UKB First Occurrences 字段中最早的有效日期。</p>
+<p id="reference"></p><details id="input-box"><summary>输入数据与映射版本</summary><div id="inputs"></div></details>
+<p><a href="https://biobank.ndph.ox.ac.uk/ukb/label.cgi?id=1712">UK Biobank · First occurrences</a></p></section>
+</main>
+<style>
+.dp{--sea:#116b67;--rust:#a45135;--slate:#536779;color:#183238}
+.dp p{margin:.55rem 0 1rem}.dp small,.dp .note{color:#52656d}
+.dp .numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:12px 0}
+.dp .numbers>div{background:#f0f5f3;border-radius:8px;padding:11px 14px}
+.dp .numbers strong,.dp .numbers small{display:block}.dp .numbers strong{font-size:1.55rem;font-variant-numeric:tabular-nums}
+.dp .controls{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:14px 0 8px}
+.dp .bars{display:grid;gap:5px}.dp .bin{display:grid;grid-template-columns:minmax(9em,1.2fr) 2fr minmax(5em,.6fr);gap:10px;align-items:center;font-size:.89rem}
+.dp .rail{height:.7em;background:#eff3f1;border-radius:3px;overflow:hidden}.dp .fill{display:block;height:100%}
+.dp .bin output{text-align:right;font-variant-numeric:tabular-nums}.dp select,.dp input{font:inherit}.dp h3{margin-top:1.3rem}
+</style>
+<script>
+function showDatePair(container, pair, a, b, scope, cutoff) {
+    const esc = value => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    const num = value => value == null ? "—" : Number(value).toLocaleString("en-US");
+    const pct = (n, d) => d ? (100*n/d).toFixed(2)+"%" : "—";
+    const box = (title, value, detail) => '<div><small>'+esc(title)+'</small><strong>'+esc(value)+'</strong><small>'+esc(detail)+'</small></div>';
+    container.className = "dp";
+    if (!pair) {
+        container.textContent = "请选择两个不同的日期来源。";
+        return;
+    }
+    const reverse = pair.a !== a;
+    const paired = pair.both;
+    const onlyA = reverse ? pair.b_only : pair.a_only, onlyB = reverse ? pair.a_only : pair.b_only;
+    const union = paired + onlyA + onlyB;
+    const hist = pair.histogram.map(row => row.n);
+    if (reverse) hist.reverse();
+    const beforeA = reverse ? pair.b_earlier : pair.a_earlier;
+    const beforeB = reverse ? pair.a_earlier : pair.b_earlier;
+    const base = pair.baseline;
+    const preA = reverse ? base.b_pre_a_post : base.a_pre_b_post;
+    const preB = reverse ? base.a_pre_b_post : base.b_pre_a_post;
+    const days = pair.days && pair.days.map(([d,n]) => [reverse ? -d : d,n]);
+    const cardinal = ["≤ −3,653","−3,652 至 −366","−365 至 −31","−30 至 −1","0","+1 至 +30","+31 至 +365","+366 至 +3,652","≥ +3,653"];
+    const options = (days ? [0,1,3,7,14,30,90,365] : [0,30,365]).map(k =>
+        '<option value="'+k+'"'+(k===30 ? " selected" : "")+'>'+ (k ? "±"+k+" 天" : "同日")+'</option>').join("");
+    let resolutionNote = "本次汇总保留了分段计数，可核对同日、±30 天和 ±365 天。";
+    if (days) {
+        const nonzero = days.filter(([d,n])=>d!==0 && n>0);
+        const peak = nonzero.reduce((max,[d,n])=>Math.max(max,n),0);
+        const modes = nonzero.filter(([d,n])=>n===peak).map(([d])=>(d>0?"+":"")+d);
+        resolutionNote = modes.length ? "不同日者中最常见的 Δ 为 "+modes.slice(0,5).join("、")+
+            (modes.length>5?" 等 "+modes.length+" 个并列值":"")+" 天，每个差值有 "+num(peak)+" 人（"+pct(peak,paired-pair.same_day)+"）。" : "共同有日期者中没有不同日的记录。";
+        if (!paired) resolutionNote = "两方均有日期的人数为零。";
+    }
+    container.innerHTML = '<p class="note">'+esc(scope)+' · '+num(union+pair.neither)+' 人'+(cutoff ? ' · 截至 '+esc(cutoff) : '')+'</p>'+
+        '<div class="numbers">'+box("共同有日期 / 至少一方有日期",pct(paired,union),num(paired)+" / "+num(union))+
+        box("同日 / 共同有日期",pct(pair.same_day,paired),num(pair.same_day)+" / "+num(paired))+
+        box("仅 "+a+" 有日期",num(onlyA),a+" 总计 "+num(paired+onlyA))+
+        box("仅 "+b+" 有日期",num(onlyB),b+" 总计 "+num(paired+onlyB))+'</div>'+
+        '<p>双方均无日期 '+num(pair.neither)+' 人，不计入上述两项比例。</p>'+
+        '<h3>首次日期相差多少天？</h3><div class="controls"><label>允许误差 <select data-tol>'+options+'</select></label><strong data-agree aria-live="polite"></strong></div>'+
+        '<p>Δ = '+esc(a)+' − '+esc(b)+'（天）。负值表示 '+esc(a)+' 较早（'+num(beforeA)+' 人），正值表示 '+esc(b)+' 较早（'+num(beforeB)+' 人）。</p>'+
+        '<p class="note">'+esc(resolutionNote)+'</p>'+
+        '<div class="controls"><label><input type="checkbox" data-nonzero checked> 只看不同日</label>'+
+        (days ? '<label>分辨率 <select data-detail><option value="bins">全部差值分段</option><option value="days">−30 至 +30 天逐日</option></select></label>' : '')+
+        '</div><div class="bars" data-bars></div>'+
+        '<p class="note">每行右侧为人数，条宽相对于当前显示的最大人数。</p>'+
+        '<h3>跨越招募基线</h3><p>'+esc(a)+' 在基线当日或之前、'+esc(b)+' 在基线后：<b>'+num(preA)+'</b> 人。反方向：<b>'+num(preB)+'</b> 人。合计 <b>'+num(preA+preB)+' / '+num(base.both_baseline)+'</b>（'+pct(preA+preB,base.both_baseline)+'，分母为两种日期及基线均可用者）。</p>';
+    const get = selector => container.querySelector(selector);
+    function draw() {
+        const k = Number(get("[data-tol]").value);
+        const matched = days ? days.reduce((n,[d,c]) => n+(Math.abs(d)<=k ? c : 0),0)
+            : k===0 ? hist[4] : k===30 ? hist.slice(3,6).reduce((a,b)=>a+b,0) : hist.slice(2,7).reduce((a,b)=>a+b,0);
+        get("[data-agree]").textContent = num(matched)+" / "+num(paired)+"（"+pct(matched,paired)+"）";
+        let rows = hist.map((n,i) => [cardinal[i],n,Math.sign(i-4)]);
+        if (days && get("[data-detail]").value==="days") {
+            const freq = new Map(days);
+            rows = Array.from({length:61}, (_,i) => [String(i-30),freq.get(i-30)||0,Math.sign(i-30)]);
+        }
+        if (get("[data-nonzero]").checked) rows=rows.filter(([,n,sign])=>sign!==0 && n>0);
+        const max = Math.max(1,...rows.map(row=>row[1]));
+        get("[data-bars]").innerHTML = rows.map(([label,n,sign])=>'<div class="bin"><span>'+esc(label)+' 天</span>'+
+            '<span class="rail"><i class="fill" style="width:'+100*n/max+'%;background:var('+ (sign<0?"--sea":sign>0?"--rust":"--slate") +')"></i></span><output>'+num(n)+'</output></div>').join("") ||
+            '<p class="note">此范围内没有符合筛选条件的日期对。</p>';
+    }
+    container.onchange = draw;
+    draw();
+}
+</script>
+
+<script id="date-data" type="application/json">{"trait":"cvd_hfail","demo":false,"settings":{"date_follow_end":"2023-04-01","audit_as_of":"2026-12-02","feature_cutoff":"2023-04-01","trajectory_source":"hospital","window_days":730,"feature_mode":"history","episode_gap_days":30},"reference":{"input_mode":"raw","expected_fields":["p131354"],"missing_fields":[],"completeness":"complete","notes":[]},"srd":{"srd_total":472,"any_equal":363,"ref_equal":9,"short":354,"method":{"field":"p20008","input":"/work/sph-huangj/phe/ygb/rap/srd.year.tab.gz","method":"interpolated decimal year; floor fractional actual calendar-year days","precision":"approximate","year_cap":2026,"administrative_end":"2023-04-01"},"any_calendar":{"N":23235,"before":22869,"trials":[{"day":15,"gained":0,"lost":9,"undated":0},{"day":1,"gained":354,"lost":0,"undated":0}]},"short_at_srd":354,"ref_sources":[{"code":"51","N":195},{"code":"50","N":159}],"ref_source_known":354,"calendar":{"N":363,"before":9,"trials":[{"day":15,"gained":0,"lost":9},{"day":1,"gained":354,"lost":0}]}},"audit":{"a":"any","b":"ref","days":[[-9014,1],[-6984,1],[-6438,1],[-3115,1],[-2362,1],[-1852,1],[-1148,1],[-492,1],[-433,1],[-55,1],[-5,1],[0,22869],[1,288],[5,6],[6,4],[7,7],[12,9],[13,7],[14,5],[18,3],[19,9],[24,7],[25,1],[26,8],[192,1]],"both":23235,"same_day":22869,"same_day_pct":98.42479019,"within_30d_pct":99.95265763,"within_365d_pct":99.96126533,"a_only":8,"b_only":3,"neither":331,"median_days":0.0,"a_earlier":11,"b_earlier":355,"histogram":[{"label":"≤−10年","n":3},{"label":"−10至−1年","n":6},{"label":"−1年至−31天","n":1},{"label":"−30至−1天","n":1},{"label":"同日","n":22869},{"label":"1至30天","n":354},{"label":"31天至1年","n":1},{"label":"1至10年","n":0},{"label":"\u003e10年","n":0}],"baseline":{"both_baseline":23235,"n_discordant":5,"a_pre_b_post":3,"b_pre_a_post":2}},"counts":[{"trait":"cvd_hfail","dx":"icd","cohort_N":502353,"after_censor":4,"same_day":0,"control":480551,"incident":19142,"prevalent":2243,"excluded_year1":0,"uncertain":0,"invalid_followup":417,"unavailable":0,"short_followup":0},{"trait":"cvd_hfail","dx":"ref","cohort_N":502353,"after_censor":501,"same_day":0,"control":479194,"incident":19999,"prevalent":2743,"excluded_year1":0,"uncertain":0,"invalid_followup":417,"unavailable":0,"short_followup":0},{"trait":"cvd_hfail","dx":"any","cohort_N":502353,"after_censor":501,"same_day":0,"control":479184,"incident":19995,"prevalent":2752,"excluded_year1":0,"uncertain":5,"invalid_followup":417,"unavailable":0,"short_followup":0},{"trait":"cvd_hfail","dx":"excl.icd.b+1","cohort_N":502353,"after_censor":4,"same_day":0,"control":480551,"incident":18718,"prevalent":2243,"excluded_year1":424,"uncertain":0,"invalid_followup":417,"unavailable":0,"short_followup":0},{"trait":"cvd_hfail","dx":"excl.ref.b+1","cohort_N":502353,"after_censor":501,"same_day":0,"control":479194,"incident":19527,"prevalent":2743,"excluded_year1":472,"uncertain":0,"invalid_followup":417,"unavailable":0,"short_followup":0},{"trait":"cvd_hfail","dx":"excl.any.b+1","cohort_N":502353,"after_censor":501,"same_day":0,"control":478222,"incident":19514,"prevalent":2752,"excluded_year1":474,"uncertain":12,"invalid_followup":417,"unavailable":0,"short_followup":962}],"cross":[{"trait":"cvd_hfail","dx_a":"icd","dx_b":"any","state_a":"control","state_b":"control","N":479108},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"any","state_a":"control","state_b":"incident","N":1188},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"any","state_a":"control","state_b":"prevalent","N":250},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"any","state_a":"control","state_b":"uncertain","N":5},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"any","state_a":"incident","state_b":"control","N":66},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"any","state_a":"incident","state_b":"incident","N":18803},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"any","state_a":"incident","state_b":"prevalent","N":273},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"any","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"any","state_a":"prevalent","state_b":"control","N":10},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"any","state_a":"prevalent","state_b":"incident","N":4},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"any","state_a":"prevalent","state_b":"prevalent","N":2229},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"ref","state_a":"control","state_b":"control","N":479118},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"ref","state_a":"control","state_b":"incident","N":1190},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"ref","state_a":"control","state_b":"prevalent","N":243},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"ref","state_a":"incident","state_b":"control","N":66},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"ref","state_a":"incident","state_b":"incident","N":18805},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"ref","state_a":"incident","state_b":"prevalent","N":271},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"ref","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"ref","state_a":"prevalent","state_b":"control","N":10},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"ref","state_a":"prevalent","state_b":"incident","N":4},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"ref","state_a":"prevalent","state_b":"prevalent","N":2229},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.icd.b+1","state_a":"control","state_b":"control","N":480551},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.icd.b+1","state_a":"incident","state_b":"excluded_year1","N":424},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.icd.b+1","state_a":"incident","state_b":"incident","N":18718},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.icd.b+1","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.icd.b+1","state_a":"prevalent","state_b":"prevalent","N":2243},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"control","state_b":"control","N":479118},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"control","state_b":"excluded_year1","N":38},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"control","state_b":"incident","N":1152},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"control","state_b":"prevalent","N":243},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"control","N":66},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"excluded_year1","N":433},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"incident","N":18372},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"prevalent","N":271},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"prevalent","state_b":"control","N":10},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"prevalent","state_b":"excluded_year1","N":1},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"prevalent","state_b":"incident","N":3},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.ref.b+1","state_a":"prevalent","state_b":"prevalent","N":2229},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"control","state_b":"control","N":478146},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"control","state_b":"excluded_year1","N":39},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"control","state_b":"incident","N":1149},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"control","state_b":"prevalent","N":250},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"control","state_b":"short_followup","N":962},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"control","state_b":"uncertain","N":5},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"incident","state_b":"control","N":66},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"incident","state_b":"excluded_year1","N":434},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"incident","state_b":"incident","N":18362},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"incident","state_b":"prevalent","N":273},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"incident","state_b":"uncertain","N":7},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"control","N":10},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"excluded_year1","N":1},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"incident","N":3},{"trait":"cvd_hfail","dx_a":"icd","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"prevalent","N":2229},{"trait":"cvd_hfail","dx_a":"any","dx_b":"ref","state_a":"control","state_b":"control","N":479181},{"trait":"cvd_hfail","dx_a":"any","dx_b":"ref","state_a":"control","state_b":"incident","N":3},{"trait":"cvd_hfail","dx_a":"any","dx_b":"ref","state_a":"incident","state_b":"incident","N":19993},{"trait":"cvd_hfail","dx_a":"any","dx_b":"ref","state_a":"incident","state_b":"prevalent","N":2},{"trait":"cvd_hfail","dx_a":"any","dx_b":"ref","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"any","dx_b":"ref","state_a":"prevalent","state_b":"control","N":8},{"trait":"cvd_hfail","dx_a":"any","dx_b":"ref","state_a":"prevalent","state_b":"incident","N":3},{"trait":"cvd_hfail","dx_a":"any","dx_b":"ref","state_a":"prevalent","state_b":"prevalent","N":2741},{"trait":"cvd_hfail","dx_a":"any","dx_b":"ref","state_a":"uncertain","state_b":"control","N":5},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"control","state_b":"control","N":479108},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"control","state_b":"excluded_year1","N":2},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"control","state_b":"incident","N":64},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"control","state_b":"prevalent","N":10},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"incident","state_b":"control","N":1188},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"incident","state_b":"excluded_year1","N":398},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"incident","state_b":"incident","N":18405},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"incident","state_b":"prevalent","N":4},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"prevalent","state_b":"control","N":250},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"prevalent","state_b":"excluded_year1","N":24},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"prevalent","state_b":"incident","N":249},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"prevalent","state_b":"prevalent","N":2229},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.icd.b+1","state_a":"uncertain","state_b":"control","N":5},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.ref.b+1","state_a":"control","state_b":"control","N":479181},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.ref.b+1","state_a":"control","state_b":"incident","N":3},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"excluded_year1","N":472},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"incident","N":19521},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"prevalent","N":2},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.ref.b+1","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.ref.b+1","state_a":"prevalent","state_b":"control","N":8},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.ref.b+1","state_a":"prevalent","state_b":"incident","N":3},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.ref.b+1","state_a":"prevalent","state_b":"prevalent","N":2741},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.ref.b+1","state_a":"uncertain","state_b":"control","N":5},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.any.b+1","state_a":"control","state_b":"control","N":478222},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.any.b+1","state_a":"control","state_b":"short_followup","N":962},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.any.b+1","state_a":"incident","state_b":"excluded_year1","N":474},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.any.b+1","state_a":"incident","state_b":"incident","N":19514},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.any.b+1","state_a":"incident","state_b":"uncertain","N":7},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.any.b+1","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"prevalent","N":2752},{"trait":"cvd_hfail","dx_a":"any","dx_b":"excl.any.b+1","state_a":"uncertain","state_b":"uncertain","N":5},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"control","state_b":"control","N":479118},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"control","state_b":"excluded_year1","N":2},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"control","state_b":"incident","N":64},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"control","state_b":"prevalent","N":10},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"incident","state_b":"control","N":1190},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"incident","state_b":"excluded_year1","N":398},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"incident","state_b":"incident","N":18407},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"incident","state_b":"prevalent","N":4},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"prevalent","state_b":"control","N":243},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"prevalent","state_b":"excluded_year1","N":24},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"prevalent","state_b":"incident","N":247},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.icd.b+1","state_a":"prevalent","state_b":"prevalent","N":2229},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.ref.b+1","state_a":"control","state_b":"control","N":479194},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"excluded_year1","N":472},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"incident","N":19527},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.ref.b+1","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.ref.b+1","state_a":"prevalent","state_b":"prevalent","N":2743},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.any.b+1","state_a":"control","state_b":"control","N":478219},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.any.b+1","state_a":"control","state_b":"prevalent","N":8},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.any.b+1","state_a":"control","state_b":"short_followup","N":962},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.any.b+1","state_a":"control","state_b":"uncertain","N":5},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.any.b+1","state_a":"incident","state_b":"control","N":3},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.any.b+1","state_a":"incident","state_b":"excluded_year1","N":472},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.any.b+1","state_a":"incident","state_b":"incident","N":19514},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.any.b+1","state_a":"incident","state_b":"prevalent","N":3},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.any.b+1","state_a":"incident","state_b":"uncertain","N":7},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.any.b+1","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"excluded_year1","N":2},{"trait":"cvd_hfail","dx_a":"ref","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"prevalent","N":2741},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"control","state_b":"control","N":479118},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"control","state_b":"excluded_year1","N":38},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"control","state_b":"incident","N":1152},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"control","state_b":"prevalent","N":243},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"excluded_year1","state_b":"control","N":2},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"excluded_year1","state_b":"excluded_year1","N":398},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"excluded_year1","state_b":"prevalent","N":24},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"control","N":64},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"excluded_year1","N":35},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"incident","N":18372},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"incident","state_b":"prevalent","N":247},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"prevalent","state_b":"control","N":10},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"prevalent","state_b":"excluded_year1","N":1},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"prevalent","state_b":"incident","N":3},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.ref.b+1","state_a":"prevalent","state_b":"prevalent","N":2229},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"control","state_b":"control","N":478146},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"control","state_b":"excluded_year1","N":39},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"control","state_b":"incident","N":1149},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"control","state_b":"prevalent","N":250},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"control","state_b":"short_followup","N":962},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"control","state_b":"uncertain","N":5},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"excluded_year1","state_b":"control","N":2},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"excluded_year1","state_b":"excluded_year1","N":398},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"excluded_year1","state_b":"prevalent","N":24},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"incident","state_b":"control","N":64},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"incident","state_b":"excluded_year1","N":36},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"incident","state_b":"incident","N":18362},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"incident","state_b":"prevalent","N":249},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"incident","state_b":"uncertain","N":7},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"control","N":10},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"excluded_year1","N":1},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"incident","N":3},{"trait":"cvd_hfail","dx_a":"excl.icd.b+1","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"prevalent","N":2229},{"trait":"cvd_hfail","dx_a":"excl.ref.b+1","dx_b":"excl.any.b+1","state_a":"control","state_b":"control","N":478219},{"trait":"cvd_hfail","dx_a":"excl.ref.b+1","dx_b":"excl.any.b+1","state_a":"control","state_b":"prevalent","N":8},{"trait":"cvd_hfail","dx_a":"excl.ref.b+1","dx_b":"excl.any.b+1","state_a":"control","state_b":"short_followup","N":962},{"trait":"cvd_hfail","dx_a":"excl.ref.b+1","dx_b":"excl.any.b+1","state_a":"control","state_b":"uncertain","N":5},{"trait":"cvd_hfail","dx_a":"excl.ref.b+1","dx_b":"excl.any.b+1","state_a":"excluded_year1","state_b":"excluded_year1","N":472},{"trait":"cvd_hfail","dx_a":"excl.ref.b+1","dx_b":"excl.any.b+1","state_a":"incident","state_b":"control","N":3},{"trait":"cvd_hfail","dx_a":"excl.ref.b+1","dx_b":"excl.any.b+1","state_a":"incident","state_b":"incident","N":19514},{"trait":"cvd_hfail","dx_a":"excl.ref.b+1","dx_b":"excl.any.b+1","state_a":"incident","state_b":"prevalent","N":3},{"trait":"cvd_hfail","dx_a":"excl.ref.b+1","dx_b":"excl.any.b+1","state_a":"incident","state_b":"uncertain","N":7},{"trait":"cvd_hfail","dx_a":"excl.ref.b+1","dx_b":"excl.any.b+1","state_a":"invalid_followup","state_b":"invalid_followup","N":417},{"trait":"cvd_hfail","dx_a":"excl.ref.b+1","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"excluded_year1","N":2},{"trait":"cvd_hfail","dx_a":"excl.ref.b+1","dx_b":"excl.any.b+1","state_a":"prevalent","state_b":"prevalent","N":2741}],"evidence":[{"excl.any.b+1_state":"control","any_prior":false,"any_undated":false,"any_first_source":"","any_early_sources":"","N":477721},{"excl.any.b+1_state":"control","any_prior":false,"any_undated":false,"any_first_source":"death","any_early_sources":"","N":475},{"excl.any.b+1_state":"control","any_prior":false,"any_undated":false,"any_first_source":"icd10","any_early_sources":"","N":4},{"excl.any.b+1_state":"control","any_prior":false,"any_undated":false,"any_first_source":"self_report","any_early_sources":"","N":22},{"excl.any.b+1_state":"excluded_year1","any_prior":false,"any_undated":false,"any_first_source":"death","any_early_sources":"death","N":19},{"excl.any.b+1_state":"excluded_year1","any_prior":false,"any_undated":false,"any_first_source":"gp","any_early_sources":"gp","N":49},{"excl.any.b+1_state":"excluded_year1","any_prior":false,"any_undated":false,"any_first_source":"gp","any_early_sources":"gp|self_report","N":1},{"excl.any.b+1_state":"excluded_year1","any_prior":false,"any_undated":false,"any_first_source":"gp","any_early_sources":"icd10|gp","N":13},{"excl.any.b+1_state":"excluded_year1","any_prior":false,"any_undated":false,"any_first_source":"icd10","any_early_sources":"icd10","N":363},{"excl.any.b+1_state":"excluded_year1","any_prior":false,"any_undated":false,"any_first_source":"icd10","any_early_sources":"icd10|death","N":8},{"excl.any.b+1_state":"excluded_year1","any_prior":false,"any_undated":false,"any_first_source":"icd10","any_early_sources":"icd10|gp","N":11},{"excl.any.b+1_state":"excluded_year1","any_prior":false,"any_undated":false,"any_first_source":"icd10","any_early_sources":"icd10|self_report","N":1},{"excl.any.b+1_state":"excluded_year1","any_prior":false,"any_undated":false,"any_first_source":"icd10|gp","any_early_sources":"icd10|gp","N":3},{"excl.any.b+1_state":"excluded_year1","any_prior":false,"any_undated":false,"any_first_source":"self_report","any_early_sources":"self_report","N":6},{"excl.any.b+1_state":"incident","any_prior":false,"any_undated":false,"any_first_source":"death","any_early_sources":"","N":762},{"excl.any.b+1_state":"incident","any_prior":false,"any_undated":false,"any_first_source":"gp","any_early_sources":"","N":700},{"excl.any.b+1_state":"incident","any_prior":false,"any_undated":false,"any_first_source":"icd10","any_early_sources":"","N":17896},{"excl.any.b+1_state":"incident","any_prior":false,"any_undated":false,"any_first_source":"icd10|death","any_early_sources":"","N":16},{"excl.any.b+1_state":"incident","any_prior":false,"any_undated":false,"any_first_source":"icd10|gp","any_early_sources":"","N":56},{"excl.any.b+1_state":"incident","any_prior":false,"any_undated":false,"any_first_source":"self_report","any_early_sources":"","N":84},{"excl.any.b+1_state":"invalid_followup","any_prior":false,"any_undated":false,"any_first_source":"","any_early_sources":"","N":417},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"gp","any_early_sources":"","N":417},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"gp","any_early_sources":"death","N":1},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"gp","any_early_sources":"icd10","N":21},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"gp","any_early_sources":"self_report","N":2},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"icd10","any_early_sources":"","N":1974},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"icd10","any_early_sources":"death","N":12},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"icd10","any_early_sources":"gp","N":9},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"icd10","any_early_sources":"self_report","N":1},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"icd10|gp","any_early_sources":"","N":38},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"icd10|gp","any_early_sources":"death","N":1},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"icd9","any_early_sources":"","N":19},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"icd9|gp","any_early_sources":"","N":1},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"self_report","any_early_sources":"","N":243},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"self_report","any_early_sources":"death","N":1},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"self_report","any_early_sources":"gp","N":1},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":false,"any_first_source":"self_report","any_early_sources":"icd10","N":6},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":true,"any_first_source":"gp","any_early_sources":"","N":1},{"excl.any.b+1_state":"prevalent","any_prior":true,"any_undated":true,"any_first_source":"icd10","any_early_sources":"","N":4},{"excl.any.b+1_state":"short_followup","any_prior":false,"any_undated":false,"any_first_source":"","any_early_sources":"","N":962},{"excl.any.b+1_state":"uncertain","any_prior":false,"any_undated":true,"any_first_source":"","any_early_sources":"","N":5},{"excl.any.b+1_state":"uncertain","any_prior":false,"any_undated":true,"any_first_source":"icd10","any_early_sources":"","N":7}],"measures":[{"trait":"cvd_hfail","measure":"both","N":22739,"denominator":501936,"percent":4.5302588378},{"trait":"cvd_hfail","measure":"any_only","N":8,"denominator":501936,"percent":0.0015938287},{"trait":"cvd_hfail","measure":"ref_only","N":3,"denominator":501936,"percent":0.0005976858},{"trait":"cvd_hfail","measure":"neither","N":479186,"denominator":501936,"percent":95.4675496478},{"trait":"cvd_hfail","measure":"same_day","N":22394,"denominator":22739,"percent":98.482782884},{"trait":"cvd_hfail","measure":"within_30_days","N":22728,"denominator":22739,"percent":99.9516249615},{"trait":"cvd_hfail","measure":"within_365_days","N":22730,"denominator":22739,"percent":99.9604204231},{"trait":"cvd_hfail","measure":"any_earlier","N":11,"denominator":22739,"percent":0.0483750385},{"trait":"cvd_hfail","measure":"ref_earlier","N":334,"denominator":22739,"percent":1.4688420775},{"trait":"cvd_hfail","measure":"any_pre_ref_post","N":3,"denominator":22739,"percent":0.0131931923},{"trait":"cvd_hfail","measure":"ref_pre_any_post","N":2,"denominator":22739,"percent":0.0087954615},{"trait":"cvd_hfail","measure":"baseline_REF_to_first_postbaseline_ICD_1_90d","N":3,"denominator":271,"percent":1.1070110701},{"trait":"cvd_hfail","measure":"baseline_REF_to_first_postbaseline_ICD_91_365d","N":21,"denominator":271,"percent":7.7490774908},{"trait":"cvd_hfail","measure":"baseline_REF_to_first_postbaseline_ICD_year2","N":33,"denominator":271,"percent":12.1771217712},{"trait":"cvd_hfail","measure":"baseline_REF_to_first_postbaseline_ICD_years3_5","N":66,"denominator":271,"percent":24.3542435424},{"trait":"cvd_hfail","measure":"baseline_REF_to_first_postbaseline_ICD_after_year5","N":148,"denominator":271,"percent":54.6125461255},{"trait":"cvd_hfail","measure":"any_earlier_first_source_icd9","N":11,"denominator":11,"percent":100.0},{"trait":"cvd_hfail","measure":"any_only_first_source_icd9","N":8,"denominator":8,"percent":100.0},{"trait":"cvd_hfail","measure":"ref_earlier_UKB_source_51","N":195,"denominator":334,"percent":58.3832335329},{"trait":"cvd_hfail","measure":"ref_earlier_UKB_source_50","N":138,"denominator":334,"percent":41.3173652695},{"trait":"cvd_hfail","measure":"ref_earlier_UKB_source_40","N":1,"denominator":334,"percent":0.2994011976},{"trait":"cvd_hfail","measure":"ref_only_UKB_source_40","N":3,"denominator":3,"percent":100.0},{"trait":"cvd_hfail","measure":"baseline_REF_incident_ICD_UKB_source_31","N":194,"denominator":271,"percent":71.5867158672},{"trait":"cvd_hfail","measure":"baseline_REF_incident_ICD_UKB_source_51","N":77,"denominator":271,"percent":28.4132841328},{"trait":"cvd_hfail","measure":"saved_REF_only","N":687,"denominator":23429,"percent":2.9322634342},{"trait":"cvd_hfail","measure":"validated_REF_only","N":0,"denominator":23429,"percent":0.0},{"trait":"cvd_hfail","measure":"saved_and_validated_REF_date_differs","N":91,"denominator":23429,"percent":0.3884075291}],"inputs":[{"trait":"cvd_hfail","field":"reference_input_mode","value":"\"raw\""},{"trait":"cvd_hfail","field":"reference_fields_expected","value":"[\"p131354\"]"},{"trait":"cvd_hfail","field":"reference_fields_missing","value":"[]"},{"trait":"cvd_hfail","field":"raw_gp2_available","value":"true"},{"trait":"cvd_hfail","field":"raw_gp3_available","value":"true"},{"trait":"cvd_hfail","field":"raw_icd9_available","value":"true"},{"trait":"cvd_hfail","field":"raw_icd10_available","value":"true"},{"trait":"cvd_hfail","field":"source_inputs","value":"{\"icd10\": true, \"icd9\": true, \"opcs4\": true, \"srd\": true, \"gp2\": true, \"gp3\": true, \"ref\": true}"},{"trait":"cvd_hfail","field":"death_date_and_cause_fields","value":"true"},{"trait":"cvd_hfail","field":"official_maps_available","value":"true"},{"trait":"cvd_hfail","field":"first_occurrence_maps_version","value":"\"UKB Showcase codings 609/1834/1835/1836. Exact supplied file SHA256 is recorded in inputs.\""},{"trait":"cvd_hfail","field":"as_of","value":"\"2026-12-02\""},{"trait":"cvd_hfail","field":"audit_limitations","value":"[\"YGB first-occurrence fields and local records may come from different releases; file timestamps do not establish matching clinical data cutoffs.\", \"Source mappings are pinned to the distributed UKB Showcase coding tables. Date equality does not prove complete reconstruction or true disease onset.\", \"Hospital summary AOD contains first date per diagnosis code, not all admissions. Linked HES episodes and raw/cached GP recorded dates expose repeat records, not confirmed relapses.\", \"Dates after the available death date are flagged and excluded; a death date is not a source-specific follow-up end for other people.\", \"Missing disease evidence in a source is not proof of disease absence or availability of follow-up in that source.\", \"Cached FOD/AOD and raw record evidence can describe the same event; evidence-row counts are not independent episode counts.\", \"Self-reported dates and birth day 15 are approximate; coding819 birth-related placeholders remain flagged rather than assigned exact days.\"]"}],"clinical":{"pair":{"days":[[-9014,1],[-6984,1],[-6438,1],[-3115,1],[-2362,1],[-1852,1],[-1148,1],[-492,1],[-433,1],[-55,1],[-5,1],[0,22394],[1,269],[5,6],[6,4],[7,7],[12,8],[13,7],[14,5],[18,3],[19,9],[24,7],[25,1],[26,7],[192,1]],"both":22739,"same_day":22394,"same_day_pct":98.48278288403183,"within_30d_pct":99.95162496151985,"within_365d_pct":99.9604204230617,"a_only":8,"b_only":3,"neither":479186,"median_days":0.0,"a_earlier":11,"b_earlier":334,"histogram":[{"label":"≤−10年","n":3},{"label":"−10至−1年","n":6},{"label":"−1年至−31天","n":1},{"label":"−30至−1天","n":1},{"label":"同日","n":22394},{"label":"1至30天","n":333},{"label":"31天至1年","n":1},{"label":"1至10年","n":0},{"label":"\u003e10年","n":0}],"baseline":{"both_baseline":22739,"n_discordant":5,"a_pre_b_post":3,"b_pre_a_post":2},"a":"any","b":"ref"},"sources":[{"group":"any_only","any_source":"icd9","ref_code":"unknown","N":8},{"group":"gt_p30","any_source":"icd10","ref_code":"40","N":1},{"group":"lt_m30","any_source":"icd9","ref_code":"31","N":4},{"group":"lt_m30","any_source":"icd9","ref_code":"40","N":2},{"group":"lt_m30","any_source":"icd9","ref_code":"41","N":4},{"group":"m30_m2","any_source":"icd9","ref_code":"31","N":1},{"group":"p1","any_source":"self_report","ref_code":"50","N":117},{"group":"p1","any_source":"self_report","ref_code":"51","N":152},{"group":"p2_p30","any_source":"self_report","ref_code":"50","N":21},{"group":"p2_p30","any_source":"self_report","ref_code":"51","N":43},{"group":"ref_only","any_source":"unknown","ref_code":"40","N":3},{"group":"same","any_source":"death","ref_code":"20","N":781},{"group":"same","any_source":"gp","ref_code":"30","N":483},{"group":"same","any_source":"gp","ref_code":"31","N":722},{"group":"same","any_source":"icd10","ref_code":"40","N":17303},{"group":"same","any_source":"icd10","ref_code":"41","N":2982},{"group":"same","any_source":"icd10|death","ref_code":"21","N":13},{"group":"same","any_source":"icd10|death","ref_code":"41","N":3},{"group":"same","any_source":"icd10|gp","ref_code":"31","N":98},{"group":"same","any_source":"icd9|gp","ref_code":"30","N":1},{"group":"same","any_source":"self_report","ref_code":"50","N":2},{"group":"same","any_source":"self_report","ref_code":"51","N":6}]}}</script>
+<script>
+"use strict";
+const D=JSON.parse(document.getElementById("date-data").textContent);
+const el=id=>document.getElementById(id);
+const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=v=>Number(v).toLocaleString("en-US");
+const rate=(v,d)=>d?(100*v/d).toFixed(2)+"%":"—";
+function option(select,value,label){select.add(new Option(label,value))}
+function table(head,rows){
+    return '<div class="scroll"><table><thead><tr>'+head.map(x=>"<th>"+esc(x)+"</th>").join("")+
+        "</tr></thead><tbody>"+rows.map(row=>"<tr>"+row.map(x=>"<td>"+esc(x)+"</td>").join("")+"</tr>").join("")+"</tbody></table></div>";
+}
+const states={prevalent:"基线已有",incident:"随访新发",control:"对照",excluded_year1:"首年排除",
+    uncertain:"日期未定",short_followup:"随访不足一年",invalid_followup:"随访无效",unavailable:"来源不可用"};
+const stateName=s=>states[s]||s;
+el("title").textContent=D.trait+" · 首次诊断日期核对"+(D.demo?"（合成数据）":"");
+document.title=el("title").textContent;
+el("course").href=encodeURIComponent(D.trait)+".aod_course.html#dates";
+const settings=D.settings||{};
+if(D.clinical)option(el("scope"),"clinical","有效随访队列 · 个人删失窗");
+function scopeRender(){
+    const clinical=el("scope").value==="clinical";
+    el("scope-note").textContent=clinical?"有有效基线和随访的人；每人的日期均截至死亡、失访与行政随访截止三者中的最早者。":"以 AOD 证据人群为分母；日期截至审计日，并按死亡或失访截断。这里可包含行政随访截止后的记录。";
+    showDatePair(el("date-pair"),clinical?D.clinical.pair:D.audit,"any","ref",
+        clinical?"有效随访队列":"AOD 证据人群",clinical?settings.date_follow_end:settings.audit_as_of);
+}
+el("scope").onchange=scopeRender;scopeRender();
+function matrixRender(){
+    const a=el("dx-a").value,b=el("dx-b").value;
+    if(a===b){el("transition").textContent="请选择两个不同的定义。";return}
+    const cells=new Map();let total=0;
+    for(const r of D.cross){
+        const forward=r.dx_a===a&&r.dx_b===b,reverse=r.dx_b===a&&r.dx_a===b;
+        if(!forward&&!reverse)continue;
+        cells.set((forward?r.state_a:r.state_b)+"|"+(forward?r.state_b:r.state_a),r.N);total+=r.N;
+    }
+    if(!total){el("transition").textContent="未导出这两个定义的配对状态。";return}
+    const count=(i,j)=>cells.get(i+"|"+j)||0;
+    const keys=Object.keys(states);
+    const rows=keys.filter(i=>keys.some(j=>count(i,j))),cols=keys.filter(j=>keys.some(i=>count(i,j)));
+    const rowTotal=i=>cols.reduce((v,j)=>v+count(i,j),0);
+    const ia=rowTotal("incident"),ib=rows.reduce((v,i)=>v+count(i,"incident"),0),shared=count("incident","incident");
+    const mismatch=total-rows.reduce((v,i)=>v+count(i,i),0);
+    const off=el("off-diagonal").checked;
+    const columns=cols.filter(j=>!off||rows.some(i=>i!==j&&count(i,j)));
+    let body="";
+    for(const i of rows){
+        const den=rowTotal(i);
+        if(off&&!columns.some(j=>j!==i&&count(i,j)))continue;
+        body+="<tr><th>"+esc(stateName(i))+"</th>";
+        for(const j of columns){
+            const n=count(i,j),empty=off&&i===j;
+            body+='<td class="'+(empty||!n?"empty":i===j?"diag":"change")+'">'+(empty?"—":fmt(n)+"<small>"+rate(n,den)+"</small>")+"</td>";
+        }
+        body+="</tr>";
+    }
+    const caseStates=["prevalent","incident"];
+    let caseDetail="";
+    if([a,b].every(k=>["icd","ref","any"].includes(k))){
+        const joint=caseStates.reduce((n,i)=>n+caseStates.reduce((m,j)=>m+count(i,j),0),0);
+        const caseA=caseStates.reduce((n,i)=>n+rowTotal(i),0);
+        const caseB=rows.reduce((n,i)=>n+caseStates.reduce((m,j)=>m+count(i,j),0),0);
+        const union=caseA+caseB-joint;
+        caseDetail="既往和新发合计，共同病例 "+fmt(joint)+" / 至少一方判为病例 "+fmt(union)+"（"+rate(joint,union)+"）。";
+    }
+    const description="队列 "+fmt(total)+" 人，任一状态不同 "+fmt(mismatch)+" 人。共同判为新发 "+fmt(shared)+" 人；仅 "+a+" 判为新发 "+fmt(ia-shared)+" 人，仅 "+b+" 判为新发 "+fmt(ib-shared)+" 人。";
+    el("transition").innerHTML='<p class="result">'+esc(description)+' '+esc(caseDetail)+'</p>'+
+        (body?'<div class="scroll"><table class="matrix"><thead><tr><th>'+esc(a)+' ↓ / '+esc(b)+' →</th>'+
+        columns.map(s=>"<th>"+esc(stateName(s))+"</th>").join("")+"</tr></thead><tbody>"+body+"</tbody></table></div>":"<p>所有人归类相同。</p>")+
+        '<p class="muted">每格为人数及该行总人数的百分比。基线当日计入既往；首年为基线后第 1–365 天。excl.any.b+1 还检查未定日期证据及随访是否超过第 365 天。</p>';
+}
+if(D.counts.length){
+    for(const id of ["dx-a","dx-b"]){for(const r of D.counts)option(el(id),r.dx,r.dx);el(id).onchange=matrixRender}
+    el("dx-a").value="any";el("dx-b").value="ref";el("off-diagonal").onchange=matrixRender;matrixRender();
+    for(const [a,b,label] of [["any","ref","ANY / REF"],["excl.any.b+1","excl.ref.b+1","ANY / REF · 排除首年"],["icd","ref","ICD / REF"]]){
+        if(![a,b].every(k=>D.counts.some(r=>r.dx===k)))continue;
+        const button=document.createElement("button");button.type="button";button.textContent=label;
+        button.onclick=()=>{el("dx-a").value=a;el("dx-b").value=b;matrixRender()};
+        el("presets").append(button);
+    }
+    const keys=Object.keys(states);
+    el("counts").innerHTML=table(["定义","队列 N",...keys.map(stateName),"诊断在基线当日","诊断在删失后"],
+        D.counts.map(r=>[r.dx,...[r.cohort_N,...keys.map(k=>r[k]),r.same_day,r.after_censor].map(v=>fmt(v??0))]));
+}else{el("outcome-controls").hidden=true;el("counts-box").hidden=true;el("transition").textContent="本次输入仅包含 AOD 日期审计，未提供全队列终点计数。"}
+const labels={p1:"REF 早 1 天",p2_p30:"REF 早 2–30 天",gt_p30:"REF 早 >30 天",
+    m1:"ANY 早 1 天",m30_m2:"ANY 早 2–30 天",lt_m30:"ANY 早 >30 天",any_only:"仅 ANY 有日期",ref_only:"仅 REF 有日期",same:"同日"};
+const sourceLabels={20:"死亡",21:"死亡",30:"GP",31:"GP",40:"住院",41:"住院",50:"自报",51:"自报"};
+function referenceLabel(code){return String(code).split(";").map(c=>sourceLabels[c]?c+" "+sourceLabels[c]:c==="unknown"?"来源未知":c).join(" + ")}
+function calendarTable(c){
+    if(!c.N)return '<p>当前输入中没有符合条件的配对。</p>';
+    const head=["日期规则","同日人数 / 配对人数","同日率","新增同日","丢失同日"];
+    const raw=["当前日期",fmt(c.before)+" / "+fmt(c.N),rate(c.before,c.N),"—","—"];
+    const rows=c.trials.map(t=>{
+        const n=c.before+t.gained-t.lost;
+        return ["当月 "+t.day+" 日",fmt(n)+" / "+fmt(c.N),rate(n,c.N),fmt(t.gained),fmt(t.lost)];
+    });
+    if(c.trials.some(t=>t.undated>0)){
+        head.push("调整后缺日期");raw.push("0");
+        rows.forEach((row,i)=>row.push(fmt(c.trials[i].undated)));
+    }
+    return table(head,[raw,...rows]);
+}
+if(D.srd){
+    const s=D.srd;
+    let report='<h3>审计窗内，REF 早 1–30 天的人中，有多少人的 ANY 与自报日期相同？</h3>';
+    if(s.short_at_srd!=null){
+        report+='<p class="result"><b>'+fmt(s.short_at_srd)+' / '+fmt(s.short)+'</b>（'+rate(s.short_at_srd,s.short)+'）的 ANY 与本地首次自报日期相同。日期相同也可能涉及多个来源并列。</p>';
+    }
+    report+='<p>本地有自报日期 '+fmt(s.srd_total)+' 人，其中 ANY 与自报同日 '+fmt(s.any_equal)+' 人，REF 与自报同日 '+fmt(s.ref_equal)+' 人。</p>';
+    if(s.method && s.method.field)report+='<p>本次 SRD 导出的日期字段为 <b>'+esc(s.method.field)+'</b>。'+esc(s.method.method||"")+'</p>';
+    if(s.ref_sources){
+        report+='<p>上述 '+fmt(s.short)+' 名短期偏移者中，REF 首次来源编码可用 '+fmt(s.ref_source_known)+' 人。</p>'+
+            table(["REF 首次来源编码","短期偏移人数"],s.ref_sources.map(r=>[referenceLabel(r.code),fmt(r.N)]));
+        report+='<details open><summary>自报与 REF 均指向自报来源时，15 日或 1 日与 REF 更吻合吗？</summary><p>固定同一批配对：ANY 的最早来源包含自报、ANY 等于本地首次自报日期，且 REF 首次来源编码均为 50/51。表中直接比较自报日期与 REF。</p>'+calendarTable(s.calendar);
+        report+='</details>';
+    }else{
+        report+='<p class="muted">逐人日期及 REF 配套来源字段可用于进一步检验自报日期的月内换算。</p>';
+    }
+    if(s.any_calendar){
+        report+='<details open><summary>调整自报日期后，整体 ANY 与 REF 的同日率</summary><p>固定本次审计窗内原有的全部有效配对。仅试算首次自报日期，重新与住院、GP、死因日期取最早值。调整后越出个人有效日期范围的候选值被排除，整行仍计入分母。</p>'+calendarTable(s.any_calendar)+'</details>';
+    }else{
+        report+='<p class="muted">新版 AOD 全流程读取各来源原始日期后，可在此显示整体 ANY 的月中、月初试算。</p>';
+    }
+    el("srd-result").innerHTML=report;
+}
+const sourceRows=D.clinical?D.clinical.sources:[];
+function sourceRender(){
+    const g=el("source-group").value, rows=sourceRows.filter(r=>r.group===g).sort((a,b)=>b.N-a.N);
+    const n=rows.reduce((v,r)=>v+r.N,0);
+    el("source-table").innerHTML=table(["ANY 首次来源","REF 首次来源编码","人数","占该组"],
+        rows.map(r=>[g==="ref_only"?"—":r.any_source,g==="any_only"?"—":referenceLabel(r.ref_code),fmt(r.N),rate(r.N,n)]));
+}
+if(sourceRows.length){
+    for(const [key,label] of Object.entries(labels)){
+        const n=sourceRows.filter(r=>r.group===key).reduce((v,r)=>v+r.N,0);
+        if(n)option(el("source-group"),key,label+" · "+fmt(n)+" 人");
+    }
+    const groups=[...el("source-group").options].map(o=>o.value).filter(g=>g!=="same");
+    const groupN=g=>sourceRows.filter(r=>r.group===g).reduce((v,r)=>v+r.N,0);
+    if(groups.length)el("source-group").value=groups.sort((a,b)=>groupN(b)-groupN(a))[0];
+    el("source-group").onchange=sourceRender;sourceRender();
+}else{el("source-controls").hidden=true;el("source-table").textContent="当前输入没有逐人来源交叉计数。";}
+if(D.measures.length){el("measures").innerHTML=table(["统计量","人数","分母","比例"],D.measures.map(r=>[r.measure,fmt(r.N),fmt(r.denominator),rate(r.N,r.denominator)]))}
+else el("legacy-measures").hidden=true;
+if(D.evidence.length){
+    el("evidence").innerHTML=table(["状态","基线已有","未定日期证据","最早来源","首年来源","人数"],
+        D.evidence.map(r=>[stateName(r["excl.any.b+1_state"]),r.any_prior,r.any_undated,r.any_first_source||"—",r.any_early_sources||"—",fmt(r.N)]));
+    const totals=new Map();
+    for(const r of D.evidence){
+        const src=r.any_first_source;
+        if(src)totals.set(src,(totals.get(src)||0)+r.N);
+    }
+    const n=Array.from(totals.values()).reduce((acc,v)=>acc+v,0);
+    el("first-sources-table").innerHTML='<p>分母为全队列中有 ANY 首次来源的 '+fmt(n)+' 人，含删失后首次记录。并列来源仅计一次。</p>'+
+        table(["最早来源组合","人数","比例"],[...totals].sort((a,b)=>b[1]-a[1]).map(([src,count])=>[src,fmt(count),rate(count,n)]));
+}else{
+    el("year-evidence").hidden=true;
+    el("first-sources").hidden=true;
+}
+const ref=D.reference;
+el("reference").textContent="REF 输入："+(ref.input_mode||"未知")+"；完整性："+(ref.completeness||"未知")+"；预期字段："+((ref.expected_fields||[]).join(", ")||"未列出")+"；缺少字段："+((ref.missing_fields||[]).join(", ")||(ref.completeness==="complete"?"无":"未列出"))+"。";
+if(D.inputs.length){el("inputs").innerHTML=table(["输入","取值"],D.inputs.map(r=>[r.field,r.value]))}else el("input-box").hidden=true;
+</script></body></html>

@@ -1,0 +1,15 @@
+Metric	Current estimate or count	Source	Source sheet
+YGB primary participants	191494.0	main/dose/outputs/ygb_table1/Table1_cohort_QC.csv	
+YGB incident ischemic strokes	2585.0	main/dose/outputs/ygb_table1/Table1_cohort_QC.csv	
+YGB DOSE M2 HR, P90 versus P10	0.708180929314718	main/dose/ygb/04score/pattern/DOSE_IS_M2_summary.csv	
+YGB DOSE M2 HR, Q4 versus Q1	0.694341608636194	main/dose/ygb/04score/pattern/DOSE_IS_M2_summary.csv	
+YGB incident strokes (all types)	3788.0	main/dose/ygb/00data/tab_event.csv	
+YGB median follow-up (years)	11.0	main/dose/ygb/00data/tab_event.csv	
+NHANES primary participants	34861.0	main/dose/nhanes/NHANES_M2_results.csv	
+NHANES prevalent stroke cases	1380.0	main/dose/nhanes/NHANES_M2_results.csv	
+YGB DOSE-associated metabolite	196	main/dose/ygb/05mechanism/metabolite/M2/01_all_metabolite_associations.csv	
+YGB metabolite overlap with ischemic stroke	44	main/dose/ygb/05mechanism/metabolite/M2/01_all_metabolite_associations.csv	
+YGB DOSE-associated protein	976	main/dose/ygb/05mechanism/protein/M2/01_all_protein_associations.csv	
+YGB protein overlap with ischemic stroke	139	main/dose/ygb/05mechanism/protein/M2/01_all_protein_associations.csv	
+YGB MRI ThicknessDK FDR < 0.05	20.0	main/dose/ygb/05mechanism/04mri/06_summary_counts.csv	
+YGB MRI FA27 FDR < 0.05	11.0	main/dose/ygb/05mechanism/04mri/06_summary_counts.csv	

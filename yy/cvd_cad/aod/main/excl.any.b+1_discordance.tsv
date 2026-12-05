@@ -1,0 +1,6 @@
+excl.icd.b+1_state	excl.any.b+1_state	N	source_N	pct_of_discordant	trait	dx
+excluded_year1	excluded_year1	6	4193	0.14309563558311472	cvd_cad	excl.any.b+1
+excluded_year1	prevalent	583	4193	13.904125924159313	cvd_cad	excl.any.b+1
+incident	excluded_year1	16	4193	0.38158836155497255	cvd_cad	excl.any.b+1
+incident	incident	5	4193	0.11924636298592893	cvd_cad	excl.any.b+1
+incident	prevalent	3583	4193	85.45194371571667	cvd_cad	excl.any.b+1

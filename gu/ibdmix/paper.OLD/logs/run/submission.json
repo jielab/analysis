@@ -1,0 +1,24 @@
+{
+  "jobs": {
+    "gu": {
+      "argv": [
+        "bsub",
+        "-J",
+        "gu.paper.ibdmix"
+      ],
+      "command_sha256": "a27e05980321a424b0692bc40e6d250aa646d0d7b062fe34e22caa2c0058342d",
+      "dependency": "",
+      "finished_at": "2026-11-28T04:39:50.033312+00:00",
+      "job_id": "4447513",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4447513> is submitted to queue <33>.\n",
+      "submitted": "2026-11-28T04:39:49.891992+00:00",
+      "submitted_at": "2026-11-28T04:39:49.891992+00:00",
+      "timeout_seconds": 300.0
+    }
+  },
+  "plan": "/work/sph-huangj/analysis/gu/ibdmix/paper/logs/run/plan.json",
+  "plan_sha256": "4a7efa311b3d6c31dd4156ad423faed012e4ef37db11dd7f6c7e9ee82ee5a643"
+}

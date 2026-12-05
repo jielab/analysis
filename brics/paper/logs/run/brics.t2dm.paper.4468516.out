@@ -1,0 +1,53 @@
+[stage] t2dm/paper
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b08u16a>
+Subject: Job 4468516: <brics.t2dm.paper> in cluster <qmhpc> Done
+
+Job <brics.t2dm.paper> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Thu Dec  3 10:21:57 2026
+Job was executed on host(s) <8*b08u16a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Thu Dec  3 10:21:58 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Thu Dec  3 10:21:58 2026
+Terminated at Thu Dec  3 10:27:32 2026
+Results reported at Thu Dec  3 10:27:32 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+echo '[stage] t2dm/paper'
+export OPENBLAS_NUM_THREADS=8
+export OMP_NUM_THREADS=8
+export MKL_NUM_THREADS=8
+export NUMEXPR_NUM_THREADS=8
+export WORKFLOW_CORES=8
+/work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/paper/jobs/run t2dm paper
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   541.82 sec.
+    Max Memory :                                 2706 MB
+    Average Memory :                             1314.21 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                20
+    Run time :                                   332 sec.
+    Turnaround time :                            335 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/paper/logs/run/brics.t2dm.paper.4468516.err> for stderr output of this job.
+

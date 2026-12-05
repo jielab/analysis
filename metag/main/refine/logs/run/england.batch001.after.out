@@ -1,0 +1,57 @@
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b04u37a>
+Subject: Job 4447541: <metag.refine.england.batch001.after> in cluster <qmhpc> Exited
+
+Job <metag.refine.england.batch001.after> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Sat Nov 28 12:43:15 2026
+Job was executed on host(s) <16*b04u37a>, in queue <38>, as user <sph-huangj> in cluster <qmhpc> at Sun Nov 29 22:15:56 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/metag> was used as the working directory.
+Started at Sun Nov 29 22:15:56 2026
+Terminated at Sun Nov 29 22:16:08 2026
+Results reported at Sun Nov 29 22:16:08 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J "metag.refine.england.batch001.after"
+#BSUB -q 38
+#BSUB -n 16
+#BSUB -R "span[hosts=1] rusage[mem=32GB/host]"
+#BSUB -o /work/sph-huangj/analysis/metag/refine/logs/run/england.batch001.after.out
+#BSUB -e /work/sph-huangj/analysis/metag/refine/logs/run/england.batch001.after.err
+
+set -euo pipefail
+export submit="${submit:-hpc}" WORKFLOW_WORKER=1
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 BLIS_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+cd -- /work/sph-huangj/scripts/metag
+exec /work/sph-huangj/software/venvs/metag-20261115/bin/python -B /work/sph-huangj/scripts/metag/refine/run.py --worker /work/sph-huangj/analysis/metag/refine/jobs/run/england.batch001.after.json
+
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   0.52 sec.
+    Max Memory :                                 33 MB
+    Average Memory :                             27.25 MB
+    Total Requested Memory :                     32768.00 MB
+    Delta Memory :                               32735.00 MB
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                4
+    Run time :                                   10 sec.
+    Turnaround time :                            120773 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/metag/refine/logs/run/england.batch001.after.err> for stderr output of this job.
+

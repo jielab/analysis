@@ -1,0 +1,760 @@
+Preloading Kraken index into private RAM; allocation=2048 GiB; read_threads=8. Classification starts after loading.
+[Wxiamen/SRR39271681] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 100,000 fragments; elapsed=3789.8s
+[Wxiamen/SRR39271681] query streamed 200,000 fragments
+[Wxiamen/SRR39271681] query classified 200,000 fragments; elapsed=3798.6s
+[Wxiamen/SRR39271681] query streamed 300,000 fragments
+[Wxiamen/SRR39271681] query classified 300,000 fragments; elapsed=3804.1s
+[Wxiamen/SRR39271681] query streamed 400,000 fragments
+[Wxiamen/SRR39271681] query classified 400,000 fragments; elapsed=3809.8s
+[Wxiamen/SRR39271681] query streamed 500,000 fragments
+[Wxiamen/SRR39271681] query classified 500,000 fragments; elapsed=3815.6s
+[Wxiamen/SRR39271681] query streamed 600,000 fragments
+[Wxiamen/SRR39271681] query classified 600,000 fragments; elapsed=3823.2s
+[Wxiamen/SRR39271681] query streamed 700,000 fragments
+[Wxiamen/SRR39271681] query classified 700,000 fragments; elapsed=3828.7s
+[Wxiamen/SRR39271681] query streamed 800,000 fragments
+[Wxiamen/SRR39271681] query classified 800,000 fragments; elapsed=3835.4s
+[Wxiamen/SRR39271681] query streamed 900,000 fragments
+[Wxiamen/SRR39271681] query classified 900,000 fragments; elapsed=3840.2s
+[Wxiamen/SRR39271681] query streamed 1,000,000 fragments
+[Wxiamen/SRR39271681] query classified 1,000,000 fragments; elapsed=3844.8s
+[Wxiamen/SRR39271681] query streamed 1,100,000 fragments
+[Wxiamen/SRR39271681] query classified 1,100,000 fragments; elapsed=3850.5s
+[Wxiamen/SRR39271681] query streamed 1,200,000 fragments
+[Wxiamen/SRR39271681] query classified 1,200,000 fragments; elapsed=3856.7s
+[Wxiamen/SRR39271681] query streamed 1,300,000 fragments
+[Wxiamen/SRR39271681] query classified 1,300,000 fragments; elapsed=3861.4s
+[Wxiamen/SRR39271681] query streamed 1,400,000 fragments
+[Wxiamen/SRR39271681] query classified 1,400,000 fragments; elapsed=3867.6s
+[Wxiamen/SRR39271681] query streamed 1,500,000 fragments
+[Wxiamen/SRR39271681] query classified 1,500,000 fragments; elapsed=3871.8s
+[Wxiamen/SRR39271681] query streamed 1,600,000 fragments
+[Wxiamen/SRR39271681] query classified 1,600,000 fragments; elapsed=3879.4s
+[Wxiamen/SRR39271681] query streamed 1,700,000 fragments
+[Wxiamen/SRR39271681] query classified 1,700,000 fragments; elapsed=3883.3s
+[Wxiamen/SRR39271681] query streamed 1,800,000 fragments
+[Wxiamen/SRR39271681] query classified 1,800,000 fragments; elapsed=3888.9s
+[Wxiamen/SRR39271681] query streamed 1,900,000 fragments
+[Wxiamen/SRR39271681] query classified 1,900,000 fragments; elapsed=3894.2s
+[Wxiamen/SRR39271681] query streamed 2,000,000 fragments
+[Wxiamen/SRR39271681] query classified 2,000,000 fragments; elapsed=3899.3s
+[Wxiamen/SRR39271681] query streamed 2,100,000 fragments
+[Wxiamen/SRR39271681] query classified 2,100,000 fragments; elapsed=3903.7s
+[Wxiamen/SRR39271681] query streamed 2,200,000 fragments
+[Wxiamen/SRR39271681] query classified 2,200,000 fragments; elapsed=3909.6s
+[Wxiamen/SRR39271681] query streamed 2,300,000 fragments
+[Wxiamen/SRR39271681] query classified 2,300,000 fragments; elapsed=3915.3s
+[Wxiamen/SRR39271681] query streamed 2,400,000 fragments
+[Wxiamen/SRR39271681] query classified 2,400,000 fragments; elapsed=3921.6s
+[Wxiamen/SRR39271681] query streamed 2,500,000 fragments
+[Wxiamen/SRR39271681] query classified 2,500,000 fragments; elapsed=3926.6s
+[Wxiamen/SRR39271681] query classified 2,600,000 fragments; elapsed=3932.3s
+[Wxiamen/SRR39271682] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 2,700,000 fragments; elapsed=3938.4s
+[Wxiamen/SRR39271682] query streamed 200,000 fragments
+[Wxiamen/SRR39271681] query classified 2,800,000 fragments; elapsed=3944.3s
+[Wxiamen/SRR39271682] query streamed 300,000 fragments
+[Wxiamen/SRR39271681] query classified 2,900,000 fragments; elapsed=3950.2s
+[Wxiamen/SRR39271682] query streamed 400,000 fragments
+[Wxiamen/SRR39271681] query classified 3,000,000 fragments; elapsed=3956.8s
+[Wxiamen/SRR39271682] query streamed 500,000 fragments
+[Wxiamen/SRR39271681] query classified 3,100,000 fragments; elapsed=3962.0s
+[Wxiamen/SRR39271682] query streamed 600,000 fragments
+[Wxiamen/SRR39271682] query streamed 700,000 fragments
+[Wxiamen/SRR39271681] query classified 3,200,000 fragments; elapsed=3969.5s
+[Wxiamen/SRR39271681] query classified 3,300,000 fragments; elapsed=3974.3s
+[Wxiamen/SRR39271682] query streamed 800,000 fragments
+[Wxiamen/SRR39271681] query classified 3,400,000 fragments; elapsed=3979.4s
+[Wxiamen/SRR39271682] query streamed 900,000 fragments
+[Wxiamen/SRR39271681] query classified 3,500,000 fragments; elapsed=3985.6s
+[Wxiamen/SRR39271682] query streamed 1,000,000 fragments
+[Wxiamen/SRR39271681] query classified 3,600,000 fragments; elapsed=3990.2s
+[Wxiamen/SRR39271682] query streamed 1,100,000 fragments
+[Wxiamen/SRR39271681] query classified 3,700,000 fragments; elapsed=3994.8s
+[Wxiamen/SRR39271682] query streamed 1,200,000 fragments
+[Wxiamen/SRR39271681] query classified 3,800,000 fragments; elapsed=3998.8s
+[Wxiamen/SRR39271682] query streamed 1,300,000 fragments
+[Wxiamen/SRR39271681] query classified 3,900,000 fragments; elapsed=4005.2s
+[Wxiamen/SRR39271682] query streamed 1,400,000 fragments
+[Wxiamen/SRR39271681] query classified 4,000,000 fragments; elapsed=4010.6s
+[Wxiamen/SRR39271682] query streamed 1,500,000 fragments
+[Wxiamen/SRR39271681] query classified 4,100,000 fragments; elapsed=4016.7s
+[Wxiamen/SRR39271682] query streamed 1,600,000 fragments
+[Wxiamen/SRR39271681] query classified 4,200,000 fragments; elapsed=4022.6s
+[Wxiamen/SRR39271682] query streamed 1,700,000 fragments
+[Wxiamen/SRR39271681] query classified 4,300,000 fragments; elapsed=4028.3s
+[Wxiamen/SRR39271682] query streamed 1,800,000 fragments
+[Wxiamen/SRR39271681] query classified 4,400,000 fragments; elapsed=4033.8s
+[Wxiamen/SRR39271682] query streamed 1,900,000 fragments
+[Wxiamen/SRR39271681] query classified 4,500,000 fragments; elapsed=4038.1s
+[Wxiamen/SRR39271683] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 4,600,000 fragments; elapsed=4043.7s
+[Wxiamen/SRR39271683] query streamed 200,000 fragments
+[Wxiamen/SRR39271681] query classified 4,700,000 fragments; elapsed=4048.8s
+[Wxiamen/SRR39271683] query streamed 300,000 fragments
+[Wxiamen/SRR39271681] query classified 4,800,000 fragments; elapsed=4054.8s
+[Wxiamen/SRR39271681] query classified 4,900,000 fragments; elapsed=4060.6s
+[Wxiamen/SRR39271683] query streamed 400,000 fragments
+[Wxiamen/SRR39271683] query streamed 500,000 fragments
+[Wxiamen/SRR39271681] query classified 5,000,000 fragments; elapsed=4066.1s
+[Wxiamen/SRR39271681] query classified 5,100,000 fragments; elapsed=4070.0s
+[Wxiamen/SRR39271683] query streamed 600,000 fragments
+[Wxiamen/SRR39271681] query classified 5,200,000 fragments; elapsed=4074.9s
+[Wxiamen/SRR39271683] query streamed 700,000 fragments
+[Wxiamen/SRR39271684] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 5,300,000 fragments; elapsed=4080.7s
+[Wxiamen/SRR39271681] query classified 5,400,000 fragments; elapsed=4085.7s
+[Wxiamen/SRR39271684] query streamed 200,000 fragments
+[Wxiamen/SRR39271681] query classified 5,500,000 fragments; elapsed=4090.6s
+[Wxiamen/SRR39271684] query streamed 300,000 fragments
+[Wxiamen/SRR39271684] query streamed 400,000 fragments
+[Wxiamen/SRR39271681] query classified 5,600,000 fragments; elapsed=4095.6s
+[Wxiamen/SRR39271684] query streamed 500,000 fragments
+[Wxiamen/SRR39271681] query classified 5,700,000 fragments; elapsed=4100.7s
+[Wxiamen/SRR39271684] query streamed 600,000 fragments
+[Wxiamen/SRR39271681] query classified 5,800,000 fragments; elapsed=4106.0s
+[Wxiamen/SRR39271684] query streamed 700,000 fragments
+[Wxiamen/SRR39271681] query classified 5,900,000 fragments; elapsed=4110.4s
+[Wxiamen/SRR39271681] query classified 6,000,000 fragments; elapsed=4115.1s
+[Wxiamen/SRR39271684] query streamed 800,000 fragments
+[Wxiamen/SRR39271684] query streamed 900,000 fragments
+[Wxiamen/SRR39271681] query classified 6,100,000 fragments; elapsed=4121.3s
+[Wxiamen/SRR39271684] query streamed 1,000,000 fragments
+[Wxiamen/SRR39271681] query classified 6,200,000 fragments; elapsed=4125.2s
+[Wxiamen/SRR39271684] query streamed 1,100,000 fragments
+[Wxiamen/SRR39271681] query classified 6,300,000 fragments; elapsed=4130.4s
+[Wxiamen/SRR39271684] query streamed 1,200,000 fragments
+[Wxiamen/SRR39271681] query classified 6,400,000 fragments; elapsed=4135.9s
+[Wxiamen/SRR39271685] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 6,500,000 fragments; elapsed=4142.6s
+[Wxiamen/SRR39271681] query classified 6,600,000 fragments; elapsed=4146.7s
+[Wxiamen/SRR39271685] query streamed 200,000 fragments
+[Wxiamen/SRR39271681] query classified 6,700,000 fragments; elapsed=4152.4s
+[Wxiamen/SRR39271685] query streamed 300,000 fragments
+[Wxiamen/SRR39271681] query classified 6,800,000 fragments; elapsed=4158.2s
+[Wxiamen/SRR39271685] query streamed 400,000 fragments
+[Wxiamen/SRR39271681] query classified 6,900,000 fragments; elapsed=4163.3s
+[Wxiamen/SRR39271685] query streamed 500,000 fragments
+[Wxiamen/SRR39271681] query classified 7,000,000 fragments; elapsed=4169.1s
+[Wxiamen/SRR39271685] query streamed 600,000 fragments
+[Wxiamen/SRR39271681] query classified 7,100,000 fragments; elapsed=4174.3s
+[Wxiamen/SRR39271685] query streamed 700,000 fragments
+[Wxiamen/SRR39271681] query classified 7,200,000 fragments; elapsed=4180.2s
+[Wxiamen/SRR39271685] query streamed 800,000 fragments
+[Wxiamen/SRR39271681] query classified 7,300,000 fragments; elapsed=4186.2s
+[Wxiamen/SRR39271685] query streamed 900,000 fragments
+[Wxiamen/SRR39271685] query streamed 1,000,000 fragments
+[Wxiamen/SRR39271681] query classified 7,400,000 fragments; elapsed=4192.4s
+[Wxiamen/SRR39271681] query classified 7,500,000 fragments; elapsed=4197.3s
+[Wxiamen/SRR39271685] query streamed 1,100,000 fragments
+[Wxiamen/SRR39271681] query classified 7,600,000 fragments; elapsed=4202.3s
+[Wxiamen/SRR39271685] query streamed 1,200,000 fragments
+[Wxiamen/SRR39271681] query classified 7,700,000 fragments; elapsed=4207.8s
+[Wxiamen/SRR39271685] query streamed 1,300,000 fragments
+[Wxiamen/SRR39271681] query classified 7,800,000 fragments; elapsed=4212.3s
+[Wxiamen/SRR39271686] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 7,900,000 fragments; elapsed=4218.1s
+[Wxiamen/SRR39271686] query streamed 200,000 fragments
+[Wxiamen/SRR39271686] query streamed 300,000 fragments
+[Wxiamen/SRR39271681] query classified 8,000,000 fragments; elapsed=4223.4s
+[Wxiamen/SRR39271681] query classified 8,100,000 fragments; elapsed=4226.2s
+[Wxiamen/SRR39271686] query streamed 400,000 fragments
+[Wxiamen/SRR39271681] query classified 8,200,000 fragments; elapsed=4231.7s
+[Wxiamen/SRR39271686] query streamed 500,000 fragments
+[Wxiamen/SRR39271681] query classified 8,300,000 fragments; elapsed=4237.2s
+[Wxiamen/SRR39271686] query streamed 600,000 fragments
+[Wxiamen/SRR39271686] query streamed 700,000 fragments
+[Wxiamen/SRR39271681] query classified 8,400,000 fragments; elapsed=4244.5s
+[Wxiamen/SRR39271681] query classified 8,500,000 fragments; elapsed=4249.1s
+[Wxiamen/SRR39271686] query streamed 800,000 fragments
+[Wxiamen/SRR39271681] query classified 8,600,000 fragments; elapsed=4255.3s
+[Wxiamen/SRR39271686] query streamed 900,000 fragments
+[Wxiamen/SRR39271681] query classified 8,700,000 fragments; elapsed=4262.3s
+[Wxiamen/SRR39271686] query streamed 1,000,000 fragments
+[Wxiamen/SRR39271681] query classified 8,800,000 fragments; elapsed=4267.4s
+[Wxiamen/SRR39271687] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 8,900,000 fragments; elapsed=4274.4s
+[Wxiamen/SRR39271687] query streamed 200,000 fragments
+[Wxiamen/SRR39271681] query classified 9,000,000 fragments; elapsed=4280.0s
+[Wxiamen/SRR39271687] query streamed 300,000 fragments
+[Wxiamen/SRR39271681] query classified 9,100,000 fragments; elapsed=4287.2s
+[Wxiamen/SRR39271687] query streamed 400,000 fragments
+[Wxiamen/SRR39271681] query classified 9,200,000 fragments; elapsed=4292.1s
+[Wxiamen/SRR39271687] query streamed 500,000 fragments
+[Wxiamen/SRR39271681] query classified 9,300,000 fragments; elapsed=4299.3s
+[Wxiamen/SRR39271687] query streamed 600,000 fragments
+[Wxiamen/SRR39271681] query classified 9,400,000 fragments; elapsed=4304.1s
+[Wxiamen/SRR39271687] query streamed 700,000 fragments
+[Wxiamen/SRR39271681] query classified 9,500,000 fragments; elapsed=4310.5s
+[Wxiamen/SRR39271687] query streamed 800,000 fragments
+[Wxiamen/SRR39271681] query classified 9,600,000 fragments; elapsed=4316.0s
+[Wxiamen/SRR39271687] query streamed 900,000 fragments
+[Wxiamen/SRR39271681] query classified 9,700,000 fragments; elapsed=4322.0s
+[Wxiamen/SRR39271687] query streamed 1,000,000 fragments
+[Wxiamen/SRR39271681] query classified 9,800,000 fragments; elapsed=4328.1s
+[Wxiamen/SRR39271687] query streamed 1,100,000 fragments
+[Wxiamen/SRR39271681] query classified 9,900,000 fragments; elapsed=4333.2s
+[Wxiamen/SRR39271687] query streamed 1,200,000 fragments
+[Wxiamen/SRR39271681] query classified 10,000,000 fragments; elapsed=4339.0s
+[Wxiamen/SRR39271687] query streamed 1,300,000 fragments
+[Wxiamen/SRR39271681] query classified 10,100,000 fragments; elapsed=4344.2s
+[Wxiamen/SRR39271681] query classified 10,200,000 fragments; elapsed=4349.1s
+[Wxiamen/SRR39271687] query streamed 1,400,000 fragments
+[Wxiamen/SRR39271687] query streamed 1,500,000 fragments
+[Wxiamen/SRR39271681] query classified 10,300,000 fragments; elapsed=4355.1s
+[Wxiamen/SRR39271687] query streamed 1,600,000 fragments
+[Wxiamen/SRR39271681] query classified 10,400,000 fragments; elapsed=4361.5s
+[Wxiamen/SRR39271687] query streamed 1,700,000 fragments
+[Wxiamen/SRR39271681] query classified 10,500,000 fragments; elapsed=4366.9s
+[Wxiamen/SRR39271687] query streamed 1,800,000 fragments
+[Wxiamen/SRR39271681] query classified 10,600,000 fragments; elapsed=4373.5s
+[Wxiamen/SRR39271687] query streamed 1,900,000 fragments
+[Wxiamen/SRR39271681] query classified 10,700,000 fragments; elapsed=4379.5s
+[Wxiamen/SRR39271687] query streamed 2,000,000 fragments
+[Wxiamen/SRR39271681] query classified 10,800,000 fragments; elapsed=4385.1s
+[Wxiamen/SRR39271687] query streamed 2,100,000 fragments
+[Wxiamen/SRR39271681] query classified 10,900,000 fragments; elapsed=4390.1s
+[Wxiamen/SRR39271681] query classified 11,000,000 fragments; elapsed=4395.5s
+[Wxiamen/SRR39271688] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 11,100,000 fragments; elapsed=4401.2s
+[Wxiamen/SRR39271688] query streamed 200,000 fragments
+[Wxiamen/SRR39271681] query classified 11,200,000 fragments; elapsed=4407.4s
+[Wxiamen/SRR39271688] query streamed 300,000 fragments
+[Wxiamen/SRR39271681] query classified 11,300,000 fragments; elapsed=4411.8s
+[Wxiamen/SRR39271688] query streamed 400,000 fragments
+[Wxiamen/SRR39271681] query classified 11,400,000 fragments; elapsed=4417.9s
+[Wxiamen/SRR39271688] query streamed 500,000 fragments
+[Wxiamen/SRR39271681] query classified 11,500,000 fragments; elapsed=4424.0s
+[Wxiamen/SRR39271688] query streamed 600,000 fragments
+[Wxiamen/SRR39271681] query classified 11,600,000 fragments; elapsed=4429.4s
+[Wxiamen/SRR39271688] query streamed 700,000 fragments
+[Wxiamen/SRR39271681] query classified 11,700,000 fragments; elapsed=4436.0s
+[Wxiamen/SRR39271688] query streamed 800,000 fragments
+[Wxiamen/SRR39271681] query classified 11,800,000 fragments; elapsed=4442.1s
+[Wxiamen/SRR39271688] query streamed 900,000 fragments
+[Wxiamen/SRR39271681] query classified 11,900,000 fragments; elapsed=4447.9s
+[Wxiamen/SRR39271688] query streamed 1,000,000 fragments
+[Wxiamen/SRR39271681] query classified 12,000,000 fragments; elapsed=4453.6s
+[Wxiamen/SRR39271688] query streamed 1,100,000 fragments
+[Wxiamen/SRR39271681] query classified 12,100,000 fragments; elapsed=4458.4s
+[Wxiamen/SRR39271688] query streamed 1,200,000 fragments
+[Wxiamen/SRR39271681] query classified 12,200,000 fragments; elapsed=4463.3s
+[Wxiamen/SRR39271688] query streamed 1,300,000 fragments
+[Wxiamen/SRR39271681] query classified 12,300,000 fragments; elapsed=4467.4s
+[Wxiamen/SRR39271688] query streamed 1,400,000 fragments
+[Wxiamen/SRR39271681] query classified 12,400,000 fragments; elapsed=4473.0s
+[Wxiamen/SRR39271688] query streamed 1,500,000 fragments
+[Wxiamen/SRR39271681] query classified 12,500,000 fragments; elapsed=4478.1s
+[Wxiamen/SRR39271688] query streamed 1,600,000 fragments
+[Wxiamen/SRR39271681] query classified 12,600,000 fragments; elapsed=4483.3s
+[Wxiamen/SRR39271688] query streamed 1,700,000 fragments
+[Wxiamen/SRR39271681] query classified 12,700,000 fragments; elapsed=4487.9s
+[Wxiamen/SRR39271688] query streamed 1,800,000 fragments
+[Wxiamen/SRR39271681] query classified 12,800,000 fragments; elapsed=4492.8s
+[Wxiamen/SRR39271688] query streamed 1,900,000 fragments
+[Wxiamen/SRR39271681] query classified 12,900,000 fragments; elapsed=4497.9s
+[Wxiamen/SRR39271689] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 13,000,000 fragments; elapsed=4502.2s
+[Wxiamen/SRR39271689] query streamed 200,000 fragments
+[Wxiamen/SRR39271681] query classified 13,100,000 fragments; elapsed=4506.0s
+[Wxiamen/SRR39271689] query streamed 300,000 fragments
+[Wxiamen/SRR39271681] query classified 13,200,000 fragments; elapsed=4509.7s
+[Wxiamen/SRR39271689] query streamed 400,000 fragments
+[Wxiamen/SRR39271681] query classified 13,300,000 fragments; elapsed=4513.7s
+[Wxiamen/SRR39271689] query streamed 500,000 fragments
+[Wxiamen/SRR39271681] query classified 13,400,000 fragments; elapsed=4518.6s
+[Wxiamen/SRR39271681] query classified 13,500,000 fragments; elapsed=4523.8s
+[Wxiamen/SRR39271689] query streamed 600,000 fragments
+[Wxiamen/SRR39271689] query streamed 700,000 fragments
+[Wxiamen/SRR39271681] query classified 13,600,000 fragments; elapsed=4529.5s
+[Wxiamen/SRR39271689] query streamed 800,000 fragments
+[Wxiamen/SRR39271681] query classified 13,700,000 fragments; elapsed=4534.6s
+[Wxiamen/SRR39271689] query streamed 900,000 fragments
+[Wxiamen/SRR39271681] query classified 13,800,000 fragments; elapsed=4539.9s
+[Wxiamen/SRR39271689] query streamed 1,000,000 fragments
+[Wxiamen/SRR39271681] query classified 13,900,000 fragments; elapsed=4545.5s
+[Wxiamen/SRR39271689] query streamed 1,100,000 fragments
+[Wxiamen/SRR39271681] query classified 14,000,000 fragments; elapsed=4550.0s
+[Wxiamen/SRR39271689] query streamed 1,200,000 fragments
+[Wxiamen/SRR39271681] query classified 14,100,000 fragments; elapsed=4555.1s
+[Wxiamen/SRR39271689] query streamed 1,300,000 fragments
+[Wxiamen/SRR39271681] query classified 14,200,000 fragments; elapsed=4559.9s
+[Wxiamen/SRR39271689] query streamed 1,400,000 fragments
+[Wxiamen/SRR39271681] query classified 14,300,000 fragments; elapsed=4565.1s
+[Wxiamen/SRR39271689] query streamed 1,500,000 fragments
+[Wxiamen/SRR39271681] query classified 14,400,000 fragments; elapsed=4570.1s
+[Wxiamen/SRR39271689] query streamed 1,600,000 fragments
+[Wxiamen/SRR39271681] query classified 14,500,000 fragments; elapsed=4575.2s
+[Wxiamen/SRR39271681] query classified 14,600,000 fragments; elapsed=4578.8s
+[Wxiamen/SRR39271689] query streamed 1,700,000 fragments
+[Wxiamen/SRR39271681] query classified 14,700,000 fragments; elapsed=4582.9s
+[Wxiamen/SRR39271689] query streamed 1,800,000 fragments
+[Wxiamen/SRR39271690] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 14,800,000 fragments; elapsed=4587.3s
+[Wxiamen/SRR39271690] query streamed 200,000 fragments
+[Wxiamen/SRR39271681] query classified 14,900,000 fragments; elapsed=4592.9s
+[Wxiamen/SRR39271690] query streamed 300,000 fragments
+[Wxiamen/SRR39271681] query classified 15,000,000 fragments; elapsed=4596.5s
+[Wxiamen/SRR39271690] query streamed 400,000 fragments
+[Wxiamen/SRR39271681] query classified 15,100,000 fragments; elapsed=4601.5s
+[Wxiamen/SRR39271690] query streamed 500,000 fragments
+[Wxiamen/SRR39271681] query classified 15,200,000 fragments; elapsed=4605.6s
+[Wxiamen/SRR39271690] query streamed 600,000 fragments
+[Wxiamen/SRR39271681] query classified 15,300,000 fragments; elapsed=4610.0s
+[Wxiamen/SRR39271690] query streamed 700,000 fragments
+[Wxiamen/SRR39271681] query classified 15,400,000 fragments; elapsed=4614.6s
+[Wxiamen/SRR39271690] query streamed 800,000 fragments
+[Wxiamen/SRR39271681] query classified 15,500,000 fragments; elapsed=4619.8s
+[Wxiamen/SRR39271690] query streamed 900,000 fragments
+[Wxiamen/SRR39271681] query classified 15,600,000 fragments; elapsed=4624.7s
+[Wxiamen/SRR39271690] query streamed 1,000,000 fragments
+[Wxiamen/SRR39271681] query classified 15,700,000 fragments; elapsed=4629.4s
+[Wxiamen/SRR39271681] query classified 15,800,000 fragments; elapsed=4634.3s
+[Wxiamen/SRR39271690] query streamed 1,100,000 fragments
+[Wxiamen/SRR39271690] query streamed 1,200,000 fragments
+[Wxiamen/SRR39271681] query classified 15,900,000 fragments; elapsed=4639.6s
+[Wxiamen/SRR39271690] query streamed 1,300,000 fragments
+[Wxiamen/SRR39271681] query classified 16,000,000 fragments; elapsed=4644.4s
+[Wxiamen/SRR39271690] query streamed 1,400,000 fragments
+[Wxiamen/SRR39271681] query classified 16,100,000 fragments; elapsed=4649.8s
+[Wxiamen/SRR39271690] query streamed 1,500,000 fragments
+[Wxiamen/SRR39271681] query classified 16,200,000 fragments; elapsed=4654.9s
+RANKED 2026-11-28T06:01:33+00:00 sample=Wxiamen/SRR39271681 phase=query_input start elapsed_s=0.0 pairs=0 prepared=True
+RANKED 2026-11-28T06:01:33+00:00 sample=Wxiamen/SRR39271681 phase=query_input done elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T06:01:33+00:00 sample=Wxiamen/SRR39271681 phase=select_panel start elapsed_s=0.0 pairs=0 expected=2568035
+RANKED 2026-11-28T06:06:33+00:00 sample=Wxiamen/SRR39271681 phase=select_panel running elapsed_s=300.0 pairs=0
+RANKED 2026-11-28T06:07:36+00:00 sample=Wxiamen/SRR39271681 phase=select_panel done elapsed_s=363.0 pairs=0
+RANKED 2026-11-28T06:07:36+00:00 sample=Wxiamen/SRR39271681 phase=panel_lookup start elapsed_s=0.0 pairs=0 references=22
+RANKED 2026-11-28T06:07:36+00:00 sample=Wxiamen/SRR39271681 phase=panel_lookup done elapsed_s=0.1 pairs=0
+RANKED 2026-11-28T06:07:36+00:00 sample=Wxiamen/SRR39271681 phase=panel_fasta start elapsed_s=0.0 pairs=0 cache=miss
+RANKED 2026-11-28T06:11:33+00:00 sample=Wxiamen/SRR39271681 phase=panel_fasta running elapsed_s=237.0 pairs=0
+[lock] waiting 60s: /work/sph-huangj/analysis/metag/main/ranked/cache/alignment/locks/taxon-4442-9.lock
+RANKED 2026-11-28T06:16:33+00:00 sample=Wxiamen/SRR39271681 phase=panel_fasta running elapsed_s=537.0 pairs=0
+[lock] waiting 120s: /work/sph-huangj/analysis/metag/main/ranked/cache/alignment/locks/taxon-4442-9.lock
+[lock] waiting 60s: /work/sph-huangj/analysis/metag/main/ranked/cache/alignment/locks/taxon-3369-11.lock
+[lock] waiting 120s: /work/sph-huangj/analysis/metag/main/ranked/cache/alignment/locks/taxon-3369-11.lock
+[lock] waiting 180s: /work/sph-huangj/analysis/metag/main/ranked/cache/alignment/locks/taxon-3369-11.lock
+RANKED 2026-11-28T06:21:33+00:00 sample=Wxiamen/SRR39271681 phase=panel_fasta running elapsed_s=837.0 pairs=0
+[lock] waiting 240s: /work/sph-huangj/analysis/metag/main/ranked/cache/alignment/locks/taxon-3369-11.lock
+[lock] waiting 301s: /work/sph-huangj/analysis/metag/main/ranked/cache/alignment/locks/taxon-3369-11.lock
+[lock] waiting 361s: /work/sph-huangj/analysis/metag/main/ranked/cache/alignment/locks/taxon-3369-11.lock
+RANKED 2026-11-28T06:26:33+00:00 sample=Wxiamen/SRR39271681 phase=panel_fasta running elapsed_s=1137.0 pairs=0
+RANKED 2026-11-28T06:26:42+00:00 sample=Wxiamen/SRR39271681 phase=panel_fasta done elapsed_s=1146.7 pairs=0
+RANKED 2026-11-28T06:26:42+00:00 sample=Wxiamen/SRR39271681 phase=build_mmi start elapsed_s=0.0 pairs=0 bases=25613343720 threads=18
+RANKED 2026-11-28T06:31:33+00:00 sample=Wxiamen/SRR39271681 phase=build_mmi running elapsed_s=290.3 pairs=0
+RANKED 2026-11-28T06:36:33+00:00 sample=Wxiamen/SRR39271681 phase=build_mmi running elapsed_s=590.3 pairs=0
+RANKED 2026-11-28T06:41:33+00:00 sample=Wxiamen/SRR39271681 phase=build_mmi running elapsed_s=890.3 pairs=0
+RANKED 2026-11-28T06:46:33+00:00 sample=Wxiamen/SRR39271681 phase=build_mmi running elapsed_s=1190.3 pairs=0
+RANKED 2026-11-28T06:49:18+00:00 sample=Wxiamen/SRR39271681 phase=build_mmi done elapsed_s=1356.0 pairs=0
+RANKED 2026-11-28T06:49:18+00:00 sample=Wxiamen/SRR39271681 phase=mapper_setup start elapsed_s=0.0 pairs=0 index=/work/sph-huangj/analysis/metag/main/ranked/cache/alignment/indexes/panel-1/reference.mmi cached=True hit=False reason=none bases=25613343720
+RANKED 2026-11-28T06:49:23+00:00 sample=Wxiamen/SRR39271681 phase=mapper_setup done elapsed_s=4.2 pairs=0
+RANKED 2026-11-28T06:49:23+00:00 sample=Wxiamen/SRR39271681 phase=mapper_to_first_sam start elapsed_s=0.0 pairs=0 pid=434159 threads=18
+RANKED 2026-11-28T06:51:33+00:00 sample=Wxiamen/SRR39271681 phase=mapper_to_first_sam running elapsed_s=130.0 pairs=0 pid=434159 cpu_s=128.7 major_faults=0 rss_gib=34.33 read_bytes=0
+RANKED 2026-11-28T06:55:03+00:00 sample=Wxiamen/SRR39271681 phase=mapper_to_first_sam done elapsed_s=340.2 pairs=0
+RANKED 2026-11-28T06:55:03+00:00 sample=Wxiamen/SRR39271681 phase=sam_to_first_pair start elapsed_s=0.0 pairs=0 pid=434159
+RANKED 2026-11-28T06:56:29+00:00 sample=Wxiamen/SRR39271681 phase=sam_to_first_pair done elapsed_s=86.0 pairs=0
+RANKED 2026-11-28T06:56:29+00:00 sample=Wxiamen/SRR39271681 phase=mapping_pairs start elapsed_s=0.0 pairs=0 pid=434159 expected=2568035
+RANKED 2026-11-28T06:56:33+00:00 sample=Wxiamen/SRR39271681 phase=mapping_pairs running elapsed_s=3.8 pairs=100000 pid=434159 cpu_s=674.6 major_faults=0 rss_gib=98.02 read_bytes=0
+RANKED 2026-11-28T07:01:33+00:00 sample=Wxiamen/SRR39271681 phase=mapping_pairs running elapsed_s=303.9 pairs=1200000 pid=434159 cpu_s=2331.8 major_faults=0 rss_gib=98.24 read_bytes=0
+RANKED 2026-11-28T07:02:22+00:00 sample=Wxiamen/SRR39271681 phase=mapping_pairs done elapsed_s=353.4 pairs=2568035
+RANKED 2026-11-28T07:02:22+00:00 sample=Wxiamen/SRR39271681 phase=write_bins start elapsed_s=0.0 pairs=0 expected=2568035
+RANKED 2026-11-28T07:06:33+00:00 sample=Wxiamen/SRR39271681 phase=write_bins running elapsed_s=250.5 pairs=1900000
+RANKED 2026-11-28T07:07:55+00:00 sample=Wxiamen/SRR39271681 phase=write_bins done elapsed_s=333.2 pairs=2568035
+RANKED 2026-11-28T07:07:55+00:00 sample=Wxiamen/SRR39271681 phase=flush_bins start elapsed_s=0.0 pairs=0 bins=4863
+RANKED 2026-11-28T07:08:15+00:00 sample=Wxiamen/SRR39271681 phase=flush_bins done elapsed_s=19.9 pairs=0
+RANKED 2026-11-28T07:08:15+00:00 sample=Wxiamen/SRR39271681 phase=finish_tables start elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T07:08:16+00:00 sample=Wxiamen/SRR39271681 phase=finish_tables done elapsed_s=0.3 pairs=0
+Published /work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271681
+RANKED 2026-11-28T07:08:16+00:00 sample=Wxiamen/SRR39271682 phase=query_input start elapsed_s=0.0 pairs=0 prepared=True
+RANKED 2026-11-28T07:08:16+00:00 sample=Wxiamen/SRR39271682 phase=query_input done elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T07:08:16+00:00 sample=Wxiamen/SRR39271682 phase=select_panel start elapsed_s=0.0 pairs=0 expected=1963353
+RANKED 2026-11-28T07:10:10+00:00 sample=Wxiamen/SRR39271682 phase=select_panel done elapsed_s=114.1 pairs=0
+RANKED 2026-11-28T07:10:10+00:00 sample=Wxiamen/SRR39271682 phase=panel_lookup start elapsed_s=0.0 pairs=0 references=22
+RANKED 2026-11-28T07:10:10+00:00 sample=Wxiamen/SRR39271682 phase=panel_lookup done elapsed_s=0.1 pairs=0
+RANKED 2026-11-28T07:10:10+00:00 sample=Wxiamen/SRR39271682 phase=panel_fasta start elapsed_s=0.0 pairs=0 cache=miss
+RANKED 2026-11-28T07:13:16+00:00 sample=Wxiamen/SRR39271682 phase=panel_fasta running elapsed_s=185.8 pairs=0
+RANKED 2026-11-28T07:18:16+00:00 sample=Wxiamen/SRR39271682 phase=panel_fasta running elapsed_s=485.8 pairs=0
+RANKED 2026-11-28T07:19:06+00:00 sample=Wxiamen/SRR39271682 phase=panel_fasta done elapsed_s=535.3 pairs=0
+RANKED 2026-11-28T07:19:06+00:00 sample=Wxiamen/SRR39271682 phase=build_mmi start elapsed_s=0.0 pairs=0 bases=25767356327 threads=18
+RANKED 2026-11-28T07:23:16+00:00 sample=Wxiamen/SRR39271682 phase=build_mmi running elapsed_s=250.5 pairs=0
+RANKED 2026-11-28T07:28:16+00:00 sample=Wxiamen/SRR39271682 phase=build_mmi running elapsed_s=550.5 pairs=0
+RANKED 2026-11-28T07:33:16+00:00 sample=Wxiamen/SRR39271682 phase=build_mmi running elapsed_s=850.5 pairs=0
+RANKED 2026-11-28T07:38:16+00:00 sample=Wxiamen/SRR39271682 phase=build_mmi running elapsed_s=1150.5 pairs=0
+RANKED 2026-11-28T07:43:16+00:00 sample=Wxiamen/SRR39271682 phase=build_mmi running elapsed_s=1450.5 pairs=0
+RANKED 2026-11-28T07:44:28+00:00 sample=Wxiamen/SRR39271682 phase=build_mmi done elapsed_s=1522.3 pairs=0
+RANKED 2026-11-28T07:44:28+00:00 sample=Wxiamen/SRR39271682 phase=mapper_setup start elapsed_s=0.0 pairs=0 index=/work/sph-huangj/analysis/metag/main/ranked/cache/alignment/indexes/panel-3/reference.mmi cached=True hit=False reason=none bases=25767356327
+RANKED 2026-11-28T07:44:29+00:00 sample=Wxiamen/SRR39271682 phase=mapper_setup done elapsed_s=1.0 pairs=0
+RANKED 2026-11-28T07:44:29+00:00 sample=Wxiamen/SRR39271682 phase=mapper_to_first_sam start elapsed_s=0.0 pairs=0 pid=450834 threads=18
+RANKED 2026-11-28T07:48:16+00:00 sample=Wxiamen/SRR39271682 phase=mapper_to_first_sam running elapsed_s=227.3 pairs=0 pid=450834 cpu_s=224.7 major_faults=0 rss_gib=74.13 read_bytes=0
+RANKED 2026-11-28T07:49:05+00:00 sample=Wxiamen/SRR39271682 phase=mapper_to_first_sam done elapsed_s=275.8 pairs=0
+RANKED 2026-11-28T07:49:05+00:00 sample=Wxiamen/SRR39271682 phase=sam_to_first_pair start elapsed_s=0.0 pairs=0 pid=450834
+RANKED 2026-11-28T07:49:18+00:00 sample=Wxiamen/SRR39271682 phase=sam_to_first_pair done elapsed_s=13.3 pairs=0
+RANKED 2026-11-28T07:49:18+00:00 sample=Wxiamen/SRR39271682 phase=mapping_pairs start elapsed_s=0.0 pairs=0 pid=450834 expected=1963353
+RANKED 2026-11-28T07:50:34+00:00 sample=Wxiamen/SRR39271682 phase=mapping_pairs done elapsed_s=75.7 pairs=1963353
+RANKED 2026-11-28T07:50:34+00:00 sample=Wxiamen/SRR39271682 phase=write_bins start elapsed_s=0.0 pairs=0 expected=1963353
+RANKED 2026-11-28T07:53:13+00:00 sample=Wxiamen/SRR39271682 phase=write_bins done elapsed_s=159.1 pairs=1963353
+RANKED 2026-11-28T07:53:13+00:00 sample=Wxiamen/SRR39271682 phase=flush_bins start elapsed_s=0.0 pairs=0 bins=2990
+RANKED 2026-11-28T07:53:16+00:00 sample=Wxiamen/SRR39271682 phase=flush_bins running elapsed_s=3.5 pairs=0
+RANKED 2026-11-28T07:53:23+00:00 sample=Wxiamen/SRR39271682 phase=flush_bins done elapsed_s=10.1 pairs=0
+RANKED 2026-11-28T07:53:23+00:00 sample=Wxiamen/SRR39271682 phase=finish_tables start elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T07:53:23+00:00 sample=Wxiamen/SRR39271682 phase=finish_tables done elapsed_s=0.4 pairs=0
+Published /work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271682
+RANKED 2026-11-28T07:53:24+00:00 sample=Wxiamen/SRR39271683 phase=query_input start elapsed_s=0.0 pairs=0 prepared=True
+RANKED 2026-11-28T07:53:24+00:00 sample=Wxiamen/SRR39271683 phase=query_input done elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T07:53:24+00:00 sample=Wxiamen/SRR39271683 phase=select_panel start elapsed_s=0.0 pairs=0 expected=702815
+RANKED 2026-11-28T07:55:03+00:00 sample=Wxiamen/SRR39271683 phase=select_panel done elapsed_s=99.3 pairs=0
+RANKED 2026-11-28T07:55:03+00:00 sample=Wxiamen/SRR39271683 phase=panel_lookup start elapsed_s=0.0 pairs=0 references=25
+RANKED 2026-11-28T07:55:03+00:00 sample=Wxiamen/SRR39271683 phase=panel_lookup done elapsed_s=0.1 pairs=0
+RANKED 2026-11-28T07:55:03+00:00 sample=Wxiamen/SRR39271683 phase=panel_fasta start elapsed_s=0.0 pairs=0 cache=miss
+RANKED 2026-11-28T07:58:24+00:00 sample=Wxiamen/SRR39271683 phase=panel_fasta running elapsed_s=200.6 pairs=0
+RANKED 2026-11-28T08:02:47+00:00 sample=Wxiamen/SRR39271683 phase=panel_fasta done elapsed_s=464.0 pairs=0
+RANKED 2026-11-28T08:02:47+00:00 sample=Wxiamen/SRR39271683 phase=build_mmi start elapsed_s=0.0 pairs=0 bases=25769137087 threads=18
+RANKED 2026-11-28T08:03:24+00:00 sample=Wxiamen/SRR39271683 phase=build_mmi running elapsed_s=36.6 pairs=0
+RANKED 2026-11-28T08:08:24+00:00 sample=Wxiamen/SRR39271683 phase=build_mmi running elapsed_s=336.6 pairs=0
+RANKED 2026-11-28T08:13:24+00:00 sample=Wxiamen/SRR39271683 phase=build_mmi running elapsed_s=636.6 pairs=0
+RANKED 2026-11-28T08:18:24+00:00 sample=Wxiamen/SRR39271683 phase=build_mmi running elapsed_s=936.6 pairs=0
+RANKED 2026-11-28T08:23:24+00:00 sample=Wxiamen/SRR39271683 phase=build_mmi running elapsed_s=1236.6 pairs=0
+RANKED 2026-11-28T08:27:21+00:00 sample=Wxiamen/SRR39271683 phase=build_mmi done elapsed_s=1473.4 pairs=0
+RANKED 2026-11-28T08:27:21+00:00 sample=Wxiamen/SRR39271683 phase=mapper_setup start elapsed_s=0.0 pairs=0 index=/work/sph-huangj/analysis/metag/main/ranked/cache/alignment/indexes/panel-4/reference.mmi cached=True hit=False reason=none bases=25769137087
+RANKED 2026-11-28T08:27:22+00:00 sample=Wxiamen/SRR39271683 phase=mapper_setup done elapsed_s=1.0 pairs=0
+RANKED 2026-11-28T08:27:22+00:00 sample=Wxiamen/SRR39271683 phase=mapper_to_first_sam start elapsed_s=0.0 pairs=0 pid=467653 threads=18
+RANKED 2026-11-28T08:28:24+00:00 sample=Wxiamen/SRR39271683 phase=mapper_to_first_sam running elapsed_s=62.2 pairs=0 pid=467653 cpu_s=61.5 major_faults=0 rss_gib=20.79 read_bytes=0
+RANKED 2026-11-28T08:31:53+00:00 sample=Wxiamen/SRR39271683 phase=mapper_to_first_sam done elapsed_s=271.6 pairs=0
+RANKED 2026-11-28T08:31:53+00:00 sample=Wxiamen/SRR39271683 phase=sam_to_first_pair start elapsed_s=0.0 pairs=0 pid=467653
+RANKED 2026-11-28T08:32:00+00:00 sample=Wxiamen/SRR39271683 phase=sam_to_first_pair done elapsed_s=7.0 pairs=0
+RANKED 2026-11-28T08:32:00+00:00 sample=Wxiamen/SRR39271683 phase=mapping_pairs start elapsed_s=0.0 pairs=0 pid=467653 expected=702815
+RANKED 2026-11-28T08:32:28+00:00 sample=Wxiamen/SRR39271683 phase=mapping_pairs done elapsed_s=28.0 pairs=702815
+RANKED 2026-11-28T08:32:28+00:00 sample=Wxiamen/SRR39271683 phase=write_bins start elapsed_s=0.0 pairs=0 expected=702815
+RANKED 2026-11-28T08:33:24+00:00 sample=Wxiamen/SRR39271683 phase=write_bins running elapsed_s=55.5 pairs=400000
+RANKED 2026-11-28T08:34:20+00:00 sample=Wxiamen/SRR39271683 phase=write_bins done elapsed_s=112.1 pairs=702815
+RANKED 2026-11-28T08:34:20+00:00 sample=Wxiamen/SRR39271683 phase=flush_bins start elapsed_s=0.0 pairs=0 bins=3928
+RANKED 2026-11-28T08:34:37+00:00 sample=Wxiamen/SRR39271683 phase=flush_bins done elapsed_s=16.2 pairs=0
+RANKED 2026-11-28T08:34:37+00:00 sample=Wxiamen/SRR39271683 phase=finish_tables start elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T08:34:37+00:00 sample=Wxiamen/SRR39271683 phase=finish_tables done elapsed_s=0.2 pairs=0
+Published /work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271683
+RANKED 2026-11-28T08:34:38+00:00 sample=Wxiamen/SRR39271684 phase=query_input start elapsed_s=0.0 pairs=0 prepared=True
+RANKED 2026-11-28T08:34:38+00:00 sample=Wxiamen/SRR39271684 phase=query_input done elapsed_s=0.1 pairs=0
+RANKED 2026-11-28T08:34:38+00:00 sample=Wxiamen/SRR39271684 phase=select_panel start elapsed_s=0.0 pairs=0 expected=1209887
+RANKED 2026-11-28T08:36:19+00:00 sample=Wxiamen/SRR39271684 phase=select_panel done elapsed_s=101.8 pairs=0
+RANKED 2026-11-28T08:36:19+00:00 sample=Wxiamen/SRR39271684 phase=panel_lookup start elapsed_s=0.0 pairs=0 references=21
+RANKED 2026-11-28T08:36:19+00:00 sample=Wxiamen/SRR39271684 phase=panel_lookup done elapsed_s=0.1 pairs=0
+RANKED 2026-11-28T08:36:19+00:00 sample=Wxiamen/SRR39271684 phase=panel_fasta start elapsed_s=0.0 pairs=0 cache=miss
+RANKED 2026-11-28T08:39:38+00:00 sample=Wxiamen/SRR39271684 phase=panel_fasta running elapsed_s=198.0 pairs=0
+RANKED 2026-11-28T08:43:27+00:00 sample=Wxiamen/SRR39271684 phase=panel_fasta done elapsed_s=427.5 pairs=0
+RANKED 2026-11-28T08:43:27+00:00 sample=Wxiamen/SRR39271684 phase=build_mmi start elapsed_s=0.0 pairs=0 bases=25764227509 threads=18
+RANKED 2026-11-28T08:44:38+00:00 sample=Wxiamen/SRR39271684 phase=build_mmi running elapsed_s=70.6 pairs=0
+RANKED 2026-11-28T08:49:38+00:00 sample=Wxiamen/SRR39271684 phase=build_mmi running elapsed_s=370.6 pairs=0
+RANKED 2026-11-28T08:54:38+00:00 sample=Wxiamen/SRR39271684 phase=build_mmi running elapsed_s=670.6 pairs=0
+RANKED 2026-11-28T08:59:38+00:00 sample=Wxiamen/SRR39271684 phase=build_mmi running elapsed_s=970.6 pairs=0
+RANKED 2026-11-28T09:04:38+00:00 sample=Wxiamen/SRR39271684 phase=build_mmi running elapsed_s=1270.6 pairs=0
+RANKED 2026-11-28T09:06:58+00:00 sample=Wxiamen/SRR39271684 phase=build_mmi done elapsed_s=1411.4 pairs=0
+RANKED 2026-11-28T09:06:58+00:00 sample=Wxiamen/SRR39271684 phase=mapper_setup start elapsed_s=0.0 pairs=0 index=/work/sph-huangj/analysis/metag/main/ranked/cache/alignment/indexes/panel-6/reference.mmi cached=True hit=False reason=none bases=25764227509
+RANKED 2026-11-28T09:07:04+00:00 sample=Wxiamen/SRR39271684 phase=mapper_setup done elapsed_s=5.1 pairs=0
+RANKED 2026-11-28T09:07:04+00:00 sample=Wxiamen/SRR39271684 phase=mapper_to_first_sam start elapsed_s=0.0 pairs=0 pid=479839 threads=18
+RANKED 2026-11-28T09:09:38+00:00 sample=Wxiamen/SRR39271684 phase=mapper_to_first_sam running elapsed_s=154.0 pairs=0 pid=479839 cpu_s=152.6 major_faults=0 rss_gib=40.47 read_bytes=0
+RANKED 2026-11-28T09:12:43+00:00 sample=Wxiamen/SRR39271684 phase=mapper_to_first_sam done elapsed_s=339.1 pairs=0
+RANKED 2026-11-28T09:12:43+00:00 sample=Wxiamen/SRR39271684 phase=sam_to_first_pair start elapsed_s=0.0 pairs=0 pid=479839
+RANKED 2026-11-28T09:14:38+00:00 sample=Wxiamen/SRR39271684 phase=sam_to_first_pair running elapsed_s=114.9 pairs=0 pid=479839 cpu_s=887.7 major_faults=0 rss_gib=97.10 read_bytes=0
+RANKED 2026-11-28T09:18:15+00:00 sample=Wxiamen/SRR39271684 phase=sam_to_first_pair done elapsed_s=332.0 pairs=0
+RANKED 2026-11-28T09:18:15+00:00 sample=Wxiamen/SRR39271684 phase=mapping_pairs start elapsed_s=0.0 pairs=0 pid=479839 expected=1209887
+RANKED 2026-11-28T09:19:38+00:00 sample=Wxiamen/SRR39271684 phase=mapping_pairs running elapsed_s=82.9 pairs=200000 pid=479839 cpu_s=2365.0 major_faults=0 rss_gib=97.23 read_bytes=0
+RANKED 2026-11-28T09:24:38+00:00 sample=Wxiamen/SRR39271684 phase=mapping_pairs running elapsed_s=382.9 pairs=500000 pid=479839 cpu_s=3717.5 major_faults=0 rss_gib=97.32 read_bytes=0
+RANKED 2026-11-28T09:29:19+00:00 sample=Wxiamen/SRR39271684 phase=mapping_pairs done elapsed_s=664.1 pairs=1209887
+RANKED 2026-11-28T09:29:19+00:00 sample=Wxiamen/SRR39271684 phase=write_bins start elapsed_s=0.0 pairs=0 expected=1209887
+RANKED 2026-11-28T09:29:38+00:00 sample=Wxiamen/SRR39271684 phase=write_bins running elapsed_s=18.8 pairs=400000
+RANKED 2026-11-28T09:30:36+00:00 sample=Wxiamen/SRR39271684 phase=write_bins done elapsed_s=77.0 pairs=1209887
+RANKED 2026-11-28T09:30:36+00:00 sample=Wxiamen/SRR39271684 phase=flush_bins start elapsed_s=0.0 pairs=0 bins=2952
+RANKED 2026-11-28T09:30:49+00:00 sample=Wxiamen/SRR39271684 phase=flush_bins done elapsed_s=13.4 pairs=0
+RANKED 2026-11-28T09:30:49+00:00 sample=Wxiamen/SRR39271684 phase=finish_tables start elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T09:30:49+00:00 sample=Wxiamen/SRR39271684 phase=finish_tables done elapsed_s=0.4 pairs=0
+Published /work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271684
+RANKED 2026-11-28T09:30:50+00:00 sample=Wxiamen/SRR39271685 phase=query_input start elapsed_s=0.0 pairs=0 prepared=True
+RANKED 2026-11-28T09:30:50+00:00 sample=Wxiamen/SRR39271685 phase=query_input done elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T09:30:50+00:00 sample=Wxiamen/SRR39271685 phase=select_panel start elapsed_s=0.0 pairs=0 expected=1318821
+RANKED 2026-11-28T09:32:36+00:00 sample=Wxiamen/SRR39271685 phase=select_panel done elapsed_s=106.3 pairs=0
+RANKED 2026-11-28T09:32:36+00:00 sample=Wxiamen/SRR39271685 phase=panel_lookup start elapsed_s=0.0 pairs=0 references=10
+RANKED 2026-11-28T09:32:37+00:00 sample=Wxiamen/SRR39271685 phase=panel_lookup done elapsed_s=0.1 pairs=0
+RANKED 2026-11-28T09:32:37+00:00 sample=Wxiamen/SRR39271685 phase=panel_fasta start elapsed_s=0.0 pairs=0 cache=miss
+RANKED 2026-11-28T09:35:50+00:00 sample=Wxiamen/SRR39271685 phase=panel_fasta running elapsed_s=193.6 pairs=0
+RANKED 2026-11-28T09:36:46+00:00 sample=Wxiamen/SRR39271685 phase=panel_fasta done elapsed_s=249.3 pairs=0
+RANKED 2026-11-28T09:36:46+00:00 sample=Wxiamen/SRR39271685 phase=build_mmi start elapsed_s=0.0 pairs=0 bases=25760462927 threads=18
+RANKED 2026-11-28T09:40:50+00:00 sample=Wxiamen/SRR39271685 phase=build_mmi running elapsed_s=244.3 pairs=0
+RANKED 2026-11-28T09:45:50+00:00 sample=Wxiamen/SRR39271685 phase=build_mmi running elapsed_s=544.3 pairs=0
+RANKED 2026-11-28T09:50:50+00:00 sample=Wxiamen/SRR39271685 phase=build_mmi running elapsed_s=844.3 pairs=0
+RANKED 2026-11-28T09:55:50+00:00 sample=Wxiamen/SRR39271685 phase=build_mmi running elapsed_s=1144.3 pairs=0
+RANKED 2026-11-28T10:00:50+00:00 sample=Wxiamen/SRR39271685 phase=build_mmi running elapsed_s=1444.3 pairs=0
+RANKED 2026-11-28T10:05:07+00:00 sample=Wxiamen/SRR39271685 phase=build_mmi done elapsed_s=1701.6 pairs=0
+RANKED 2026-11-28T10:05:07+00:00 sample=Wxiamen/SRR39271685 phase=mapper_setup start elapsed_s=0.0 pairs=0 index=/work/sph-huangj/analysis/metag/main/ranked/cache/alignment/indexes/panel-7/reference.mmi cached=True hit=False reason=none bases=25760462927
+RANKED 2026-11-28T10:05:12+00:00 sample=Wxiamen/SRR39271685 phase=mapper_setup done elapsed_s=4.9 pairs=0
+RANKED 2026-11-28T10:05:12+00:00 sample=Wxiamen/SRR39271685 phase=mapper_to_first_sam start elapsed_s=0.0 pairs=0 pid=497829 threads=18
+RANKED 2026-11-28T10:05:50+00:00 sample=Wxiamen/SRR39271685 phase=mapper_to_first_sam running elapsed_s=37.8 pairs=0 pid=497829 cpu_s=37.4 major_faults=0 rss_gib=9.93 read_bytes=0
+RANKED 2026-11-28T10:10:40+00:00 sample=Wxiamen/SRR39271685 phase=mapper_to_first_sam done elapsed_s=328.0 pairs=0
+RANKED 2026-11-28T10:10:40+00:00 sample=Wxiamen/SRR39271685 phase=sam_to_first_pair start elapsed_s=0.0 pairs=0 pid=497829
+RANKED 2026-11-28T10:10:50+00:00 sample=Wxiamen/SRR39271685 phase=sam_to_first_pair running elapsed_s=9.8 pairs=0 pid=497829 cpu_s=352.7 major_faults=0 rss_gib=97.87 read_bytes=0
+RANKED 2026-11-28T10:13:32+00:00 sample=Wxiamen/SRR39271685 phase=sam_to_first_pair done elapsed_s=171.8 pairs=0
+RANKED 2026-11-28T10:13:32+00:00 sample=Wxiamen/SRR39271685 phase=mapping_pairs start elapsed_s=0.0 pairs=0 pid=497829 expected=1318821
+RANKED 2026-11-28T10:15:50+00:00 sample=Wxiamen/SRR39271685 phase=mapping_pairs running elapsed_s=138.0 pairs=200000 pid=497829 cpu_s=2332.6 major_faults=0 rss_gib=98.05 read_bytes=0
+RANKED 2026-11-28T10:20:50+00:00 sample=Wxiamen/SRR39271685 phase=mapping_pairs running elapsed_s=438.0 pairs=1000000 pid=497829 cpu_s=4809.4 major_faults=0 rss_gib=98.18 read_bytes=0
+RANKED 2026-11-28T10:21:43+00:00 sample=Wxiamen/SRR39271685 phase=mapping_pairs done elapsed_s=491.0 pairs=1318821
+RANKED 2026-11-28T10:21:43+00:00 sample=Wxiamen/SRR39271685 phase=write_bins start elapsed_s=0.0 pairs=0 expected=1318821
+RANKED 2026-11-28T10:23:20+00:00 sample=Wxiamen/SRR39271685 phase=write_bins done elapsed_s=97.4 pairs=1318821
+RANKED 2026-11-28T10:23:20+00:00 sample=Wxiamen/SRR39271685 phase=flush_bins start elapsed_s=0.0 pairs=0 bins=2892
+RANKED 2026-11-28T10:23:40+00:00 sample=Wxiamen/SRR39271685 phase=flush_bins done elapsed_s=19.9 pairs=0
+RANKED 2026-11-28T10:23:40+00:00 sample=Wxiamen/SRR39271685 phase=finish_tables start elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T10:23:41+00:00 sample=Wxiamen/SRR39271685 phase=finish_tables done elapsed_s=0.3 pairs=0
+Published /work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271685
+RANKED 2026-11-28T10:23:41+00:00 sample=Wxiamen/SRR39271686 phase=query_input start elapsed_s=0.0 pairs=0 prepared=True
+RANKED 2026-11-28T10:23:41+00:00 sample=Wxiamen/SRR39271686 phase=query_input done elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T10:23:41+00:00 sample=Wxiamen/SRR39271686 phase=select_panel start elapsed_s=0.0 pairs=0 expected=1057648
+RANKED 2026-11-28T10:25:43+00:00 sample=Wxiamen/SRR39271686 phase=select_panel done elapsed_s=122.1 pairs=0
+RANKED 2026-11-28T10:25:43+00:00 sample=Wxiamen/SRR39271686 phase=panel_lookup start elapsed_s=0.0 pairs=0 references=21
+RANKED 2026-11-28T10:25:43+00:00 sample=Wxiamen/SRR39271686 phase=panel_lookup done elapsed_s=0.1 pairs=0
+RANKED 2026-11-28T10:25:43+00:00 sample=Wxiamen/SRR39271686 phase=panel_fasta start elapsed_s=0.0 pairs=0 cache=miss
+RANKED 2026-11-28T10:28:41+00:00 sample=Wxiamen/SRR39271686 phase=panel_fasta running elapsed_s=177.9 pairs=0
+RANKED 2026-11-28T10:30:10+00:00 sample=Wxiamen/SRR39271686 phase=panel_fasta done elapsed_s=266.2 pairs=0
+RANKED 2026-11-28T10:30:10+00:00 sample=Wxiamen/SRR39271686 phase=build_mmi start elapsed_s=0.0 pairs=0 bases=25650435902 threads=18
+RANKED 2026-11-28T10:33:41+00:00 sample=Wxiamen/SRR39271686 phase=build_mmi running elapsed_s=211.7 pairs=0
+RANKED 2026-11-28T10:38:41+00:00 sample=Wxiamen/SRR39271686 phase=build_mmi running elapsed_s=511.7 pairs=0
+RANKED 2026-11-28T10:43:41+00:00 sample=Wxiamen/SRR39271686 phase=build_mmi running elapsed_s=811.7 pairs=0
+RANKED 2026-11-28T10:48:41+00:00 sample=Wxiamen/SRR39271686 phase=build_mmi running elapsed_s=1111.7 pairs=0
+RANKED 2026-11-28T10:51:41+00:00 sample=Wxiamen/SRR39271686 phase=build_mmi done elapsed_s=1291.1 pairs=0
+RANKED 2026-11-28T10:51:41+00:00 sample=Wxiamen/SRR39271686 phase=mapper_setup start elapsed_s=0.0 pairs=0 index=/work/sph-huangj/analysis/metag/main/ranked/cache/alignment/indexes/panel-9/reference.mmi cached=True hit=False reason=none bases=25650435902
+RANKED 2026-11-28T10:51:46+00:00 sample=Wxiamen/SRR39271686 phase=mapper_setup done elapsed_s=5.3 pairs=0
+RANKED 2026-11-28T10:51:46+00:00 sample=Wxiamen/SRR39271686 phase=mapper_to_first_sam start elapsed_s=0.0 pairs=0 pid=511407 threads=18
+RANKED 2026-11-28T10:53:41+00:00 sample=Wxiamen/SRR39271686 phase=mapper_to_first_sam running elapsed_s=115.2 pairs=0 pid=511407 cpu_s=114.2 major_faults=0 rss_gib=30.04 read_bytes=0
+RANKED 2026-11-28T10:57:36+00:00 sample=Wxiamen/SRR39271686 phase=mapper_to_first_sam done elapsed_s=350.0 pairs=0
+RANKED 2026-11-28T10:57:36+00:00 sample=Wxiamen/SRR39271686 phase=sam_to_first_pair start elapsed_s=0.0 pairs=0 pid=511407
+RANKED 2026-11-28T10:58:41+00:00 sample=Wxiamen/SRR39271686 phase=sam_to_first_pair running elapsed_s=65.2 pairs=0 pid=511407 cpu_s=690.5 major_faults=0 rss_gib=97.26 read_bytes=0
+RANKED 2026-11-28T11:03:41+00:00 sample=Wxiamen/SRR39271686 phase=sam_to_first_pair running elapsed_s=365.2 pairs=0 pid=511407 cpu_s=2626.8 major_faults=0 rss_gib=97.31 read_bytes=0
+RANKED 2026-11-28T11:08:41+00:00 sample=Wxiamen/SRR39271686 phase=sam_to_first_pair running elapsed_s=665.2 pairs=0 pid=511407 cpu_s=4574.0 major_faults=0 rss_gib=97.35 read_bytes=0
+RANKED 2026-11-28T11:13:41+00:00 sample=Wxiamen/SRR39271686 phase=sam_to_first_pair running elapsed_s=965.2 pairs=0 pid=511407 cpu_s=6524.7 major_faults=0 rss_gib=97.40 read_bytes=0
+RANKED 2026-11-28T11:18:41+00:00 sample=Wxiamen/SRR39271686 phase=sam_to_first_pair running elapsed_s=1265.2 pairs=0 pid=511407 cpu_s=8491.8 major_faults=0 rss_gib=97.45 read_bytes=0
+RANKED 2026-11-28T11:22:25+00:00 sample=Wxiamen/SRR39271686 phase=sam_to_first_pair done elapsed_s=1489.0 pairs=0
+RANKED 2026-11-28T11:22:25+00:00 sample=Wxiamen/SRR39271686 phase=mapping_pairs start elapsed_s=0.0 pairs=0 pid=511407 expected=1057648
+RANKED 2026-11-28T11:23:41+00:00 sample=Wxiamen/SRR39271686 phase=mapping_pairs running elapsed_s=76.2 pairs=200000 pid=511407 cpu_s=10569.6 major_faults=0 rss_gib=97.48 read_bytes=0
+RANKED 2026-11-28T11:28:41+00:00 sample=Wxiamen/SRR39271686 phase=mapping_pairs running elapsed_s=376.2 pairs=200000 pid=511407 cpu_s=12531.9 major_faults=0 rss_gib=97.52 read_bytes=0
+RANKED 2026-11-28T11:33:41+00:00 sample=Wxiamen/SRR39271686 phase=mapping_pairs running elapsed_s=676.2 pairs=700000 pid=511407 cpu_s=16940.4 major_faults=0 rss_gib=97.49 read_bytes=0
+RANKED 2026-11-28T11:37:14+00:00 sample=Wxiamen/SRR39271686 phase=mapping_pairs done elapsed_s=888.7 pairs=1057648
+RANKED 2026-11-28T11:37:14+00:00 sample=Wxiamen/SRR39271686 phase=write_bins start elapsed_s=0.0 pairs=0 expected=1057648
+RANKED 2026-11-28T11:38:41+00:00 sample=Wxiamen/SRR39271686 phase=write_bins running elapsed_s=87.5 pairs=900000
+RANKED 2026-11-28T11:39:02+00:00 sample=Wxiamen/SRR39271686 phase=write_bins done elapsed_s=108.4 pairs=1057648
+RANKED 2026-11-28T11:39:02+00:00 sample=Wxiamen/SRR39271686 phase=flush_bins start elapsed_s=0.0 pairs=0 bins=3600
+RANKED 2026-11-28T11:39:16+00:00 sample=Wxiamen/SRR39271686 phase=flush_bins done elapsed_s=14.1 pairs=0
+RANKED 2026-11-28T11:39:16+00:00 sample=Wxiamen/SRR39271686 phase=finish_tables start elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T11:39:16+00:00 sample=Wxiamen/SRR39271686 phase=finish_tables done elapsed_s=0.1 pairs=0
+Published /work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271686
+RANKED 2026-11-28T11:39:17+00:00 sample=Wxiamen/SRR39271687 phase=query_input start elapsed_s=0.0 pairs=0 prepared=True
+RANKED 2026-11-28T11:39:17+00:00 sample=Wxiamen/SRR39271687 phase=query_input done elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T11:39:17+00:00 sample=Wxiamen/SRR39271687 phase=select_panel start elapsed_s=0.0 pairs=0 expected=2191880
+RANKED 2026-11-28T11:40:33+00:00 sample=Wxiamen/SRR39271687 phase=select_panel done elapsed_s=76.5 pairs=0
+RANKED 2026-11-28T11:40:33+00:00 sample=Wxiamen/SRR39271687 phase=panel_lookup start elapsed_s=0.0 pairs=0 references=19
+RANKED 2026-11-28T11:40:33+00:00 sample=Wxiamen/SRR39271687 phase=panel_lookup done elapsed_s=0.1 pairs=0
+RANKED 2026-11-28T11:40:33+00:00 sample=Wxiamen/SRR39271687 phase=panel_fasta start elapsed_s=0.0 pairs=0 cache=miss
+RANKED 2026-11-28T11:42:53+00:00 sample=Wxiamen/SRR39271687 phase=panel_fasta done elapsed_s=140.2 pairs=0
+RANKED 2026-11-28T11:42:53+00:00 sample=Wxiamen/SRR39271687 phase=build_mmi start elapsed_s=0.0 pairs=0 bases=25586357669 threads=18
+RANKED 2026-11-28T11:44:17+00:00 sample=Wxiamen/SRR39271687 phase=build_mmi running elapsed_s=83.3 pairs=0
+RANKED 2026-11-28T11:49:17+00:00 sample=Wxiamen/SRR39271687 phase=build_mmi running elapsed_s=383.3 pairs=0
+RANKED 2026-11-28T11:54:17+00:00 sample=Wxiamen/SRR39271687 phase=build_mmi running elapsed_s=683.3 pairs=0
+RANKED 2026-11-28T11:59:17+00:00 sample=Wxiamen/SRR39271687 phase=build_mmi running elapsed_s=983.3 pairs=0
+RANKED 2026-11-28T12:04:17+00:00 sample=Wxiamen/SRR39271687 phase=build_mmi running elapsed_s=1283.3 pairs=0
+RANKED 2026-11-28T12:06:13+00:00 sample=Wxiamen/SRR39271687 phase=build_mmi done elapsed_s=1399.5 pairs=0
+RANKED 2026-11-28T12:06:13+00:00 sample=Wxiamen/SRR39271687 phase=mapper_setup start elapsed_s=0.0 pairs=0 index=/work/sph-huangj/analysis/metag/main/ranked/cache/alignment/indexes/panel-12/reference.mmi cached=True hit=False reason=none bases=25586357669
+RANKED 2026-11-28T12:06:18+00:00 sample=Wxiamen/SRR39271687 phase=mapper_setup done elapsed_s=4.8 pairs=0
+RANKED 2026-11-28T12:06:18+00:00 sample=Wxiamen/SRR39271687 phase=mapper_to_first_sam start elapsed_s=0.0 pairs=0 pid=531954 threads=18
+RANKED 2026-11-28T12:09:17+00:00 sample=Wxiamen/SRR39271687 phase=mapper_to_first_sam running elapsed_s=179.1 pairs=0 pid=531954 cpu_s=177.5 major_faults=0 rss_gib=51.07 read_bytes=0
+RANKED 2026-11-28T12:11:17+00:00 sample=Wxiamen/SRR39271687 phase=mapper_to_first_sam done elapsed_s=299.5 pairs=0
+RANKED 2026-11-28T12:11:17+00:00 sample=Wxiamen/SRR39271687 phase=sam_to_first_pair start elapsed_s=0.0 pairs=0 pid=531954
+RANKED 2026-11-28T12:14:17+00:00 sample=Wxiamen/SRR39271687 phase=sam_to_first_pair running elapsed_s=179.6 pairs=0 pid=531954 cpu_s=1313.8 major_faults=0 rss_gib=98.14 read_bytes=0
+RANKED 2026-11-28T12:19:17+00:00 sample=Wxiamen/SRR39271687 phase=sam_to_first_pair running elapsed_s=479.6 pairs=0 pid=531954 cpu_s=3131.3 major_faults=0 rss_gib=98.19 read_bytes=0
+RANKED 2026-11-28T12:19:35+00:00 sample=Wxiamen/SRR39271687 phase=sam_to_first_pair done elapsed_s=497.6 pairs=0
+RANKED 2026-11-28T12:19:35+00:00 sample=Wxiamen/SRR39271687 phase=mapping_pairs start elapsed_s=0.0 pairs=0 pid=531954 expected=2191880
+RANKED 2026-11-28T12:24:17+00:00 sample=Wxiamen/SRR39271687 phase=mapping_pairs running elapsed_s=282.0 pairs=200000 pid=531954 cpu_s=5408.4 major_faults=0 rss_gib=98.28 read_bytes=0
+RANKED 2026-11-28T12:29:17+00:00 sample=Wxiamen/SRR39271687 phase=mapping_pairs running elapsed_s=582.0 pairs=200000 pid=531954 cpu_s=7592.9 major_faults=0 rss_gib=98.33 read_bytes=0
+RANKED 2026-11-28T12:34:17+00:00 sample=Wxiamen/SRR39271687 phase=mapping_pairs running elapsed_s=882.0 pairs=500000 pid=531954 cpu_s=10079.9 major_faults=0 rss_gib=98.38 read_bytes=0
+RANKED 2026-11-28T12:39:17+00:00 sample=Wxiamen/SRR39271687 phase=mapping_pairs running elapsed_s=1182.0 pairs=700000 pid=531954 cpu_s=15387.6 major_faults=0 rss_gib=98.40 read_bytes=0
+RANKED 2026-11-28T12:40:35+00:00 sample=Wxiamen/SRR39271687 phase=mapping_pairs done elapsed_s=1260.7 pairs=2191880
+RANKED 2026-11-28T12:40:35+00:00 sample=Wxiamen/SRR39271687 phase=write_bins start elapsed_s=0.0 pairs=0 expected=2191880
+RANKED 2026-11-28T12:43:56+00:00 sample=Wxiamen/SRR39271687 phase=write_bins done elapsed_s=200.9 pairs=2191880
+RANKED 2026-11-28T12:43:56+00:00 sample=Wxiamen/SRR39271687 phase=flush_bins start elapsed_s=0.0 pairs=0 bins=3672
+RANKED 2026-11-28T12:44:17+00:00 sample=Wxiamen/SRR39271687 phase=flush_bins running elapsed_s=20.4 pairs=0
+RANKED 2026-11-28T12:44:24+00:00 sample=Wxiamen/SRR39271687 phase=flush_bins done elapsed_s=27.6 pairs=0
+RANKED 2026-11-28T12:44:24+00:00 sample=Wxiamen/SRR39271687 phase=finish_tables start elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T12:44:24+00:00 sample=Wxiamen/SRR39271687 phase=finish_tables done elapsed_s=0.3 pairs=0
+Published /work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271687
+RANKED 2026-11-28T12:44:25+00:00 sample=Wxiamen/SRR39271688 phase=query_input start elapsed_s=0.0 pairs=0 prepared=True
+RANKED 2026-11-28T12:44:25+00:00 sample=Wxiamen/SRR39271688 phase=query_input done elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T12:44:25+00:00 sample=Wxiamen/SRR39271688 phase=select_panel start elapsed_s=0.0 pairs=0 expected=1912572
+RANKED 2026-11-28T12:46:13+00:00 sample=Wxiamen/SRR39271688 phase=select_panel done elapsed_s=107.8 pairs=0
+RANKED 2026-11-28T12:46:13+00:00 sample=Wxiamen/SRR39271688 phase=panel_lookup start elapsed_s=0.0 pairs=0 references=17
+RANKED 2026-11-28T12:46:13+00:00 sample=Wxiamen/SRR39271688 phase=panel_lookup done elapsed_s=0.1 pairs=0
+RANKED 2026-11-28T12:46:13+00:00 sample=Wxiamen/SRR39271688 phase=panel_fasta start elapsed_s=0.0 pairs=0 cache=miss
+RANKED 2026-11-28T12:49:25+00:00 sample=Wxiamen/SRR39271688 phase=panel_fasta running elapsed_s=192.1 pairs=0
+RANKED 2026-11-28T12:54:25+00:00 sample=Wxiamen/SRR39271688 phase=panel_fasta running elapsed_s=492.1 pairs=0
+RANKED 2026-11-28T12:54:32+00:00 sample=Wxiamen/SRR39271688 phase=panel_fasta done elapsed_s=498.9 pairs=0
+RANKED 2026-11-28T12:54:32+00:00 sample=Wxiamen/SRR39271688 phase=build_mmi start elapsed_s=0.0 pairs=0 bases=25767705894 threads=18
+RANKED 2026-11-28T12:59:25+00:00 sample=Wxiamen/SRR39271688 phase=build_mmi running elapsed_s=293.1 pairs=0
+RANKED 2026-11-28T13:04:25+00:00 sample=Wxiamen/SRR39271688 phase=build_mmi running elapsed_s=593.1 pairs=0
+RANKED 2026-11-28T13:09:25+00:00 sample=Wxiamen/SRR39271688 phase=build_mmi running elapsed_s=893.1 pairs=0
+RANKED 2026-11-28T13:14:25+00:00 sample=Wxiamen/SRR39271688 phase=build_mmi running elapsed_s=1193.1 pairs=0
+RANKED 2026-11-28T13:17:37+00:00 sample=Wxiamen/SRR39271688 phase=build_mmi done elapsed_s=1385.2 pairs=0
+RANKED 2026-11-28T13:17:37+00:00 sample=Wxiamen/SRR39271688 phase=mapper_setup start elapsed_s=0.0 pairs=0 index=/work/sph-huangj/analysis/metag/main/ranked/cache/alignment/indexes/panel-13/reference.mmi cached=True hit=False reason=none bases=25767705894
+RANKED 2026-11-28T13:17:38+00:00 sample=Wxiamen/SRR39271688 phase=mapper_setup done elapsed_s=0.9 pairs=0
+RANKED 2026-11-28T13:17:38+00:00 sample=Wxiamen/SRR39271688 phase=mapper_to_first_sam start elapsed_s=0.0 pairs=0 pid=556583 threads=18
+RANKED 2026-11-28T13:19:25+00:00 sample=Wxiamen/SRR39271688 phase=mapper_to_first_sam running elapsed_s=107.0 pairs=0 pid=556583 cpu_s=105.5 major_faults=0 rss_gib=28.88 read_bytes=0
+RANKED 2026-11-28T13:23:16+00:00 sample=Wxiamen/SRR39271688 phase=mapper_to_first_sam done elapsed_s=337.8 pairs=0
+RANKED 2026-11-28T13:23:16+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair start elapsed_s=0.0 pairs=0 pid=556583
+RANKED 2026-11-28T13:24:25+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair running elapsed_s=69.3 pairs=0 pid=556583 cpu_s=642.1 major_faults=0 rss_gib=98.24 read_bytes=0
+RANKED 2026-11-28T13:29:25+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair running elapsed_s=369.3 pairs=0 pid=556583 cpu_s=2207.3 major_faults=0 rss_gib=98.27 read_bytes=0
+RANKED 2026-11-28T13:34:25+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair running elapsed_s=669.3 pairs=0 pid=556583 cpu_s=3994.4 major_faults=0 rss_gib=98.30 read_bytes=0
+RANKED 2026-11-28T13:39:25+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair running elapsed_s=969.3 pairs=0 pid=556583 cpu_s=5932.9 major_faults=0 rss_gib=98.33 read_bytes=0
+RANKED 2026-11-28T13:44:25+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair running elapsed_s=1269.3 pairs=0 pid=556583 cpu_s=7954.8 major_faults=0 rss_gib=98.36 read_bytes=0
+RANKED 2026-11-28T13:49:25+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair running elapsed_s=1569.3 pairs=0 pid=556583 cpu_s=9963.1 major_faults=0 rss_gib=98.38 read_bytes=0
+RANKED 2026-11-28T13:54:25+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair running elapsed_s=1869.3 pairs=0 pid=556583 cpu_s=11811.3 major_faults=0 rss_gib=98.41 read_bytes=0
+RANKED 2026-11-28T13:59:25+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair running elapsed_s=2169.3 pairs=0 pid=556583 cpu_s=13787.0 major_faults=0 rss_gib=98.43 read_bytes=0
+RANKED 2026-11-28T14:04:25+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair running elapsed_s=2469.3 pairs=0 pid=556583 cpu_s=15745.8 major_faults=0 rss_gib=98.46 read_bytes=0
+RANKED 2026-11-28T14:09:25+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair running elapsed_s=2769.3 pairs=0 pid=556583 cpu_s=17770.1 major_faults=0 rss_gib=98.48 read_bytes=0
+RANKED 2026-11-28T14:14:25+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair running elapsed_s=3069.3 pairs=0 pid=556583 cpu_s=19746.9 major_faults=0 rss_gib=98.51 read_bytes=0
+RANKED 2026-11-28T14:19:25+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair running elapsed_s=3369.3 pairs=0 pid=556583 cpu_s=23109.4 major_faults=0 rss_gib=98.53 read_bytes=0
+RANKED 2026-11-28T14:20:05+00:00 sample=Wxiamen/SRR39271688 phase=sam_to_first_pair done elapsed_s=3409.2 pairs=0
+RANKED 2026-11-28T14:20:05+00:00 sample=Wxiamen/SRR39271688 phase=mapping_pairs start elapsed_s=0.0 pairs=0 pid=556583 expected=1912572
+RANKED 2026-11-28T14:21:19+00:00 sample=Wxiamen/SRR39271688 phase=mapping_pairs done elapsed_s=73.9 pairs=1912572
+RANKED 2026-11-28T14:21:19+00:00 sample=Wxiamen/SRR39271688 phase=write_bins start elapsed_s=0.0 pairs=0 expected=1912572
+RANKED 2026-11-28T14:23:36+00:00 sample=Wxiamen/SRR39271688 phase=write_bins done elapsed_s=137.6 pairs=1912572
+RANKED 2026-11-28T14:23:36+00:00 sample=Wxiamen/SRR39271688 phase=flush_bins start elapsed_s=0.0 pairs=0 bins=3500
+RANKED 2026-11-28T14:23:52+00:00 sample=Wxiamen/SRR39271688 phase=flush_bins done elapsed_s=15.7 pairs=0
+RANKED 2026-11-28T14:23:52+00:00 sample=Wxiamen/SRR39271688 phase=finish_tables start elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T14:23:52+00:00 sample=Wxiamen/SRR39271688 phase=finish_tables done elapsed_s=0.2 pairs=0
+Published /work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271688
+RANKED 2026-11-28T14:23:53+00:00 sample=Wxiamen/SRR39271689 phase=query_input start elapsed_s=0.0 pairs=0 prepared=True
+RANKED 2026-11-28T14:23:53+00:00 sample=Wxiamen/SRR39271689 phase=query_input done elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T14:23:53+00:00 sample=Wxiamen/SRR39271689 phase=select_panel start elapsed_s=0.0 pairs=0 expected=1801117
+RANKED 2026-11-28T14:25:23+00:00 sample=Wxiamen/SRR39271689 phase=select_panel done elapsed_s=90.2 pairs=0
+RANKED 2026-11-28T14:25:23+00:00 sample=Wxiamen/SRR39271689 phase=panel_lookup start elapsed_s=0.0 pairs=0 references=19
+RANKED 2026-11-28T14:25:23+00:00 sample=Wxiamen/SRR39271689 phase=panel_lookup done elapsed_s=0.2 pairs=0
+RANKED 2026-11-28T14:25:23+00:00 sample=Wxiamen/SRR39271689 phase=panel_fasta start elapsed_s=0.0 pairs=0 cache=miss
+RANKED 2026-11-28T14:28:53+00:00 sample=Wxiamen/SRR39271689 phase=panel_fasta running elapsed_s=209.6 pairs=0
+RANKED 2026-11-28T14:29:54+00:00 sample=Wxiamen/SRR39271689 phase=panel_fasta done elapsed_s=270.8 pairs=0
+RANKED 2026-11-28T14:29:54+00:00 sample=Wxiamen/SRR39271689 phase=build_mmi start elapsed_s=0.0 pairs=0 bases=25747114696 threads=18
+RANKED 2026-11-28T14:33:53+00:00 sample=Wxiamen/SRR39271689 phase=build_mmi running elapsed_s=238.8 pairs=0
+RANKED 2026-11-28T14:38:53+00:00 sample=Wxiamen/SRR39271689 phase=build_mmi running elapsed_s=538.8 pairs=0
+RANKED 2026-11-28T14:43:53+00:00 sample=Wxiamen/SRR39271689 phase=build_mmi running elapsed_s=838.8 pairs=0
+RANKED 2026-11-28T14:48:53+00:00 sample=Wxiamen/SRR39271689 phase=build_mmi running elapsed_s=1138.8 pairs=0
+RANKED 2026-11-28T14:52:02+00:00 sample=Wxiamen/SRR39271689 phase=build_mmi done elapsed_s=1328.1 pairs=0
+RANKED 2026-11-28T14:52:02+00:00 sample=Wxiamen/SRR39271689 phase=mapper_setup start elapsed_s=0.0 pairs=0 index=/work/sph-huangj/analysis/metag/main/ranked/cache/alignment/indexes/panel-16/reference.mmi cached=True hit=False reason=none bases=25747114696
+RANKED 2026-11-28T14:52:07+00:00 sample=Wxiamen/SRR39271689 phase=mapper_setup done elapsed_s=4.9 pairs=0
+RANKED 2026-11-28T14:52:07+00:00 sample=Wxiamen/SRR39271689 phase=mapper_to_first_sam start elapsed_s=0.0 pairs=0 pid=581330 threads=18
+RANKED 2026-11-28T14:53:53+00:00 sample=Wxiamen/SRR39271689 phase=mapper_to_first_sam running elapsed_s=105.9 pairs=0 pid=581330 cpu_s=104.9 major_faults=0 rss_gib=28.73 read_bytes=0
+RANKED 2026-11-28T14:57:31+00:00 sample=Wxiamen/SRR39271689 phase=mapper_to_first_sam done elapsed_s=323.7 pairs=0
+RANKED 2026-11-28T14:57:31+00:00 sample=Wxiamen/SRR39271689 phase=sam_to_first_pair start elapsed_s=0.0 pairs=0 pid=581330
+RANKED 2026-11-28T14:58:53+00:00 sample=Wxiamen/SRR39271689 phase=sam_to_first_pair running elapsed_s=82.2 pairs=0 pid=581330 cpu_s=694.7 major_faults=0 rss_gib=97.06 read_bytes=0
+RANKED 2026-11-28T15:03:53+00:00 sample=Wxiamen/SRR39271689 phase=sam_to_first_pair running elapsed_s=382.2 pairs=0 pid=581330 cpu_s=2584.2 major_faults=0 rss_gib=97.12 read_bytes=0
+RANKED 2026-11-28T15:08:53+00:00 sample=Wxiamen/SRR39271689 phase=sam_to_first_pair running elapsed_s=682.2 pairs=0 pid=581330 cpu_s=4542.5 major_faults=0 rss_gib=97.18 read_bytes=0
+RANKED 2026-11-28T15:10:30+00:00 sample=Wxiamen/SRR39271689 phase=sam_to_first_pair done elapsed_s=779.3 pairs=0
+RANKED 2026-11-28T15:10:30+00:00 sample=Wxiamen/SRR39271689 phase=mapping_pairs start elapsed_s=0.0 pairs=0 pid=581330 expected=1801117
+RANKED 2026-11-28T15:13:53+00:00 sample=Wxiamen/SRR39271689 phase=mapping_pairs running elapsed_s=202.9 pairs=200000 pid=581330 cpu_s=6503.9 major_faults=0 rss_gib=97.25 read_bytes=0
+RANKED 2026-11-28T15:18:53+00:00 sample=Wxiamen/SRR39271689 phase=mapping_pairs running elapsed_s=502.9 pairs=200000 pid=581330 cpu_s=8492.6 major_faults=0 rss_gib=97.31 read_bytes=0
+RANKED 2026-11-28T15:23:53+00:00 sample=Wxiamen/SRR39271689 phase=mapping_pairs running elapsed_s=802.9 pairs=1000000 pid=581330 cpu_s=10944.2 major_faults=0 rss_gib=97.36 read_bytes=0
+RANKED 2026-11-28T15:26:47+00:00 sample=Wxiamen/SRR39271689 phase=mapping_pairs done elapsed_s=977.2 pairs=1801117
+RANKED 2026-11-28T15:26:47+00:00 sample=Wxiamen/SRR39271689 phase=write_bins start elapsed_s=0.0 pairs=0 expected=1801117
+RANKED 2026-11-28T15:28:53+00:00 sample=Wxiamen/SRR39271689 phase=write_bins running elapsed_s=125.7 pairs=1400000
+RANKED 2026-11-28T15:29:38+00:00 sample=Wxiamen/SRR39271689 phase=write_bins done elapsed_s=170.6 pairs=1801117
+RANKED 2026-11-28T15:29:38+00:00 sample=Wxiamen/SRR39271689 phase=flush_bins start elapsed_s=0.0 pairs=0 bins=3571
+RANKED 2026-11-28T15:30:01+00:00 sample=Wxiamen/SRR39271689 phase=flush_bins done elapsed_s=23.3 pairs=0
+RANKED 2026-11-28T15:30:01+00:00 sample=Wxiamen/SRR39271689 phase=finish_tables start elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T15:30:01+00:00 sample=Wxiamen/SRR39271689 phase=finish_tables done elapsed_s=0.4 pairs=0
+Published /work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271689
+RANKED 2026-11-28T15:30:04+00:00 sample=Wxiamen/SRR39271690 phase=query_input start elapsed_s=0.0 pairs=0 prepared=True
+RANKED 2026-11-28T15:30:04+00:00 sample=Wxiamen/SRR39271690 phase=query_input done elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T15:30:04+00:00 sample=Wxiamen/SRR39271690 phase=select_panel start elapsed_s=0.0 pairs=0 expected=1543277
+RANKED 2026-11-28T15:31:55+00:00 sample=Wxiamen/SRR39271690 phase=select_panel done elapsed_s=110.4 pairs=0
+RANKED 2026-11-28T15:31:55+00:00 sample=Wxiamen/SRR39271690 phase=panel_lookup start elapsed_s=0.0 pairs=0 references=17
+RANKED 2026-11-28T15:31:55+00:00 sample=Wxiamen/SRR39271690 phase=panel_lookup done elapsed_s=0.1 pairs=0
+RANKED 2026-11-28T15:31:55+00:00 sample=Wxiamen/SRR39271690 phase=panel_fasta start elapsed_s=0.0 pairs=0 cache=miss
+RANKED 2026-11-28T15:35:04+00:00 sample=Wxiamen/SRR39271690 phase=panel_fasta running elapsed_s=189.4 pairs=0
+RANKED 2026-11-28T15:36:34+00:00 sample=Wxiamen/SRR39271690 phase=panel_fasta done elapsed_s=279.1 pairs=0
+RANKED 2026-11-28T15:36:34+00:00 sample=Wxiamen/SRR39271690 phase=build_mmi start elapsed_s=0.0 pairs=0 bases=25766904334 threads=18
+RANKED 2026-11-28T15:40:04+00:00 sample=Wxiamen/SRR39271690 phase=build_mmi running elapsed_s=210.3 pairs=0
+RANKED 2026-11-28T15:45:04+00:00 sample=Wxiamen/SRR39271690 phase=build_mmi running elapsed_s=510.3 pairs=0
+RANKED 2026-11-28T15:50:04+00:00 sample=Wxiamen/SRR39271690 phase=build_mmi running elapsed_s=810.3 pairs=0
+RANKED 2026-11-28T15:55:04+00:00 sample=Wxiamen/SRR39271690 phase=build_mmi running elapsed_s=1110.3 pairs=0
+RANKED 2026-11-28T16:00:04+00:00 sample=Wxiamen/SRR39271690 phase=build_mmi running elapsed_s=1410.3 pairs=0
+RANKED 2026-11-28T16:00:32+00:00 sample=Wxiamen/SRR39271690 phase=build_mmi done elapsed_s=1438.3 pairs=0
+RANKED 2026-11-28T16:00:32+00:00 sample=Wxiamen/SRR39271690 phase=mapper_setup start elapsed_s=0.0 pairs=0 index=/work/sph-huangj/analysis/metag/main/ranked/cache/alignment/indexes/panel-17/reference.mmi cached=True hit=False reason=none bases=25766904334
+RANKED 2026-11-28T16:00:33+00:00 sample=Wxiamen/SRR39271690 phase=mapper_setup done elapsed_s=1.0 pairs=0
+RANKED 2026-11-28T16:00:33+00:00 sample=Wxiamen/SRR39271690 phase=mapper_to_first_sam start elapsed_s=0.0 pairs=0 pid=601272 threads=18
+RANKED 2026-11-28T16:05:04+00:00 sample=Wxiamen/SRR39271690 phase=mapper_to_first_sam running elapsed_s=271.0 pairs=0 pid=601272 cpu_s=268.5 major_faults=0 rss_gib=71.49 read_bytes=0
+RANKED 2026-11-28T16:06:13+00:00 sample=Wxiamen/SRR39271690 phase=mapper_to_first_sam done elapsed_s=340.2 pairs=0
+RANKED 2026-11-28T16:06:13+00:00 sample=Wxiamen/SRR39271690 phase=sam_to_first_pair start elapsed_s=0.0 pairs=0 pid=601272
+RANKED 2026-11-28T16:10:04+00:00 sample=Wxiamen/SRR39271690 phase=sam_to_first_pair running elapsed_s=230.8 pairs=0 pid=601272 cpu_s=1598.7 major_faults=0 rss_gib=97.64 read_bytes=0
+RANKED 2026-11-28T16:13:40+00:00 sample=Wxiamen/SRR39271690 phase=sam_to_first_pair done elapsed_s=447.2 pairs=0
+RANKED 2026-11-28T16:13:40+00:00 sample=Wxiamen/SRR39271690 phase=mapping_pairs start elapsed_s=0.0 pairs=0 pid=601272 expected=1543277
+RANKED 2026-11-28T16:15:04+00:00 sample=Wxiamen/SRR39271690 phase=mapping_pairs running elapsed_s=83.6 pairs=200000 pid=601272 cpu_s=3205.7 major_faults=0 rss_gib=97.75 read_bytes=0
+RANKED 2026-11-28T16:20:04+00:00 sample=Wxiamen/SRR39271690 phase=mapping_pairs running elapsed_s=383.6 pairs=500000 pid=601272 cpu_s=4827.7 major_faults=0 rss_gib=97.88 read_bytes=0
+RANKED 2026-11-28T16:25:04+00:00 sample=Wxiamen/SRR39271690 phase=mapping_pairs running elapsed_s=683.6 pairs=500000 pid=601272 cpu_s=6768.7 major_faults=0 rss_gib=97.92 read_bytes=0
+RANKED 2026-11-28T16:30:04+00:00 sample=Wxiamen/SRR39271690 phase=mapping_pairs running elapsed_s=983.6 pairs=1200000 pid=601272 cpu_s=11385.0 major_faults=0 rss_gib=97.96 read_bytes=0
+RANKED 2026-11-28T16:31:17+00:00 sample=Wxiamen/SRR39271690 phase=mapping_pairs done elapsed_s=1056.6 pairs=1543277
+RANKED 2026-11-28T16:31:17+00:00 sample=Wxiamen/SRR39271690 phase=write_bins start elapsed_s=0.0 pairs=0 expected=1543277
+RANKED 2026-11-28T16:33:25+00:00 sample=Wxiamen/SRR39271690 phase=write_bins done elapsed_s=128.0 pairs=1543277
+RANKED 2026-11-28T16:33:25+00:00 sample=Wxiamen/SRR39271690 phase=flush_bins start elapsed_s=0.0 pairs=0 bins=3422
+RANKED 2026-11-28T16:33:41+00:00 sample=Wxiamen/SRR39271690 phase=flush_bins done elapsed_s=16.3 pairs=0
+RANKED 2026-11-28T16:33:41+00:00 sample=Wxiamen/SRR39271690 phase=finish_tables start elapsed_s=0.0 pairs=0
+RANKED 2026-11-28T16:33:42+00:00 sample=Wxiamen/SRR39271690 phase=finish_tables done elapsed_s=0.3 pairs=0
+Published /work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271690
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@a02u21s>
+Subject: Job 4447536: <metag.Wxiamen.batch001> in cluster <qmhpc> Done
+
+Job <metag.Wxiamen.batch001> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Sat Nov 28 12:43:14 2026
+Job was executed on host(s) <20*a02u21s>, in queue <v3-6t>, as user <sph-huangj> in cluster <qmhpc> at Sat Nov 28 12:43:15 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/metag> was used as the working directory.
+Started at Sat Nov 28 12:43:15 2026
+Terminated at Sun Nov 29 00:33:46 2026
+Results reported at Sun Nov 29 00:33:46 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J "metag.Wxiamen.batch001"
+#BSUB -q v3-6t
+#BSUB -n 20
+#BSUB -R "span[hosts=1] rusage[mem=2048GB/host]"
+#BSUB -o /work/sph-huangj/analysis/metag/main/ranked/logs/split/run/Wxiamen.batch001.out
+#BSUB -e /work/sph-huangj/analysis/metag/main/ranked/logs/split/run/Wxiamen.batch001.err
+
+set -euo pipefail
+export submit="${submit:-hpc}" WORKFLOW_WORKER=1
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 BLIS_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+cd -- /work/sph-huangj/scripts/metag
+exec /work/sph-huangj/software/venvs/metag-20261115/bin/python -B /work/sph-huangj/scripts/metag/f/rank_workflow.py --worker /work/sph-huangj/analysis/metag/main/ranked/jobs/split/run/Wxiamen.batch001.json
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   151919.28 sec.
+    Max Memory :                                 1591000 MB
+    Average Memory :                             166324.52 MB
+    Total Requested Memory :                     2097152.00 MB
+    Delta Memory :                               506152.00 MB
+    Max Swap :                                   2 MB
+    Max Processes :                              4
+    Max Threads :                                28
+    Run time :                                   42629 sec.
+    Turnaround time :                            42632 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/metag/main/ranked/logs/split/run/Wxiamen.batch001.err> for stderr output of this job.
+

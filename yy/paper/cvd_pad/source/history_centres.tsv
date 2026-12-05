@@ -1,0 +1,4 @@
+centre_group	heldout_centres	train_prevalent	train_later	positive_N	reference_N	estimator	families	status	estimate	lower	upper	valid_bootstraps	layer
+1	c11014, c11012, c11008, c11002, c11010, c11023, c11020, c11009	554	1425	4	19	AUC	23.0	estimated	0.7763157894736842	0.525062656641604	1.0	981.0	met
+2	c10003, c11021, c11005, c11016, c11001, c11017, c11004	664	1764	1	15			insufficient anchors or first-year contrasts					met
+3	c11003, c11006, c11007, c11011, c11018, c11013, c11022	776	1767	2	8	AUC	10.0	estimated	0.875	0.5555555555555556	1.0	902.0	met

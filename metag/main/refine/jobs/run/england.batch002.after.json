@@ -1,0 +1,56 @@
+{
+  "expected_splits": {},
+  "inputs": [
+    [
+      "/work/sph-huangj/data/metag/species/ranked/england/ERR14374059",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/england/ERR14374060",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/england/ERR14374061",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/england/ERR14374062",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/england/ERR14374063",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/england/ERR14374064",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/england/ERR14374065",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/england/ERR14374066",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/england/ERR14374067",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/england/ERR14374068",
+      null
+    ]
+  ],
+  "opts": {
+    "amr_annotation": null,
+    "amr_markers": null,
+    "blast_db": null,
+    "blast_pairs": 100,
+    "cores": 1,
+    "replace": false,
+    "seal": null
+  },
+  "root": "/work/sph-huangj/analysis/metag/refine",
+  "version": "97c7d1efb0dab64290bc48fe5f17561cb56c297f17ef2fc192d569d68f1481bb"
+}

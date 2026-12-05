@@ -1,0 +1,9 @@
+group	N_all_assayed	N_outer_test	score_q25	score_median	score_q75	AUC_vs_no_prior	AUC_lower	AUC_upper	AUC_status	layer
+no_prior_any_source	382	77	0.3605145812034607	0.4639236330986023	0.6008251905441284					met
+REF_prior	24	4	0.4940475597977638	0.5863808393478394	0.6469508856534958	0.6136363636363636	0.150392173615858	0.9801055194805189	estimated	met
+GP_prior	19	4	0.4940475597977638	0.5863808393478394	0.6469508856534958	0.6136363636363636	0.150392173615858	0.9801055194805189	estimated	met
+SRD_prior	7	0							insufficient_test_groups	met
+no_prior_any_source	40	12	0.08074215869419277	0.2443647310137749	0.5831191837787628					prot
+REF_prior	2	0							insufficient_test_groups	prot
+GP_prior	1	0							insufficient_test_groups	prot
+SRD_prior	1	0							insufficient_test_groups	prot

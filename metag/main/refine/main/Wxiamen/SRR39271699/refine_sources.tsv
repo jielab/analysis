@@ -1,0 +1,110 @@
+sample	group	rank	taxid	name	bin_pairs	food_source	split_evidence
+Wxiamen/SRR39271699	human	species	9606	Homo sapiens	467	unlisted	nuclear=245|refined_nuclear=222
+Wxiamen/SRR39271699	mammal	superorder	314145	Laurasiatheria	40	unlisted	classifier_only=39|mate_vote_downgrade=1
+Wxiamen/SRR39271699	plant	genus	4527	Oryza	34	rice genus	classifier_only=3|limited_comparison_or_breadth=1|mate_vote_downgrade=3|refined_shared_alignment=1|shared_alignment=26
+Wxiamen/SRR39271699	plant	genus	4614	Ananas	21	unlisted	refined_untyped_contig=18|untyped_contig=3
+Wxiamen/SRR39271699	plant	clade	1437201	Pentapetalae	16	unlisted	classifier_only=14|mate_vote_downgrade=2
+Wxiamen/SRR39271699	mammal	species	494514	Vulpes lagopus	16	unlisted	both_mates_kraken=16
+Wxiamen/SRR39271699	plant	genus	4071	Capsicum	13	unlisted	limited_comparison_or_breadth=9|mate_vote_downgrade=1|unconfirmed_species=3
+Wxiamen/SRR39271699	plant	clade	1437183	Mesangiospermae	13	unlisted	classifier_only=13
+Wxiamen/SRR39271699	plant	genus	4441	Camellia	9	unlisted	limited_comparison_or_breadth=5|unconfirmed_species=4
+Wxiamen/SRR39271699	mammal	family	9821	Suidae	8	unlisted	classifier_only=4|mate_vote_downgrade=4
+Wxiamen/SRR39271699	plant	species	4530	Oryza sativa	7	Asian rice	nuclear=7
+Wxiamen/SRR39271699	mammal	order	91561	Artiodactyla	6	unlisted	classifier_only=5|mate_vote_downgrade=1
+Wxiamen/SRR39271699	plant	clade	58024	Spermatophyta	6	unlisted	classifier_only=6
+Wxiamen/SRR39271699	plant	clade	78536	Euphyllophyta	6	unlisted	classifier_only=6
+Wxiamen/SRR39271699	mammal	species	10090	Mus musculus	5	unlisted	both_mates_kraken=5
+Wxiamen/SRR39271699	plant	kingdom	33090	Viridiplantae	5	unlisted	classifier_only=1|organelle_or_repeat=4
+Wxiamen/SRR39271699	mammal	genus	9712	Leptonychotes	4	unlisted	mate_vote_downgrade=4
+Wxiamen/SRR39271699	plant	genus	4107	Solanum	4	unlisted	limited_comparison_or_breadth=2|unconfirmed_species=2
+Wxiamen/SRR39271699	mammal	clade	314147	Glires	4	unlisted	classifier_only=4
+Wxiamen/SRR39271699	plant	class	3398	Magnoliopsida	3	unlisted	classifier_only=2|mate_vote_downgrade=1
+Wxiamen/SRR39271699	plant	clade	2233839	IRL clade	3	unlisted	classifier_only=3
+Wxiamen/SRR39271699	plant	clade	71275	rosids	3	unlisted	classifier_only=3
+Wxiamen/SRR39271699	plant	clade	91835	fabids	3	unlisted	classifier_only=3
+Wxiamen/SRR39271699	plant	subtribe	1648030	Triticinae	3	unlisted	classifier_only=3
+Wxiamen/SRR39271699	mammal	subfamily	39087	Arvicolinae	3	unlisted	classifier_only=3
+Wxiamen/SRR39271699	other_vertebrate	species	9031	Gallus gallus	3	chicken or red junglefowl	both_mates_kraken=3
+Wxiamen/SRR39271699	plant	genus	4085	Nicotiana	3	unlisted	classifier_only=3
+Wxiamen/SRR39271699	plant	genus	4231	Helianthus	3	unlisted	unconfirmed_species=3
+Wxiamen/SRR39271699	mammal	family	9527	Cercopithecidae	2	unlisted	classifier_only=2
+Wxiamen/SRR39271699	mammal	clade	9263	Metatheria	2	unlisted	classifier_only=2
+Wxiamen/SRR39271699	plant	clade	3193	Embryophyta	2	unlisted	classifier_only=2
+Wxiamen/SRR39271699	mammal	suborder	30560	Yangochiroptera	2	unlisted	classifier_only=2
+Wxiamen/SRR39271699	mammal	family	9431	Vespertilionidae	2	unlisted	classifier_only=2
+Wxiamen/SRR39271699	mammal	order	9989	Rodentia	2	unlisted	classifier_only=2
+Wxiamen/SRR39271699	mammal	species	9713	Leptonychotes weddellii	2	unlisted	both_mates_kraken=2
+Wxiamen/SRR39271699	plant	genus	3913	Vigna	2	unlisted	classifier_only=1|unconfirmed_species=1
+Wxiamen/SRR39271699	mammal	species	9305	Sarcophilus harrisii	2	unlisted	both_mates_kraken=2
+Wxiamen/SRR39271699	mammal	species	191870	Gracilinanus agilis	2	unlisted	both_mates_kraken=2
+Wxiamen/SRR39271699	plant	family	4070	Solanaceae	2	unlisted	conflict_lca=1|mate_vote_downgrade=1
+Wxiamen/SRR39271699	mammal	species	55149	Sciurus vulgaris	2	unlisted	both_mates_kraken=2
+Wxiamen/SRR39271699	mammal	family	337677	Cricetidae	2	unlisted	classifier_only=2
+Wxiamen/SRR39271699	mammal	tribe	337730	Marmotini	2	unlisted	classifier_only=2
+Wxiamen/SRR39271699	mammal	species	48850	Tamandua tetradactyla	2	unlisted	both_mates_kraken=2
+Wxiamen/SRR39271699	plant	subfamily	424551	Solanoideae	2	unlisted	mate_vote_downgrade=2
+Wxiamen/SRR39271699	mammal	family	9608	Canidae	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	mammal	species	51337	Jaculus jaculus	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	suborder	2653789	Whippomorpha	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	plant	clade	91888	lamiids	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	plant	genus	3484	Humulus	1	unlisted	unconfirmed_species=1
+Wxiamen/SRR39271699	mammal	subfamily	39107	Murinae	1	unlisted	mate_vote_downgrade=1
+Wxiamen/SRR39271699	mammal	species	46844	Leopardus geoffroyi	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	plant	genus	4044	Apium	1	unlisted	unconfirmed_species=1
+Wxiamen/SRR39271699	mammal	genus	9625	Vulpes	1	unlisted	mate_vote_downgrade=1
+Wxiamen/SRR39271699	plant	clade	4447	Liliopsida	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	plant	genus	4119	Ipomoea	1	unlisted	unconfirmed_species=1
+Wxiamen/SRR39271699	plant	phylum	3041	Chlorophyta	1	unlisted	mate_vote_downgrade=1
+Wxiamen/SRR39271699	mammal	species	39082	Muscardinus avellanarius	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	suborder	1963757	Castorimorpha	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	plant	genus	3746	Fragaria	1	unlisted	untyped_contig=1
+Wxiamen/SRR39271699	mammal	family	9681	Felidae	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	mammal	clade	337687	Muroidea	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	mammal	species	13616	Monodelphis domestica	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	species	447135	Myodes glareolus	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	subfamily	338153	Pantherinae	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	plant	genus	13492	Diospyros	1	unlisted	unconfirmed_species=1
+Wxiamen/SRR39271699	mammal	family	9803	Rhinocerotidae	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	mammal	species	9261	Tachyglossus aculeatus	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	plant	genus	29587	Cibotium	1	unlisted	unconfirmed_species=1
+Wxiamen/SRR39271699	plant	genus	4430	Nelumbo	1	unlisted	mate_vote_downgrade=1
+Wxiamen/SRR39271699	plant	genus	4235	Lactuca	1	unlisted	unconfirmed_species=1
+Wxiamen/SRR39271699	plant	subgenus	1462606	Glycine subgen. Soja	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	plant	genus	3558	Chenopodium	1	unlisted	mate_vote_downgrade=1
+Wxiamen/SRR39271699	mammal	suborder	379584	Caniformia	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	mammal	family	9277	Dasyuridae	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	mammal	species	27675	Choloepus didactylus	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	species	60711	Chlorocebus sabaeus	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	species	9644	Ursus arctos	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	species	9940	Ovis aries	1	sheep	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	species	38775	Antechinus flavipes	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	plant	genus	3573	Silene	1	unlisted	unconfirmed_species=1
+Wxiamen/SRR39271699	mammal	species	51338	Castor canadensis	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	species	41426	Phacochoerus africanus	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	genus	9859	Cervus	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	plant	genus	4329	Macadamia	1	unlisted	unconfirmed_species=1
+Wxiamen/SRR39271699	plant	genus	3764	Rosa	1	unlisted	unconfirmed_species=1
+Wxiamen/SRR39271699	mammal	species	439328	Giraffa tippelskirchi	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	plant	genus	3705	Brassica	1	unlisted	mate_vote_downgrade=1
+Wxiamen/SRR39271699	mammal	genus	10040	Peromyscus	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	mammal	genus	9766	Balaenoptera	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	mammal	species	34865	Capricornis sumatraensis	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	species	33562	Dromiciops gliroides	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	species	9365	Erinaceus europaeus	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	plant	order	3646	Malpighiales	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	mammal	species	94439	Tenrec ecaudatus	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	family	9577	Hylobatidae	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	plant	subfamily	147368	Pooideae	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	plant	family	16714	Juglandaceae	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	mammal	species	3371016	Cnephaeus nilssonii	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	species	9874	Odocoileus virginianus	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	subfamily	169418	Mustelinae	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	plant	genus	72171	Ziziphus	1	unlisted	unconfirmed_species=1
+Wxiamen/SRR39271699	plant	genus	3987	Ricinus	1	unlisted	unconfirmed_species=1
+Wxiamen/SRR39271699	mammal	species	9470	Nycticebus coucang	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	species	9913	Bos taurus	1	cattle	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	species	109475	Suncus etruscus	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	species	83528	Acomys minous	1	unlisted	both_mates_kraken=1
+Wxiamen/SRR39271699	mammal	genus	10088	Mus	1	unlisted	mate_vote_downgrade=1
+Wxiamen/SRR39271699	plant	genus	3655	Cucumis	1	unlisted	classifier_only=1
+Wxiamen/SRR39271699	plant	genus	3603	Vitis	1	unlisted	unconfirmed_species=1

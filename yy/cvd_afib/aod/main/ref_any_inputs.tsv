@@ -1,0 +1,14 @@
+trait	field	value
+cvd_afib	reference_input_mode	"""raw"""
+cvd_afib	reference_fields_expected	"[""p131350""]"
+cvd_afib	reference_fields_missing	[]
+cvd_afib	raw_gp2_available	true
+cvd_afib	raw_gp3_available	true
+cvd_afib	raw_icd9_available	true
+cvd_afib	raw_icd10_available	true
+cvd_afib	source_inputs	"{""icd10"": true, ""icd9"": true, ""opcs4"": true, ""srd"": true, ""gp2"": true, ""gp3"": true, ""ref"": true}"
+cvd_afib	death_date_and_cause_fields	true
+cvd_afib	official_maps_available	true
+cvd_afib	first_occurrence_maps_version	"""UKB Showcase codings 609/1834/1835/1836. Exact supplied file SHA256 is recorded in inputs."""
+cvd_afib	as_of	"""2026-12-05"""
+cvd_afib	audit_limitations	"[""YGB first-occurrence fields and local records may come from different releases; file timestamps do not establish matching clinical data cutoffs."", ""Source mappings are pinned to the distributed UKB Showcase coding tables. Date equality does not prove complete reconstruction or true disease onset."", ""Hospital summary AOD contains first date per diagnosis code, not all admissions. Linked HES episodes and raw/cached GP recorded dates expose repeat records, not confirmed relapses."", ""Dates after the available death date are flagged and excluded; a death date is not a source-specific follow-up end for other people."", ""Missing disease evidence in a source is not proof of disease absence or availability of follow-up in that source."", ""Cached FOD/AOD and raw record evidence can describe the same event; evidence-row counts are not independent episode counts."", ""Self-reported dates and birth day 15 are approximate; coding819 birth-related placeholders remain flagged rather than assigned exact days.""]"

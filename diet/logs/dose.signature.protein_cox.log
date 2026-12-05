@@ -1,0 +1,137 @@
+2026-12-03T12:35:24+00:00
+/work/sph-huangj/scripts/0f/0os.r.sh /work/sph-huangj/scripts/diet/dose/adapter.R
+DOSE signature/protein_cox
+Completed DOSE-related proteomic signature analysis: /work/sph-huangj/analysis/diet/main/dose/ygb/06signature/protein/association_mediation
+                         signature           outcome model    scale     N
+1 DOSE-related proteomic signature cvd_stroke_i.Yt2e    M1 Per 1-SD 15717
+2 DOSE-related proteomic signature cvd_stroke_i.Yt2e    M2 Per 1-SD 15717
+3 DOSE-related proteomic signature cvd_stroke_i.Yt2e    M3 Per 1-SD 15717
+  Events PH_P          beta         SE        HR       LCI      HCI         P
+1    195   NA -0.0209387147 0.09272268 0.9792790 0.8165462 1.174443 0.8213408
+2    195   NA -0.0039095205 0.09255429 0.9960981 0.8308445 1.194220 0.9663071
+3    195   NA  0.0004737445 0.09264089 1.0004739 0.8343527 1.199670 0.9959198
+                          signature           outcome model category reference
+1  DOSE-related proteomic signature cvd_stroke_i.Yt2e    M1       Q1        Q1
+2  DOSE-related proteomic signature cvd_stroke_i.Yt2e    M1       Q2        Q1
+3  DOSE-related proteomic signature cvd_stroke_i.Yt2e    M1       Q3        Q1
+4  DOSE-related proteomic signature cvd_stroke_i.Yt2e    M1       Q4        Q1
+5  DOSE-related proteomic signature cvd_stroke_i.Yt2e    M2       Q1        Q1
+6  DOSE-related proteomic signature cvd_stroke_i.Yt2e    M2       Q2        Q1
+7  DOSE-related proteomic signature cvd_stroke_i.Yt2e    M2       Q3        Q1
+8  DOSE-related proteomic signature cvd_stroke_i.Yt2e    M2       Q4        Q1
+9  DOSE-related proteomic signature cvd_stroke_i.Yt2e    M3       Q1        Q1
+10 DOSE-related proteomic signature cvd_stroke_i.Yt2e    M3       Q2        Q1
+11 DOSE-related proteomic signature cvd_stroke_i.Yt2e    M3       Q3        Q1
+12 DOSE-related proteomic signature cvd_stroke_i.Yt2e    M3       Q4        Q1
+       N Events Group_N Group_Events Person_years Incidence_percent
+1  15717    195    3930           57     43941.07          1.450382
+2  15717    195    3929           48     43784.08          1.221685
+3  15717    195    3929           43     43657.13          1.094426
+4  15717    195    3929           47     43371.89          1.196233
+5  15717    195    3930           57     43941.07          1.450382
+6  15717    195    3929           48     43784.08          1.221685
+7  15717    195    3929           43     43657.13          1.094426
+8  15717    195    3929           47     43371.89          1.196233
+9  15717    195    3930           57     43941.07          1.450382
+10 15717    195    3929           48     43784.08          1.221685
+11 15717    195    3929           43     43657.13          1.094426
+12 15717    195    3929           47     43371.89          1.196233
+   Rate_per_100000    score_min    score_max score_median         beta
+1         129.7192 -1.214277055 -0.177858750  -0.32121193  0.000000000
+2         109.6289 -0.177731016  0.008913156  -0.07752674 -0.121211355
+3          98.4948  0.008934921  0.190217851   0.09508302 -0.189063070
+4         108.3651  0.190286406  0.934048661   0.31230337 -0.051855452
+5         129.7192 -1.214277055 -0.177858750  -0.32121193  0.000000000
+6         109.6289 -0.177731016  0.008913156  -0.07752674 -0.105474516
+7          98.4948  0.008934921  0.190217851   0.09508302 -0.161235927
+8         108.3651  0.190286406  0.934048661   0.31230337 -0.016910048
+9         129.7192 -1.214277055 -0.177858750  -0.32121193  0.000000000
+10        109.6289 -0.177731016  0.008913156  -0.07752674 -0.108712840
+11         98.4948  0.008934921  0.190217851   0.09508302 -0.159273368
+12        108.3651  0.190286406  0.934048661   0.31230337 -0.006503324
+          SE        HR       LCI      HCI         P
+1         NA 1.0000000 1.0000000 1.000000        NA
+2  0.2058998 0.8858467 0.5916929 1.326236 0.5560685
+3  0.2244749 0.8277343 0.5331109 1.285181 0.3996503
+4  0.2436873 0.9494661 0.5889148 1.530758 0.8314868
+5         NA 1.0000000 1.0000000 1.000000        NA
+6  0.2059723 0.8998974 0.6009925 1.347463 0.6085943
+7  0.2244305 0.8510913 0.5482019 1.321331 0.4724968
+8  0.2440655 0.9832321 0.6094065 1.586372 0.9447629
+9         NA 1.0000000 1.0000000 1.000000        NA
+10 0.2060410 0.8969880 0.5989688 1.343288 0.5977580
+11 0.2244856 0.8527632 0.5492196 1.324070 0.4780119
+12 0.2442343 0.9935178 0.6155779 1.603497 0.9787569
+         mediator          method
+1 signature_score         lhr_aft
+2 signature_score modern_logistic
+3 signature_score     cox_product
+                                           effect_scale
+1 survreg AFT model-based effect (default distribution)
+2                           logistic model-based effect
+3                                approximate log-hazard
+             effect_contrast     N Events a_estimate        a_SE           a_P
+1 DOSE +1 SD (dose_z 0 to 1) 15717    195  0.1861692 0.006204801 2.251826e-192
+2 DOSE +1 SD (dose_z 0 to 1) 15717    195  0.1861692 0.006204801 2.251826e-192
+3 DOSE +1 SD (dose_z 0 to 1) 15717    195  0.1861692 0.006204801 2.251826e-192
+  b_reported_estimate b_reported_P b_adjusted_estimate b_adjusted_P
+1        -0.017081759    0.7866554         -0.01708176    0.7866554
+2         0.002262636    0.9805986          0.04429000    0.6442948
+3        -0.003909520    0.9663071          0.02565087    0.7878685
+  c_total_model_estimate c_total_model_P c_direct_model_estimate
+1             0.06713509      0.19001062              0.07052759
+2            -0.13701928      0.07789725             -0.14585816
+3            -0.09877871      0.20196684             -0.10386071
+  c_direct_model_P          ACME      ACME_LCI     ACME_HCI    P_ACME
+1        0.1815392 -1.4509945548 -8.4248540373 5.2266742005 0.8000000
+2        0.0685539  0.0001036784 -0.0003376214 0.0005360951 0.5600000
+3        0.1925786  0.0047754019 -0.0300098241 0.0395606279 0.7878768
+           ADE     ADE_LCI      ADE_HCI     P_ADE Total_effect    Total_LCI
+1 24.875978210 -6.97948649 7.105108e+01 0.1600000 23.424983655 -6.403680220
+2 -0.001740679 -0.00344227 2.361868e-05 0.0600000 -0.001637001 -0.003261566
+3 -0.103860710 -0.26008867 5.236725e-02 0.1925786 -0.098778705 -0.250508772
+     Total_HCI   P_total Proportion_mediated Proportion_LCI Proportion_HCI
+1 6.252966e+01 0.1800000         -0.05949143     -0.7435240      1.3124185
+2 1.464038e-04 0.0600000         -0.06315354     -1.1026033      0.3326278
+3 5.295136e-02 0.2019668         -0.04834445     -0.4082421      0.3115532
+  P_proportion simulations bootstrap  seed Proportion_SE Proportion_z
+1    0.7000000         100     FALSE 12345            NA           NA
+2    0.6200000         100     FALSE 12345            NA           NA
+3    0.7923358           0     FALSE 12345     0.1836246   -0.2632786
+                                                        proportion_inference
+1                                                                       <NA>
+2                                                                       <NA>
+3 first-order delta method for (a*b)/c; cross-model covariances assumed zero
+Completed DOSE-related proteomic signature (Sugar-depression score convention) analysis: /work/sph-huangj/analysis/diet/main/dose/ygb/06signature/protein/association_mediation
+Completed DOSE-related proteomic signature (OOF sensitivity) analysis: /work/sph-huangj/analysis/diet/main/dose/ygb/06signature/protein/association_mediation (Cox only)
+                                                             signature
+1 DOSE-related proteomic signature (Sugar-depression score convention)
+2 DOSE-related proteomic signature (Sugar-depression score convention)
+3 DOSE-related proteomic signature (Sugar-depression score convention)
+            outcome model    scale     N Events PH_P        beta         SE
+1 cvd_stroke_i.Yt2e    M1 Per 1-SD 15717    195   NA -0.04084598 0.08947465
+2 cvd_stroke_i.Yt2e    M2 Per 1-SD 15717    195   NA -0.02636367 0.08920226
+3 cvd_stroke_i.Yt2e    M3 Per 1-SD 15717    195   NA -0.02093276 0.08929132
+         HR       LCI      HCI         P
+1 0.9599770 0.8055636 1.143989 0.6480241
+2 0.9739808 0.8177514 1.160057 0.7675742
+3 0.9792848 0.8220611 1.166578 0.8146494
+                                           signature           outcome model
+1 DOSE-related proteomic signature (OOF sensitivity) cvd_stroke_i.Yt2e    M1
+2 DOSE-related proteomic signature (OOF sensitivity) cvd_stroke_i.Yt2e    M2
+3 DOSE-related proteomic signature (OOF sensitivity) cvd_stroke_i.Yt2e    M3
+     scale     N Events PH_P       beta         SE       HR       LCI      HCI
+1 Per 1-SD 15717    195   NA 0.01228446 0.09241702 1.012360 0.8446360 1.213390
+2 Per 1-SD 15717    195   NA 0.02851185 0.09212619 1.028922 0.8589435 1.232539
+3 Per 1-SD 15717    195   NA 0.03312696 0.09219322 1.033682 0.8628034 1.238403
+          P
+1 0.8942533
+2 0.7569512
+3 0.7193550
+Warning messages:
+1: The `exponentiate` argument is not supported in the `tidy()` method for `survreg` objects and will be ignored. 
+2: The `exponentiate` argument is not supported in the `tidy()` method for `survreg` objects and will be ignored. 
+3: The `exponentiate` argument is not supported in the `tidy()` method for `survreg` objects and will be ignored. 
+4: The `exponentiate` argument is not supported in the `tidy()` method for `survreg` objects and will be ignored. 
+5: The `exponentiate` argument is not supported in the `tidy()` method for `survreg` objects and will be ignored. 
+6: The `exponentiate` argument is not supported in the `tidy()` method for `survreg` objects and will be ignored. 

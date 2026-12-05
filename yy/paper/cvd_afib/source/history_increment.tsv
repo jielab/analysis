@@ -1,0 +1,5 @@
+analysis	reference	model	metric	reference_value	model_value	difference	lower	upper	test_known_N	test_cases	test_families	valid_bootstraps	layer
+first-year REF history classification	age_sex_baseline_lipid	plus_molecular_score	AUC	0.5007772020725388	0.6158031088082901	0.1150259067357513	0.02558100199129195	0.2092556462723988	233	40	233	1000	met
+first-year REF history classification	age_sex_baseline_lipid	plus_molecular_score	Brier	0.1429081470559963	0.1400015222982553	-0.00290662475774095	-0.007271418124405802	0.001334669945871602	233	40	233	1000	met
+first-year REF history classification	age_sex_baseline_lipid	plus_molecular_score	LogLoss	0.4610688229036936	0.4510612112086468	-0.01000761169504677	-0.02305637780418738	0.002912495869500592	233	40	233	1000	met
+first-year REF history classification	age_sex_baseline_lipid	plus_molecular_score	predicted_minus_observed_risk	0.01728815147293484	0.02177372737887591	0.004485575905941074	-0.001302539476477282	0.01006213479351588	233	40	233	1000	met

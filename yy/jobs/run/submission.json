@@ -1,0 +1,102 @@
+{
+  "jobs": {
+    "aod-focus.cvd_afib": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "8fcb25dab36e6c195ef19644d53b03a8681209d1ca37d7b0659f558f53ba2e53",
+      "dependency": "",
+      "finished_at": "2026-12-05T00:09:03.208327+00:00",
+      "job_id": "4473391",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4473391> is submitted to queue <33>.\n",
+      "submitted": "2026-12-05T00:09:02.862683+00:00",
+      "submitted_at": "2026-12-05T00:09:02.862683+00:00",
+      "timeout_seconds": 300.0
+    },
+    "aod-focus.cvd_cad": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "feb0db6e4451989997852ca0dfdc7934ebf40805097ce4f748cbe035c5e90c40",
+      "dependency": "",
+      "finished_at": "2026-12-05T00:09:02.628923+00:00",
+      "job_id": "4473388",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4473388> is submitted to queue <33>.\n",
+      "submitted": "2026-12-05T00:09:02.245252+00:00",
+      "submitted_at": "2026-12-05T00:09:02.245252+00:00",
+      "timeout_seconds": 300.0
+    },
+    "aod-focus.cvd_hfail": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "d76a64d5cce329dfe518d85778b073ae4f4803a177310fa54277ec2b8b54cb61",
+      "dependency": "",
+      "finished_at": "2026-12-05T00:09:03.539766+00:00",
+      "job_id": "4473392",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4473392> is submitted to queue <33>.\n",
+      "submitted": "2026-12-05T00:09:03.218052+00:00",
+      "submitted_at": "2026-12-05T00:09:03.218052+00:00",
+      "timeout_seconds": 300.0
+    },
+    "aod-focus.cvd_pad": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "f7a13a15f21812adbc8d2fc031931cf1eac709a6ca482cfec1e9afee46345533",
+      "dependency": "",
+      "finished_at": "2026-12-05T00:09:02.855160+00:00",
+      "job_id": "4473390",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4473390> is submitted to queue <33>.\n",
+      "submitted": "2026-12-05T00:09:02.764192+00:00",
+      "submitted_at": "2026-12-05T00:09:02.764192+00:00",
+      "timeout_seconds": 300.0
+    },
+    "aod-focus.cvd_stroke_i": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "e37a2e43a9d1313c4b70c7be00a8ed60ac405c52492341cc21daa22971f615a8",
+      "dependency": "",
+      "finished_at": "2026-12-05T00:09:02.757164+00:00",
+      "job_id": "4473389",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4473389> is submitted to queue <33>.\n",
+      "submitted": "2026-12-05T00:09:02.634292+00:00",
+      "submitted_at": "2026-12-05T00:09:02.634292+00:00",
+      "timeout_seconds": 300.0
+    },
+    "aod-focus.mi": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "9e48bb0d9511e0bb83b5f5b76fa74d4a41ea83cd3bd22bda3f7ed0540e03e30d",
+      "dependency": "",
+      "finished_at": "2026-12-05T00:09:04.200700+00:00",
+      "job_id": "4473393",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4473393> is submitted to queue <33>.\n",
+      "submitted": "2026-12-05T00:09:03.546009+00:00",
+      "submitted_at": "2026-12-05T00:09:03.546009+00:00",
+      "timeout_seconds": 300.0
+    }
+  },
+  "plan": "/work/sph-huangj/analysis/yy/jobs/run/plan.json",
+  "plan_sha256": "a291c9d706dff9ea9b221cfa30f3a5e6e1eb21f85b6ecdfe167ce5fa9c9c3394"
+}

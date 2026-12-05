@@ -1,0 +1,211 @@
+sample	group	rank	taxid	name	bin_pairs	food_source	split_evidence
+england/ERR14374056	mammal	species	48850	Tamandua tetradactyla	2245	unlisted	both_mates_kraken=2245
+england/ERR14374056	plant	kingdom	33090	Viridiplantae	1757	unlisted	classifier_only=1412|organelle_or_repeat=74|refined_organelle_or_repeat=263|refined_shared_alignment=5|shared_alignment=3
+england/ERR14374056	plant	clade	78536	Euphyllophyta	1037	unlisted	classifier_only=1035|mate_vote_downgrade=2
+england/ERR14374056	plant	clade	1437183	Mesangiospermae	976	unlisted	alignment_shared_alignment=5|classifier_only=929|mate_vote_downgrade=18|refined_shared_alignment=24
+england/ERR14374056	mammal	superorder	314145	Laurasiatheria	466	unlisted	classifier_only=463|mate_vote_downgrade=3
+england/ERR14374056	plant	clade	58024	Spermatophyta	322	unlisted	classifier_only=167|mate_vote_downgrade=5|refined_shared_alignment=150
+england/ERR14374056	plant	clade	3193	Embryophyta	233	unlisted	classifier_only=228|mate_vote_downgrade=5
+england/ERR14374056	plant	class	3398	Magnoliopsida	168	unlisted	classifier_only=161|mate_vote_downgrade=3|refined_shared_alignment=4
+england/ERR14374056	plant	clade	1437201	Pentapetalae	164	unlisted	classifier_only=143|mate_vote_downgrade=21
+england/ERR14374056	plant	genus	3511	Quercus	156	unlisted	classifier_only=32|limited_comparison_or_breadth=54|mate_vote_downgrade=26|refined_limited_comparison_or_breadth=2|refined_shared_alignment=2|refined_untyped_contig=1|shared_alignment=30|unconfirmed_species=9
+england/ERR14374056	plant	genus	4564	Triticum	141	wheat genus	classifier_only=139|mate_vote_downgrade=2
+england/ERR14374056	plant	genus	13450	Corylus	122	unlisted	limited_comparison_or_breadth=29|mate_vote_downgrade=7|refined_limited_comparison_or_breadth=1|unconfirmed_species=85
+england/ERR14374056	plant	family	3514	Betulaceae	87	unlisted	classifier_only=36|mate_vote_downgrade=48|shared_alignment=3
+england/ERR14374056	plant	order	3502	Fagales	33	unlisted	alignment_shared_alignment=1|classifier_only=17|mate_vote_downgrade=14|shared_alignment=1
+england/ERR14374056	plant	order	38820	Poales	28	unlisted	classifier_only=28
+england/ERR14374056	plant	genus	35939	Impatiens	26	unlisted	mate_vote_downgrade=2|unconfirmed_species=24
+england/ERR14374056	plant	clade	91835	fabids	25	unlisted	classifier_only=19|mate_vote_downgrade=6
+england/ERR14374056	plant	clade	71275	rosids	23	unlisted	classifier_only=18|mate_vote_downgrade=5
+england/ERR14374056	plant	subtribe	1648030	Triticinae	20	unlisted	classifier_only=18|mate_vote_downgrade=2
+england/ERR14374056	mammal	family	9803	Rhinocerotidae	20	unlisted	classifier_only=20
+england/ERR14374056	mammal	order	9989	Rodentia	18	unlisted	classifier_only=18
+england/ERR14374056	mammal	family	9431	Vespertilionidae	18	unlisted	classifier_only=18
+england/ERR14374056	mammal	species	42254	Sorex araneus	18	unlisted	both_mates_kraken=18
+england/ERR14374056	mammal	genus	10053	Microtus	17	unlisted	classifier_only=17
+england/ERR14374056	mammal	clade	314147	Glires	16	unlisted	classifier_only=13|mate_vote_downgrade=3
+england/ERR14374056	plant	genus	3368	Cryptomeria	15	unlisted	mate_vote_downgrade=1|refined_limited_comparison_or_breadth=2|unconfirmed_species=12
+england/ERR14374056	mammal	genus	9350	Tamandua	15	unlisted	mate_vote_downgrade=15
+england/ERR14374056	plant	genus	4512	Hordeum	14	unlisted	unconfirmed_species=14
+england/ERR14374056	mammal	genus	9806	Ceratotherium	14	unlisted	mate_vote_downgrade=14
+england/ERR14374056	mammal	order	33554	Carnivora	13	unlisted	classifier_only=11|mate_vote_downgrade=2
+england/ERR14374056	plant	clade	71274	asterids	12	unlisted	classifier_only=11|mate_vote_downgrade=1
+england/ERR14374056	mammal	species	89399	Rhinolophus sinicus	11	unlisted	both_mates_kraken=11
+england/ERR14374056	plant	genus	3749	Malus	11	unlisted	classifier_only=11
+england/ERR14374056	plant	genus	13442	Coffea	11	unlisted	classifier_only=11
+england/ERR14374056	plant	genus	3660	Cucurbita	11	unlisted	refined_limited_comparison_or_breadth=1|unconfirmed_species=10
+england/ERR14374056	plant	subgenus	49274	Solanum subgen. Lycopersicon	11	unlisted	classifier_only=11
+england/ERR14374056	mammal	genus	10067	Acomys	10	unlisted	mate_vote_downgrade=10
+england/ERR14374056	plant	genus	4235	Lactuca	10	unlisted	classifier_only=6|unconfirmed_species=4
+england/ERR14374056	mammal	species	110931	Cynocephalus volans	9	unlisted	both_mates_kraken=9
+england/ERR14374056	plant	genus	3689	Populus	9	unlisted	classifier_only=3|mate_vote_downgrade=4|unconfirmed_species=2
+england/ERR14374056	plant	family	3503	Fagaceae	9	unlisted	classifier_only=6|mate_vote_downgrade=3
+england/ERR14374056	plant	order	13792	Mamiellales	8	unlisted	classifier_only=8
+england/ERR14374056	mammal	species	9807	Ceratotherium simum	7	unlisted	both_mates_kraken=7
+england/ERR14374056	mammal	clade	337687	Muroidea	7	unlisted	classifier_only=6|mate_vote_downgrade=1
+england/ERR14374056	plant	genus	3705	Brassica	6	unlisted	unconfirmed_species=6
+england/ERR14374056	mammal	order	91561	Artiodactyla	6	unlisted	classifier_only=5|mate_vote_downgrade=1
+england/ERR14374056	plant	tribe	721813	Maleae	6	unlisted	classifier_only=2|mate_vote_downgrade=4
+england/ERR14374056	mammal	genus	9789	Equus	6	unlisted	classifier_only=6
+england/ERR14374056	plant	genus	4441	Camellia	6	unlisted	unconfirmed_species=6
+england/ERR14374056	plant	genus	4418	Nymphaea	6	unlisted	mate_vote_downgrade=4|unconfirmed_species=2
+england/ERR14374056	plant	genus	125764	Rutidosis	5	unlisted	mate_vote_downgrade=1|unconfirmed_species=4
+england/ERR14374056	plant	subfamily	241778	Apioideae	5	unlisted	classifier_only=4|mate_vote_downgrade=1
+england/ERR14374056	mammal	infraorder	35500	Pecora	5	unlisted	classifier_only=5
+england/ERR14374056	plant	genus	3515	Alnus	5	unlisted	limited_comparison_or_breadth=3|unconfirmed_species=2
+england/ERR14374056	plant	genus	4107	Solanum	5	unlisted	mate_vote_downgrade=1|unconfirmed_species=4
+england/ERR14374056	plant	genus	3754	Prunus	5	unlisted	classifier_only=3|mate_vote_downgrade=1|unconfirmed_species=1
+england/ERR14374056	mammal	order	9787	Perissodactyla	4	unlisted	classifier_only=4
+england/ERR14374056	plant	genus	3853	Lathyrus	4	unlisted	unconfirmed_species=4
+england/ERR14374056	mammal	subfamily	39107	Murinae	4	unlisted	classifier_only=4
+england/ERR14374056	plant	genus	21019	Castanea	4	unlisted	unconfirmed_species=4
+england/ERR14374056	plant	genus	4650	Zingiber	4	unlisted	unconfirmed_species=4
+england/ERR14374056	plant	genus	3052	Chlamydomonas	4	unlisted	mate_vote_downgrade=1|unconfirmed_species=3
+england/ERR14374056	plant	genus	4085	Nicotiana	4	unlisted	classifier_only=4
+england/ERR14374056	mammal	genus	10114	Rattus	4	unlisted	classifier_only=3|mate_vote_downgrade=1
+england/ERR14374056	plant	genus	3764	Rosa	4	unlisted	classifier_only=1|mate_vote_downgrade=3
+england/ERR14374056	mammal	species	39082	Muscardinus avellanarius	4	unlisted	both_mates_kraken=4
+england/ERR14374056	mammal	species	859984	Eulemur rufifrons	4	unlisted	both_mates_kraken=4
+england/ERR14374056	mammal	species	35658	Mastomys coucha	3	unlisted	both_mates_kraken=3
+england/ERR14374056	mammal	species	83528	Acomys minous	3	unlisted	both_mates_kraken=3
+england/ERR14374056	plant	genus	4539	Panicum	3	unlisted	mate_vote_downgrade=1|unconfirmed_species=1|untyped_contig=1
+england/ERR14374056	mammal	family	9681	Felidae	3	unlisted	classifier_only=3
+england/ERR14374056	plant	genus	21880	Salvia	3	unlisted	classifier_only=1|mate_vote_downgrade=1|unconfirmed_species=1
+england/ERR14374056	mammal	subfamily	9963	Caprinae	3	unlisted	classifier_only=3
+england/ERR14374056	plant	clade	359160	BOP clade	3	unlisted	classifier_only=3
+england/ERR14374056	mammal	genus	9859	Cervus	3	unlisted	classifier_only=3
+england/ERR14374056	mammal	family	9979	Leporidae	3	unlisted	classifier_only=3
+england/ERR14374056	mammal	infraorder	9721	Cetacea	3	unlisted	classifier_only=3
+england/ERR14374056	mammal	family	9527	Cercopithecidae	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	family	9821	Suidae	2	unlisted	classifier_only=1|mate_vote_downgrade=1
+england/ERR14374056	mammal	species	9838	Camelus dromedarius	2	unlisted	both_mates_kraken=2
+england/ERR14374056	mammal	species	3119969	Bubalus kerabau	2	unlisted	both_mates_kraken=2
+england/ERR14374056	plant	clade	2231393	50 kb inversion clade	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	genus	38667	Onychomys	2	unlisted	mate_vote_downgrade=2
+england/ERR14374056	plant	genus	4575	Zea	2	unlisted	mate_vote_downgrade=1|unconfirmed_species=1
+england/ERR14374056	plant	family	4479	Poaceae	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	genus	9434	Myotis	2	unlisted	classifier_only=1|mate_vote_downgrade=1
+england/ERR14374056	mammal	species	38674	Onychomys torridus	2	unlisted	both_mates_kraken=2
+england/ERR14374056	plant	genus	4044	Apium	2	unlisted	unconfirmed_species=2
+england/ERR14374056	mammal	species	9657	Lutra lutra	2	unlisted	both_mates_kraken=2
+england/ERR14374056	mammal	suborder	379584	Caniformia	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	family	9780	Elephantidae	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	species	59479	Rhinolophus ferrumequinum	2	unlisted	both_mates_kraken=2
+england/ERR14374056	plant	clade	2233839	IRL clade	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	species	33562	Dromiciops gliroides	2	unlisted	both_mates_kraken=2
+england/ERR14374056	mammal	family	9850	Cervidae	2	unlisted	classifier_only=2
+england/ERR14374056	plant	order	3744	Rosales	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	species	30640	Sciurus carolinensis	2	unlisted	both_mates_kraken=2
+england/ERR14374056	mammal	genus	13513	Eulemur	2	unlisted	mate_vote_downgrade=2
+england/ERR14374056	plant	genus	3987	Ricinus	2	unlisted	unconfirmed_species=2
+england/ERR14374056	plant	genus	3633	Gossypium	2	unlisted	classifier_only=1|unconfirmed_species=1
+england/ERR14374056	plant	genus	3468	Papaver	2	unlisted	mate_vote_downgrade=1|unconfirmed_species=1
+england/ERR14374056	mammal	family	9655	Mustelidae	2	unlisted	classifier_only=1|mate_vote_downgrade=1
+england/ERR14374056	plant	genus	3558	Chenopodium	2	unlisted	unconfirmed_species=2
+england/ERR14374056	mammal	genus	9379	Sorex	2	unlisted	mate_vote_downgrade=2
+england/ERR14374056	mammal	genus	9374	Talpa	2	unlisted	mate_vote_downgrade=2
+england/ERR14374056	mammal	genus	9656	Lutra	2	unlisted	mate_vote_downgrade=2
+england/ERR14374056	plant	genus	3904	Vicia	2	unlisted	unconfirmed_species=2
+england/ERR14374056	mammal	species	61622	Rhinopithecus roxellana	2	unlisted	both_mates_kraken=2
+england/ERR14374056	plant	phylum	3041	Chlorophyta	2	unlisted	classifier_only=2
+england/ERR14374056	plant	genus	3980	Hevea	2	unlisted	unconfirmed_species=2
+england/ERR14374056	mammal	species	9983	Lepus europaeus	2	unlisted	both_mates_kraken=2
+england/ERR14374056	plant	genus	4145	Olea	2	unlisted	unconfirmed_species=2
+england/ERR14374056	plant	tribe	147389	Triticeae	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	genus	10001	Sciurus	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	genus	9599	Pongo	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	clade	9263	Metatheria	2	unlisted	classifier_only=2
+england/ERR14374056	plant	order	3524	Caryophyllales	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	genus	9611	Canis	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	species	9999	Urocitellus parryii	2	unlisted	both_mates_kraken=2
+england/ERR14374056	mammal	genus	9596	Pan	2	unlisted	classifier_only=2
+england/ERR14374056	mammal	family	9608	Canidae	2	unlisted	classifier_only=1|mate_vote_downgrade=1
+england/ERR14374056	mammal	species	109481	Myotis nattereri	2	unlisted	both_mates_kraken=2
+england/ERR14374056	plant	genus	37414	Physcomitrium	2	unlisted	unconfirmed_species=2
+england/ERR14374056	plant	genus	4071	Capsicum	2	unlisted	unconfirmed_species=2
+england/ERR14374056	mammal	species	9361	Dasypus novemcinctus	2	unlisted	both_mates_kraken=2
+england/ERR14374056	mammal	species	51337	Jaculus jaculus	2	unlisted	both_mates_kraken=2
+england/ERR14374056	mammal	species	89462	Bubalus bubalis	1	unlisted	both_mates_kraken=1
+england/ERR14374056	mammal	subfamily	169418	Mustelinae	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	genus	49442	Rhinolophus	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	mammal	genus	13149	Microcebus	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	mammal	genus	37442	Perognathus	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	mammal	family	9277	Dasyuridae	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	genus	3371007	Eptesicus	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	plant	genus	3820	Cajanus	1	unlisted	unconfirmed_species=1
+england/ERR14374056	plant	genus	3913	Vigna	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	plant	genus	16718	Juglans	1	unlisted	classifier_only=1
+england/ERR14374056	plant	clade	4734	commelinids	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	species	9874	Odocoileus virginianus	1	unlisted	both_mates_kraken=1
+england/ERR14374056	other_vertebrate	species	8839	Anas platyrhynchos	1	mallard or domestic duck	both_mates_kraken=1
+england/ERR14374056	plant	genus	161109	Wolffia	1	unlisted	unconfirmed_species=1
+england/ERR14374056	mammal	family	9632	Ursidae	1	unlisted	classifier_only=1
+england/ERR14374056	plant	family	3650	Cucurbitaceae	1	unlisted	refined_shared_alignment=1
+england/ERR14374056	mammal	species	447135	Myodes glareolus	1	unlisted	both_mates_kraken=1
+england/ERR14374056	mammal	parvorder	9722	Odontoceti	1	unlisted	classifier_only=1
+england/ERR14374056	plant	genus	70447	Ostreococcus	1	unlisted	refined_shared_alignment=1
+england/ERR14374056	mammal	species	55149	Sciurus vulgaris	1	unlisted	both_mates_kraken=1
+england/ERR14374056	mammal	species	9696	Puma concolor	1	unlisted	both_mates_kraken=1
+england/ERR14374056	plant	subclass	1437197	Petrosaviidae	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	species	37174	Ovis canadensis	1	unlisted	both_mates_kraken=1
+england/ERR14374056	mammal	species	10041	Peromyscus leucopus	1	unlisted	both_mates_kraken=1
+england/ERR14374056	plant	genus	13332	Amborella	1	unlisted	unconfirmed_species=1
+england/ERR14374056	plant	genus	397391	Malania	1	unlisted	unconfirmed_species=1
+england/ERR14374056	mammal	species	9711	Halichoerus grypus	1	unlisted	both_mates_kraken=1
+england/ERR14374056	mammal	family	9577	Hylobatidae	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	species	48745	Mesoplodon bidens	1	unlisted	both_mates_kraken=1
+england/ERR14374056	plant	genus	3655	Cucumis	1	unlisted	refined_limited_comparison_or_breadth=1
+england/ERR14374056	plant	genus	13402	Carya	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	plant	order	4069	Solanales	1	unlisted	classifier_only=1
+england/ERR14374056	plant	subfamily	147368	Pooideae	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	subfamily	39087	Arvicolinae	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	species	68724	Canis aureus	1	unlisted	both_mates_kraken=1
+england/ERR14374056	mammal	species	9986	Oryctolagus cuniculus	1	unlisted	both_mates_kraken=1
+england/ERR14374056	plant	genus	13823	Lygodium	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	mammal	genus	9836	Camelus	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	plant	family	4070	Solanaceae	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	subfamily	9528	Cercopithecinae	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	genus	10088	Mus	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	species	27679	Saimiri boliviensis	1	unlisted	both_mates_kraken=1
+england/ERR14374056	mammal	species	109475	Suncus etruscus	1	unlisted	both_mates_kraken=1
+england/ERR14374056	mammal	species	61156	Arvicanthis niloticus	1	unlisted	both_mates_kraken=1
+england/ERR14374056	mammal	genus	9980	Lepus	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	mammal	suborder	1963758	Myomorpha	1	unlisted	classifier_only=1
+england/ERR14374056	plant	order	4143	Lamiales	1	unlisted	classifier_only=1
+england/ERR14374056	plant	genus	4430	Nelumbo	1	unlisted	classifier_only=1
+england/ERR14374056	plant	genus	4346	Rhododendron	1	unlisted	unconfirmed_species=1
+england/ERR14374056	mammal	genus	9688	Panthera	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	subfamily	34878	Cervinae	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	species	36239	Mustela nivalis	1	unlisted	both_mates_kraken=1
+england/ERR14374056	plant	genus	48772	Primulina	1	unlisted	unconfirmed_species=1
+england/ERR14374056	mammal	genus	9520	Saimiri	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	plant	genus	4527	Oryza	1	rice genus	mate_vote_downgrade=1
+england/ERR14374056	mammal	genus	10040	Peromyscus	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	genus	9554	Papio	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	mammal	genus	61153	Arvicanthis	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	mammal	species	93162	Marmota flaviventris	1	unlisted	both_mates_kraken=1
+england/ERR14374056	mammal	order	9975	Lagomorpha	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	species	1047088	Arvicola amphibius	1	unlisted	both_mates_kraken=1
+england/ERR14374056	plant	genus	4520	Lolium	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	mammal	species	38669	Perognathus longimembris	1	unlisted	both_mates_kraken=1
+england/ERR14374056	mammal	genus	59481	Saccopteryx	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	parvorder	9761	Mysticeti	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	genus	9377	Suncus	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	plant	genus	3817	Arachis	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	species	9483	Callithrix jacchus	1	unlisted	both_mates_kraken=1
+england/ERR14374056	plant	genus	4554	Setaria	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	species	10116	Rattus norvegicus	1	unlisted	both_mates_kraken=1
+england/ERR14374056	other_vertebrate	species	9031	Gallus gallus	1	chicken or red junglefowl	both_mates_kraken=1
+england/ERR14374056	mammal	genus	9432	Miniopterus	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	family	9498	Cebidae	1	unlisted	classifier_only=1
+england/ERR14374056	mammal	species	9796	Equus caballus	1	unlisted	both_mates_kraken=1
+england/ERR14374056	plant	genus	13398	Carex	1	unlisted	unconfirmed_species=1
+england/ERR14374056	mammal	genus	9625	Vulpes	1	unlisted	classifier_only=1
+england/ERR14374056	plant	genus	3561	Spinacia	1	unlisted	unconfirmed_species=1
+england/ERR14374056	plant	genus	41574	Erigeron	1	unlisted	unconfirmed_species=1
+england/ERR14374056	plant	clade	2231382	NPAAA clade	1	unlisted	classifier_only=1
+england/ERR14374056	plant	genus	29587	Cibotium	1	unlisted	unconfirmed_species=1
+england/ERR14374056	mammal	species	10129	Apodemus sylvaticus	1	unlisted	both_mates_kraken=1
+england/ERR14374056	plant	subfamily	171638	Rosoideae	1	unlisted	mate_vote_downgrade=1
+england/ERR14374056	plant	genus	99568	Curcuma	1	unlisted	unconfirmed_species=1
+england/ERR14374056	mammal	species	9978	Ochotona princeps	1	unlisted	both_mates_kraken=1

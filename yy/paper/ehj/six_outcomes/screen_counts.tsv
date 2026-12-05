@@ -1,0 +1,25 @@
+arm	train_N	train_events	validation_N	validation_events	removed_vs_ICD	removed_REF_prevalent	removed_REF_unresolved	metabolic_or_random_exclusions	high_score_cut	risk_assay	status	trait
+ICD only	15043	1002	4392	271	0	0	0	0	0.7057924866676331	protein on paired assay cohort	estimated	cvd_cad
+REF screen	14822	884	4392	271	221	221	0	0	0.7057924866676331	protein on paired assay cohort	estimated	cvd_cad
+REF + metabolic screen	14818	880	4392	271	225	221	0	4	0.7057924866676331	protein on paired assay cohort	estimated	cvd_cad
+REF + random screen	14818	880	4392	271	225	221	0	4	0.7057924866676331	protein on paired assay cohort	estimated	cvd_cad
+ICD only	15416	289	4507	87	0	0	0	0	0.7522788047790527	protein on paired assay cohort	estimated	mi
+REF screen	15243	270	4507	87	173	173	0	0	0.7522788047790527	protein on paired assay cohort	estimated	mi
+REF + metabolic screen	15242	269	4507	87	174	173	0	1	0.7522788047790527	protein on paired assay cohort	estimated	mi
+REF + random screen	15242	269	4507	87	174	173	0	1	0.7522788047790527	protein on paired assay cohort	estimated	mi
+ICD only	15478	785	4547	218	0	0	0	0	0.6351547837257385	protein on paired assay cohort	estimated	cvd_afib
+REF screen	15404	734	4547	218	74	74	0	0	0.6351547837257385	protein on paired assay cohort	estimated	cvd_afib
+REF + metabolic screen	15399	729	4547	218	79	74	0	5	0.6351547837257385	protein on paired assay cohort	estimated	cvd_afib
+REF + random screen	15399	729	4547	218	79	74	0	5	0.6351547837257385	protein on paired assay cohort	estimated	cvd_afib
+ICD only	15561	373	4598	127	0	0	0	0	0.6810842752456665	protein on paired assay cohort	estimated	cvd_hfail
+REF screen	15547	366	4598	127	14	14	0	0	0.6810842752456665	protein on paired assay cohort	estimated	cvd_hfail
+REF + metabolic screen	15545	364	4598	127	16	14	0	2	0.6810842752456665	protein on paired assay cohort	estimated	cvd_hfail
+REF + random screen	15545	364	4598	127	16	14	0	2	0.6810842752456665	protein on paired assay cohort	estimated	cvd_hfail
+ICD only	15518	131	4538	42	0	0	0	0	0.6534050107002258	protein on paired assay cohort	estimated	cvd_pad
+REF screen	15337	113	4538	42	181	181	0	0	0.6534050107002258	protein on paired assay cohort	estimated	cvd_pad
+REF + metabolic screen	15337	113	4538	42	181	181	0	0	0.6534050107002258	protein on paired assay cohort	estimated	cvd_pad
+REF + random screen	15337	113	4538	42	181	181	0	0	0.6534050107002258	protein on paired assay cohort	estimated	cvd_pad
+ICD only	15529	190	4584	46	0	0	0	0	0.6885765790939331	protein on paired assay cohort	estimated	cvd_stroke_i
+REF screen	15515	190	4584	46	14	14	0	0	0.6885765790939331	protein on paired assay cohort	estimated	cvd_stroke_i
+REF + metabolic screen	15514	189	4584	46	15	14	0	1	0.6885765790939331	protein on paired assay cohort	estimated	cvd_stroke_i
+REF + random screen	15514	189	4584	46	15	14	0	1	0.6885765790939331	protein on paired assay cohort	estimated	cvd_stroke_i

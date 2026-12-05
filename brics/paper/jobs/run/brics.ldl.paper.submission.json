@@ -1,0 +1,26 @@
+{
+  "status": "submitted",
+  "argv": [
+    "bsub",
+    "-J",
+    "brics.ldl.paper",
+    "-n",
+    "8",
+    "-R",
+    "span[hosts=1]",
+    "-oo",
+    "/work/sph-huangj/analysis/brics/paper/logs/run/brics.ldl.paper.%J.out",
+    "-eo",
+    "/work/sph-huangj/analysis/brics/paper/logs/run/brics.ldl.paper.%J.err",
+    "-q",
+    "33"
+  ],
+  "submitted_at": "2026-12-03T02:21:56.975481+00:00",
+  "job_id": "4468515",
+  "returncode": 0,
+  "stdout": "Job <4468515> is submitted to queue <33>.\n",
+  "stderr": "",
+  "timeout_seconds": 300.0,
+  "command_sha256": "a5c7cfc68c30cffea7cb0df9256ef0d216150ae768106fc7badd1669e98d3117",
+  "finished_at": "2026-12-03T02:21:57.120634+00:00"
+}

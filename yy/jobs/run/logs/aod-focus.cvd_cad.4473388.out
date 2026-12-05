@@ -1,0 +1,71 @@
+[EXEC] /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/yy/f/yy_scheduler.py aod-focus env LE8_DX_OUTPUT=/work/sph-huangj/analysis/yy/cvd_cad/aod/tmp/run/phenotypes_LOCAL_ONLY.tsv.gz YGB_PYTHON=/work/sph-huangj/.conda/envs/le8/bin/python3 bash /work/sph-huangj/scripts/yy/f/aod.sh --execute --Y cvd_cad --output-dir /work/sph-huangj/analysis/yy/cvd_cad/aod --phenotype-dir /work/sph-huangj/phe/ygb --python /work/sph-huangj/.conda/envs/le8/bin/python3 --rscript /work/sph-huangj/scripts/0f/0os.r.sh --cores 20 --seed 2026 --then env /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/c1_timing_twins.py --trait-dir /work/sph-huangj/analysis/yy/cvd_cad --snapshot /work/sph-huangj/analysis/yy/cvd_cad/aod/tmp/run/phenotypes_LOCAL_ONLY.tsv.gz --ygb-phe /work/sph-huangj/phe/ygb --roster /work/sph-huangj/analysis/yy/tmp/freeze/c1_outer_roster_seed2026.tsv --layers prot,met --r-bin /work/sph-huangj/scripts/0f/0os.r.sh --cores 20 --seed 2026 --bootstrap 1000 --replace TRUE
+AOD: Y=cvd_cad; mode=history; output=/work/sph-huangj/analysis/yy/cvd_cad/aod
+{"Y": "cvd_cad", "output_dir": "/work/sph-huangj/analysis/yy/cvd_cad/aod/tmp/.aod.mAf5pc", "sources": [{"source": "gp_records", "path": "/work/sph-huangj/phe/ygb/rap/raw/gp_clinical.tsv.gz", "status": "available", "exists": true, "size_bytes": 1317316968, "modified_utc": "2026-11-19T02:24:04+00:00", "rows": 118154716, "matched_records": 17444, "output_rows": 17444, "code_columns": ["read_2", "read_3"]}, {"source": "hesin", "path": "/work/sph-huangj/phe/ygb/rap/raw/hesin.tsv.gz", "status": "available", "exists": true, "size_bytes": 166391480, "modified_utc": "2026-11-19T02:34:16+00:00", "rows": 4354075, "matched_records": 419196}, {"source": "hesin_diag", "path": "/work/sph-huangj/phe/ygb/rap/raw/hesin_diag.tsv.gz", "status": "available", "exists": true, "size_bytes": 255162871, "modified_utc": "2026-11-19T02:36:29+00:00", "rows": 18365006, "matched_records": 628978, "matched_codes": 628978, "code_columns": ["diag_icd10", "diag_icd9"], "output_rows": 628978, "unmatched_episode_codes": 0}, {"source": "hesin_oper", "path": "/work/sph-huangj/phe/ygb/rap/raw/hesin_oper.tsv.gz", "status": "available", "exists": true, "size_bytes": 150037348, "modified_utc": "2026-11-19T02:38:07+00:00", "rows": 9038952, "matched_records": 40242, "output_rows": 40242, "date_column": "opdate", "code_columns": ["oper4"]}]}
+AOD: 70,546 evidence cases; 63,096 with dates in window; cluster status=ok, K=5; scored=0. Report data contain aggregates only.
+AOD report: /work/sph-huangj/analysis/yy/cvd_cad/aod/tmp/.aod.mAf5pc/aod_course.html
+AOD report: /work/sph-huangj/analysis/yy/date-check/cvd_cad.aod_course.html
+[YY] AOD complete. Starting C1 timing/twins.
+[C1] cvd_cad prot assay/phenotype/family overlap N=41466
+[C1] published /work/sph-huangj/analysis/yy/cvd_cad/main/c1_timing_twins/prot.xlsx
+[C1] cvd_cad met assay/phenotype/family overlap N=487354
+[C1] published /work/sph-huangj/analysis/yy/cvd_cad/main/c1_timing_twins/met.xlsx
+[C1] cvd_cad prot_met assay/phenotype/family overlap N=40993
+[C1] published /work/sph-huangj/analysis/yy/cvd_cad/main/c1_timing_twins/prot_met.xlsx
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u25a>
+Subject: Job 4473388: <yy.cvd_cad> in cluster <qmhpc> Done
+
+Job <yy.cvd_cad> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 08:09:02 2026
+Job was executed on host(s) <20*b07u25a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 08:09:02 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/yy> was used as the working directory.
+Started at Sat Dec  5 08:09:02 2026
+Terminated at Sat Dec  5 09:48:46 2026
+Results reported at Sat Dec  5 09:48:46 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J yy.cvd_cad
+#BSUB -q 33
+#BSUB -n 20
+#BSUB -R "span[hosts=1]"
+#BSUB -o /work/sph-huangj/analysis/yy/jobs/run/logs/aod-focus.cvd_cad.%J.out
+#BSUB -e /work/sph-huangj/analysis/yy/jobs/run/logs/aod-focus.cvd_cad.%J.err
+set -euo pipefail
+umask 077
+[[ -n "${LSB_JOBID:-}" ]] || exit 2
+[[ ${LSB_DJOB_NUMPROC:-0} -ge 20 ]] || exit 2
+source /work/sph-huangj/scripts/0f/0os.sh
+# Dependencies: (none)
+# Scientific command: /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/yy/f/yy_scheduler.py aod-focus env LE8_DX_OUTPUT=/work/sph-huangj/analysis/yy/cvd_cad/aod/tmp/run/phenotypes_LOCAL_ONLY.tsv.gz YGB_PYTHON=/work/sph-huangj/.conda/envs/le8/bin/python3 bash /work/sph-huangj/scripts/yy/f/aod.sh --execute --Y cvd_cad --output-dir /work/sph-huangj/analysis/yy/cvd_cad/aod --phenotype-dir /work/sph-huangj/phe/ygb --python /work/sph-huangj/.conda/envs/le8/bin/python3 --rscript /work/sph-huangj/scripts/0f/0os.r.sh --cores 20 --seed 2026 --then env /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/c1_timing_twins.py --trait-dir /work/sph-huangj/analysis/yy/cvd_cad --snapshot /work/sph-huangj/analysis/yy/cvd_cad/aod/tmp/run/phenotypes_LOCAL_ONLY.tsv.gz --ygb-phe /work/sph-huangj/phe/ygb --roster /work/sph-huangj/analysis/yy/tmp/freeze/c1_outer_roster_seed2026.tsv --layers prot,met --r-bin /work/sph-huangj/scripts/0f/0os.r.sh --cores 20 --seed 2026 --bootstrap 1000 --replace TRUE
+exec /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/yy/f/yy_scheduler.py worker --plan /work/sph-huangj/analysis/yy/jobs/run/plan.json --key aod-focus.cvd_cad
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   7982.20 sec.
+    Max Memory :                                 9436 MB
+    Average Memory :                             4089.44 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   2 MB
+    Max Processes :                              7
+    Max Threads :                                45
+    Run time :                                   5982 sec.
+    Turnaround time :                            5984 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/yy/jobs/run/logs/aod-focus.cvd_cad.4473388.err> for stderr output of this job.
+

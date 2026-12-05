@@ -1,0 +1,40 @@
+[LE8] glmnet build N=219515 cases=2498 p=306; tune N=43892; 100 lambdas, total pass budget=5000
+[LE8] glmnet solver_completed: jerr=0, passes=1648 in 114.7 s, selected 46/83 on tune_model; lambda=0.000111438
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/le8/f/c1_correlate.py", line 740, in run_scope
+    entry = frozen["methods"].get(name, frozen["unavailable_methods"].get(name))
+                                        ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'unavailable_methods'
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/le8/f/c1_correlate.py", line 740, in run_scope
+    entry = frozen["methods"].get(name, frozen["unavailable_methods"].get(name))
+                                        ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'unavailable_methods'
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/le8/f/c1_correlate.py", line 740, in run_scope
+    entry = frozen["methods"].get(name, frozen["unavailable_methods"].get(name))
+                                        ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'unavailable_methods'
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/le8/f/c1_correlate.py", line 740, in run_scope
+    entry = frozen["methods"].get(name, frozen["unavailable_methods"].get(name))
+                                        ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'unavailable_methods'
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/le8/f/c1_correlate.py", line 740, in run_scope
+    entry = frozen["methods"].get(name, frozen["unavailable_methods"].get(name))
+                                        ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'unavailable_methods'
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/le8/f/c1_correlate.py", line 740, in run_scope
+    entry = frozen["methods"].get(name, frozen["unavailable_methods"].get(name))
+                                        ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'unavailable_methods'
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/le8/f/c1_correlate.py", line 956, in main
+    with threadpool_limits(args.cores): result = run_scope(scoped,plan,base)
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/scripts/le8/f/c1_correlate.py", line 819, in run_scope
+    raise RuntimeError("Frozen primary outputs failed verification; unified evaluation was not run")
+RuntimeError: Frozen primary outputs failed verification; unified evaluation was not run
+ERROR: Command '['env', 'LE8_PWAS_WORKERS=auto', 'LE8_PGS_WORKERS=auto', '/work/sph-huangj/.conda/envs/le8/bin/python3', '/work/sph-huangj/scripts/le8/f/c1_correlate.py', '--Y', 'cvd_stroke_i', '--biom', 'met', '--analysis-root', '/work/sph-huangj/analysis/le8/tmp/dx_views/excl.ref.b+1', '--device', 'cpu', '--stage', 'evaluation', '--association', 'run', '--pgs', 'FALSE', '--seed', '2026', '--cores', '20', '--r-bin', '/work/sph-huangj/scripts/0f/0os.r.sh', '--replace', 'TRUE', '--min-cases-with-biom', '50', '--abm-config', '/work/sph-huangj/scripts/le8/config/abm.json', '--host-args=', '--config', '/work/sph-huangj/scripts/le8/config/c1_methods.json', '--methods', 'clinical,glmnet,lightgbm,abm,abm_clinical,abm_prevalent', '--reliability-protocol', '/work/sph-huangj/scripts/le8/config/c1_reliability_protocol.json']' returned non-zero exit status 1.

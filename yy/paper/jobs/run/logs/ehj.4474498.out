@@ -1,0 +1,61 @@
+[EXEC] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/ehj_publish.py --analysis-root /work/sph-huangj/analysis/yy --r-bin /work/sph-huangj/scripts/0f/0os.r.sh --bootstrap 1000
+cvd_cad: /work/sph-huangj/analysis/yy/paper/tmp025aquu2/article
+Six-outcome EHJ article: /work/sph-huangj/analysis/yy/paper/ehj
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n25>
+Subject: Job 4474498: <yy.ehj> in cluster <qmhpc> Done
+
+Job <yy.ehj> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 15:30:50 2026
+Job was executed on host(s) <r13n25>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 15:31:55 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/yy> was used as the working directory.
+Started at Sat Dec  5 15:31:55 2026
+Terminated at Sat Dec  5 15:33:20 2026
+Results reported at Sat Dec  5 15:33:20 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J yy.ehj
+#BSUB -q 33
+#BSUB -n 1
+#BSUB -R "span[hosts=1]"
+#BSUB -o /work/sph-huangj/analysis/yy/paper/jobs/run/logs/ehj.%J.out
+#BSUB -e /work/sph-huangj/analysis/yy/paper/jobs/run/logs/ehj.%J.err
+set -euo pipefail
+umask 077
+[[ -n "${LSB_JOBID:-}" ]] || exit 2
+[[ ${LSB_DJOB_NUMPROC:-0} -ge 1 ]] || exit 2
+source /work/sph-huangj/scripts/0f/0os.sh
+# Dependencies: each.cvd_cad, each.cvd_stroke_i, each.cvd_pad, each.cvd_afib, each.cvd_hfail, each.mi
+# Scientific command: /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/ehj_publish.py --analysis-root /work/sph-huangj/analysis/yy --r-bin /work/sph-huangj/scripts/0f/0os.r.sh --bootstrap 1000
+exec /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/yy/f/yy_scheduler.py worker --plan /work/sph-huangj/analysis/yy/paper/jobs/run/plan.json --key ehj
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   67.89 sec.
+    Max Memory :                                 704 MB
+    Average Memory :                             431.15 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              6
+    Max Threads :                                10
+    Run time :                                   92 sec.
+    Turnaround time :                            150 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/yy/paper/jobs/run/logs/ehj.4474498.err> for stderr output of this job.
+

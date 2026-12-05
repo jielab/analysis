@@ -1,0 +1,5 @@
+excl.icd.b+1_state	excl.any.b+1_state	N	source_N	pct_of_discordant	trait	dx
+excluded_year1	excluded_year1	2	1469	0.13614703880190607	cvd_afib	excl.any.b+1
+excluded_year1	prevalent	225	1469	15.31654186521443	cvd_afib	excl.any.b+1
+incident	excluded_year1	6	1469	0.4084411164057182	cvd_afib	excl.any.b+1
+incident	prevalent	1236	1469	84.13886997957795	cvd_afib	excl.any.b+1

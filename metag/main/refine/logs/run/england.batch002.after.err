@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/metag/refine/run.py", line 239, in <module>
+    main()
+  File "/work/sph-huangj/scripts/metag/refine/run.py", line 150, in main
+    raise RuntimeError('Installed scripts changed after submission. Resubmit refine.')
+RuntimeError: Installed scripts changed after submission. Resubmit refine.

@@ -1,0 +1,60 @@
+[EXEC] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/ehj_tables.py --trait-dir /work/sph-huangj/analysis/yy/mi --r-bin /work/sph-huangj/scripts/0f/0os.r.sh --bootstrap 1000 --output-dir /work/sph-huangj/analysis/yy/paper/mi
+mi: /work/sph-huangj/analysis/yy/paper/mi
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n25>
+Subject: Job 4474497: <yy.each.mi> in cluster <qmhpc> Done
+
+Job <yy.each.mi> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 15:30:50 2026
+Job was executed on host(s) <r13n25>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 15:30:51 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/yy> was used as the working directory.
+Started at Sat Dec  5 15:30:51 2026
+Terminated at Sat Dec  5 15:31:53 2026
+Results reported at Sat Dec  5 15:31:53 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J yy.each.mi
+#BSUB -q 33
+#BSUB -n 1
+#BSUB -R "span[hosts=1]"
+#BSUB -o /work/sph-huangj/analysis/yy/paper/jobs/run/logs/each.mi.%J.out
+#BSUB -e /work/sph-huangj/analysis/yy/paper/jobs/run/logs/each.mi.%J.err
+set -euo pipefail
+umask 077
+[[ -n "${LSB_JOBID:-}" ]] || exit 2
+[[ ${LSB_DJOB_NUMPROC:-0} -ge 1 ]] || exit 2
+source /work/sph-huangj/scripts/0f/0os.sh
+# Dependencies: (none)
+# Scientific command: /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/ehj_tables.py --trait-dir /work/sph-huangj/analysis/yy/mi --r-bin /work/sph-huangj/scripts/0f/0os.r.sh --bootstrap 1000 --output-dir /work/sph-huangj/analysis/yy/paper/mi
+exec /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/yy/f/yy_scheduler.py worker --plan /work/sph-huangj/analysis/yy/paper/jobs/run/plan.json --key each.mi
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   33.54 sec.
+    Max Memory :                                 373 MB
+    Average Memory :                             229.90 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              5
+    Max Threads :                                8
+    Run time :                                   53 sec.
+    Turnaround time :                            63 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/yy/paper/jobs/run/logs/each.mi.4474497.err> for stderr output of this job.
+

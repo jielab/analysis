@@ -1,0 +1,16 @@
+left	right	N_left	N_right	both	left_first	same_day	right_first
+cvd_cad	mi	2383	573	490	29	461	0
+cvd_cad	cvd_afib	2383	1232	160	49	83	28
+cvd_cad	cvd_hfail	2383	424	120	39	64	17
+cvd_cad	cvd_pad	2383	236	39	16	22	1
+cvd_cad	cvd_stroke_i	2383	268	24	6	9	9
+mi	cvd_afib	573	1232	48	16	26	6
+mi	cvd_hfail	573	424	59	20	35	4
+mi	cvd_pad	573	236	10	1	7	2
+mi	cvd_stroke_i	573	268	6	1	1	4
+cvd_afib	cvd_hfail	1232	424	93	26	54	13
+cvd_afib	cvd_pad	1232	236	14	1	11	2
+cvd_afib	cvd_stroke_i	1232	268	32	3	25	4
+cvd_hfail	cvd_pad	424	236	12	4	6	2
+cvd_hfail	cvd_stroke_i	424	268	11	1	6	4
+cvd_pad	cvd_stroke_i	236	268	7	3	2	2

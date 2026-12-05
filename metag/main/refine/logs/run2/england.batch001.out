@@ -1,0 +1,67 @@
+Published /work/sph-huangj/analysis/metag/refine/main/england/ERR14374049
+Published /work/sph-huangj/analysis/metag/refine/main/england/ERR14374050
+Published /work/sph-huangj/analysis/metag/refine/main/england/ERR14374051
+Published /work/sph-huangj/analysis/metag/refine/main/england/ERR14374052
+Published /work/sph-huangj/analysis/metag/refine/main/england/ERR14374053
+Published /work/sph-huangj/analysis/metag/refine/main/england/ERR14374054
+Published /work/sph-huangj/analysis/metag/refine/main/england/ERR14374055
+Published /work/sph-huangj/analysis/metag/refine/main/england/ERR14374056
+Published /work/sph-huangj/analysis/metag/refine/main/england/ERR14374057
+Published /work/sph-huangj/analysis/metag/refine/main/england/ERR14374058
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b04u37a>
+Subject: Job 4453527: <metag.refine.england.batch001> in cluster <qmhpc> Done
+
+Job <metag.refine.england.batch001> was submitted from host <a04u28l> by user <sph-huangj> in cluster <qmhpc> at Mon Nov 30 12:19:15 2026
+Job was executed on host(s) <16*b04u37a>, in queue <38>, as user <sph-huangj> in cluster <qmhpc> at Mon Nov 30 12:19:27 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/metag> was used as the working directory.
+Started at Mon Nov 30 12:19:27 2026
+Terminated at Mon Nov 30 12:19:33 2026
+Results reported at Mon Nov 30 12:19:33 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J "metag.refine.england.batch001"
+#BSUB -q 38
+#BSUB -n 16
+#BSUB -R "span[hosts=1] rusage[mem=32GB/host]"
+#BSUB -o /work/sph-huangj/analysis/metag/refine/logs/run2/england.batch001.out
+#BSUB -e /work/sph-huangj/analysis/metag/refine/logs/run2/england.batch001.err
+
+set -euo pipefail
+export submit="${submit:-hpc}" WORKFLOW_WORKER=1
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 BLIS_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+cd -- /work/sph-huangj/scripts/metag
+exec /work/sph-huangj/software/venvs/metag-20261115/bin/python -B /work/sph-huangj/scripts/metag/refine/run.py --worker /work/sph-huangj/analysis/metag/refine/jobs/run2/england.batch001.json
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   0.83 sec.
+    Max Memory :                                 41 MB
+    Average Memory :                             35.67 MB
+    Total Requested Memory :                     32768.00 MB
+    Delta Memory :                               32727.00 MB
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                4
+    Run time :                                   7 sec.
+    Turnaround time :                            18 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/metag/refine/logs/run2/england.batch001.err> for stderr output of this job.
+

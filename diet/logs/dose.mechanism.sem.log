@@ -1,0 +1,157 @@
+2026-12-03T12:15:12+00:00
+/work/sph-huangj/scripts/0f/0os.r.sh /work/sph-huangj/scripts/diet/dose/adapter.R
+DOSE mechanism/sem
+all_met_all_inf: Albumin, GlycA, Creatinine, L_LDL_TG.pct, IDL_CE.pct, S_HDL_TG.pct, M_HDL_CE, M_HDL_CE.pct, IDL_C.pct, M_LDL_TG.pct, XS_VLDL_PL.pct, PUFA2MUFA, M_HDL_PL.pct, M_HDL_C, HDL_P, LDL_TG, Unsaturation, M_HDL_C.pct, L_LDL_TG, PUFA.pct, MUFA.pct, DHA.pct, M_HDL_TG.pct, SII, bc_NEUT, bb_CRP, NLR
+top10_met_all_inf: Albumin, GlycA, Creatinine, L_LDL_TG.pct, IDL_CE.pct, S_HDL_TG.pct, M_HDL_CE, M_HDL_CE.pct, IDL_C.pct, M_LDL_TG.pct, SII, bc_NEUT, bb_CRP, NLR
+top5_met_all_inf: Albumin, GlycA, Creatinine, L_LDL_TG.pct, IDL_CE.pct, SII, bc_NEUT, bb_CRP, NLR
+lavaan NOTE:  
+   Standard errors and confidence intervals of the (nonlinear) defined (:=) 
+   parameters are based on the first-order delta method; for strongly 
+   nonlinear definitions, se.def = "mc" (Monte Carlo) or se = "bootstrap" may 
+   be more accurate.
+       N IS_events IS_event_percent N_metabolites_eligible
+1 154522      2096         1.356441                     23
+  N_inflammation_eligible N_metabolites_selected N_inflammation_selected
+1                       4                     23                       4
+  metabolite_model inflammation_model
+1    latent factor      latent factor
+                                                                                                                                                                                            selection_source
+1 /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/metabolite/M2/07_mediation_Cox_product.csv; /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/inflammation/M2/07_mediation_Cox_product.csv
+  metabolite_ranking                           selection_rule measurement_spec
+1       P_proportion Cox_positive_proportion_P05_P_proportion  all_met_all_inf
+  estimator optimizer ordered_outcome converged improper_solution
+1     WLSMV      BFGS              IS      TRUE             FALSE
+  N_improper_indicators max_abs_standardized_loading
+1                     0                    0.9867765
+  min_indicator_residual_variance max_abs_gradient
+1                      0.02668914      2.09609e-05
+                measure        value
+1          chisq.scaled 1.967126e+06
+2             df.scaled 9.230000e+02
+3         pvalue.scaled 0.000000e+00
+4            cfi.scaled 8.166163e-01
+5            tli.scaled 9.248981e-01
+6          rmsea.scaled 1.174139e-01
+7 rmsea.ci.lower.scaled 1.172762e-01
+8 rmsea.ci.upper.scaled 1.175517e-01
+9                  srmr 1.465064e-01
+                 lhs op                                              rhs
+1     ind_met_direct :=                                          a*b_met
+2     ind_inf_direct :=                                          e*b_inf
+3 ind_serial_met_inf :=                                        a*d*b_inf
+4     total_indirect := ind_met_direct+ind_inf_direct+ind_serial_met_inf
+5       total_effect :=                            cprime+total_indirect
+               label    est    se      z pvalue ci.lower ci.upper std.lv
+1     ind_met_direct -0.001 0.000 -2.163  0.031   -0.002    0.000 -0.001
+2     ind_inf_direct -0.001 0.000 -4.076  0.000   -0.001    0.000 -0.001
+3 ind_serial_met_inf  0.000 0.000 -4.416  0.000    0.000    0.000  0.000
+4     total_indirect -0.002 0.000 -4.016  0.000   -0.003   -0.001 -0.002
+5       total_effect -0.066 0.009 -7.038  0.000   -0.085   -0.048 -0.066
+  std.all std.nox FDR_within_operator
+1  -0.001  -0.001               0.031
+2  -0.001  -0.001               0.000
+3   0.000   0.000               0.000
+4  -0.002  -0.002               0.000
+5  -0.062  -0.062               0.000
+Completed joint SEM. Results: /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/sem/M2_Cox/all_met_all_inf
+lavaan NOTE:  
+   Standard errors and confidence intervals of the (nonlinear) defined (:=) 
+   parameters are based on the first-order delta method; for strongly 
+   nonlinear definitions, se.def = "mc" (Monte Carlo) or se = "bootstrap" may 
+   be more accurate.
+       N IS_events IS_event_percent N_metabolites_eligible
+1 154522      2096         1.356441                     23
+  N_inflammation_eligible N_metabolites_selected N_inflammation_selected
+1                       4                     10                       4
+  metabolite_model inflammation_model
+1    latent factor      latent factor
+                                                                                                                                                                                            selection_source
+1 /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/metabolite/M2/07_mediation_Cox_product.csv; /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/inflammation/M2/07_mediation_Cox_product.csv
+  metabolite_ranking                           selection_rule  measurement_spec
+1       P_proportion Cox_positive_proportion_P05_P_proportion top10_met_all_inf
+  estimator optimizer ordered_outcome converged improper_solution
+1     WLSMV      BFGS              IS      TRUE             FALSE
+  N_improper_indicators max_abs_standardized_loading
+1                     0                    0.9884259
+  min_indicator_residual_variance max_abs_gradient
+1                      0.02338038     1.773756e-05
+                measure        value
+1          chisq.scaled 8.289847e+05
+2             df.scaled 3.640000e+02
+3         pvalue.scaled 0.000000e+00
+4            cfi.scaled 8.723011e-01
+5            tli.scaled 9.631638e-01
+6          rmsea.scaled 1.213762e-01
+7 rmsea.ci.lower.scaled 1.211569e-01
+8 rmsea.ci.upper.scaled 1.215956e-01
+9                  srmr 1.210244e-01
+                 lhs op                                              rhs
+1     ind_met_direct :=                                          a*b_met
+2     ind_inf_direct :=                                          e*b_inf
+3 ind_serial_met_inf :=                                        a*d*b_inf
+4     total_indirect := ind_met_direct+ind_inf_direct+ind_serial_met_inf
+5       total_effect :=                            cprime+total_indirect
+               label    est    se      z pvalue ci.lower ci.upper std.lv
+1     ind_met_direct -0.001 0.000 -2.062  0.039   -0.001    0.000 -0.001
+2     ind_inf_direct -0.001 0.000 -3.920  0.000   -0.001    0.000 -0.001
+3 ind_serial_met_inf  0.000 0.000 -4.068  0.000    0.000    0.000  0.000
+4     total_indirect -0.002 0.000 -4.480  0.000   -0.002   -0.001 -0.002
+5       total_effect -0.066 0.009 -7.040  0.000   -0.085   -0.048 -0.066
+  std.all std.nox FDR_within_operator
+1  -0.001  -0.001               0.039
+2  -0.001  -0.001               0.000
+3   0.000   0.000               0.000
+4  -0.001  -0.001               0.000
+5  -0.062  -0.062               0.000
+Completed joint SEM. Results: /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/sem/M2_Cox/top10_met_all_inf
+lavaan NOTE:  
+   Standard errors and confidence intervals of the (nonlinear) defined (:=) 
+   parameters are based on the first-order delta method; for strongly 
+   nonlinear definitions, se.def = "mc" (Monte Carlo) or se = "bootstrap" may 
+   be more accurate.
+       N IS_events IS_event_percent N_metabolites_eligible
+1 154522      2096         1.356441                     23
+  N_inflammation_eligible N_metabolites_selected N_inflammation_selected
+1                       4                      5                       4
+  metabolite_model inflammation_model
+1    latent factor      latent factor
+                                                                                                                                                                                            selection_source
+1 /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/metabolite/M2/07_mediation_Cox_product.csv; /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/inflammation/M2/07_mediation_Cox_product.csv
+  metabolite_ranking                           selection_rule measurement_spec
+1       P_proportion Cox_positive_proportion_P05_P_proportion top5_met_all_inf
+  estimator optimizer ordered_outcome converged improper_solution
+1     WLSMV      BFGS              IS      TRUE             FALSE
+  N_improper_indicators max_abs_standardized_loading
+1                     0                    0.9842002
+  min_indicator_residual_variance max_abs_gradient
+1                      0.03184293     1.372769e-05
+                measure        value
+1          chisq.scaled 3.365654e+05
+2             df.scaled 1.940000e+02
+3         pvalue.scaled 0.000000e+00
+4            cfi.scaled 9.478715e-01
+5            tli.scaled 9.879083e-01
+6          rmsea.scaled 1.059290e-01
+7 rmsea.ci.lower.scaled 1.056287e-01
+8 rmsea.ci.upper.scaled 1.062296e-01
+9                  srmr 1.141719e-01
+                 lhs op                                              rhs
+1     ind_met_direct :=                                          a*b_met
+2     ind_inf_direct :=                                          e*b_inf
+3 ind_serial_met_inf :=                                        a*d*b_inf
+4     total_indirect := ind_met_direct+ind_inf_direct+ind_serial_met_inf
+5       total_effect :=                            cprime+total_indirect
+               label    est    se      z pvalue ci.lower ci.upper std.lv
+1     ind_met_direct -0.001 0.000 -1.578  0.115   -0.001    0.000 -0.001
+2     ind_inf_direct -0.001 0.000 -3.704  0.000   -0.001    0.000 -0.001
+3 ind_serial_met_inf  0.000 0.000 -3.772  0.000    0.000    0.000  0.000
+4     total_indirect -0.001 0.000 -3.920  0.000   -0.002   -0.001 -0.001
+5       total_effect -0.066 0.009 -7.041  0.000   -0.085   -0.048 -0.066
+  std.all std.nox FDR_within_operator
+1  -0.001  -0.001               0.115
+2  -0.001  -0.001               0.000
+3   0.000   0.000               0.000
+4  -0.001  -0.001               0.000
+5  -0.063  -0.063               0.000
+Completed joint SEM. Results: /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/sem/M2_Cox/top5_met_all_inf
+There were 50 or more warnings (use warnings() to see the first 50)

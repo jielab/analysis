@@ -1,0 +1,71 @@
+[EXEC] /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/le8/f/le8_scheduler.py aod-focus env WORKFLOW_TMP_ROOT=/work/sph-huangj/analysis/le8/tmp/dx_views/icd/tmp/workflows SCRIPT_LOG_DIR=/work/sph-huangj/analysis/le8/tmp/dx_views/icd/logs/runs LE8_DX_OUTPUT=/work/sph-huangj/analysis/le8/mi/aod/tmp/run/phenotypes_LOCAL_ONLY.tsv.gz YGB_PYTHON=/work/sph-huangj/.conda/envs/le8/bin/python3 bash /work/sph-huangj/scripts/le8/f/aod.sh --execute --Y mi --output-dir /work/sph-huangj/analysis/le8/mi/aod --phenotype-dir /work/sph-huangj/phe/ygb --python /work/sph-huangj/.conda/envs/le8/bin/python3 --rscript /work/sph-huangj/scripts/0f/0os.r.sh --cores 20 --seed 2026 --then env WORKFLOW_TMP_ROOT=/work/sph-huangj/analysis/le8/tmp/dx_views/excl.any.b+1/tmp/workflows SCRIPT_LOG_DIR=/work/sph-huangj/analysis/le8/tmp/dx_views/excl.any.b+1/logs/runs LE8_DX=excl.any.b+1 LE8_DX_BASE=/work/sph-huangj/analysis/le8 LE8_DX_REPLACE=TRUE LE8_DX_TABLE=/work/sph-huangj/analysis/le8/cvd_cad/aod/tmp/run/phenotypes_LOCAL_ONLY.tsv.gz /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/le8/f/c1_timing_twins.py --trait-dir /work/sph-huangj/analysis/le8/mi --snapshot /work/sph-huangj/analysis/le8/mi/aod/tmp/run/phenotypes_LOCAL_ONLY.tsv.gz --ygb-phe /work/sph-huangj/phe/ygb --roster /work/sph-huangj/analysis/le8/tmp/dx_views/icd/tmp/freeze/c1_outer_roster_seed2026.tsv --layers prot,met --r-bin /work/sph-huangj/scripts/0f/0os.r.sh --cores 20 --seed 2026 --replace TRUE
+AOD: Y=mi; mode=history; output=/work/sph-huangj/analysis/le8/mi/aod
+{"Y": "mi", "output_dir": "/work/sph-huangj/analysis/le8/mi/aod/tmp/.aod.5Vt7zh", "sources": [{"source": "gp_records", "path": "/work/sph-huangj/phe/ygb/rap/raw/gp_clinical.tsv.gz", "status": "available", "exists": true, "size_bytes": 1317316968, "modified_utc": "2026-11-19T02:24:04+00:00", "rows": 118154716, "matched_records": 5919, "output_rows": 5919, "code_columns": ["read_2", "read_3"]}, {"source": "hesin", "path": "/work/sph-huangj/phe/ygb/rap/raw/hesin.tsv.gz", "status": "available", "exists": true, "size_bytes": 166391480, "modified_utc": "2026-11-19T02:34:16+00:00", "rows": 4354075, "matched_records": 43421}, {"source": "hesin_diag", "path": "/work/sph-huangj/phe/ygb/rap/raw/hesin_diag.tsv.gz", "status": "available", "exists": true, "size_bytes": 255162871, "modified_utc": "2026-11-19T02:36:29+00:00", "rows": 18365006, "matched_records": 43549, "matched_codes": 43549, "code_columns": ["diag_icd10", "diag_icd9"], "output_rows": 43549, "unmatched_episode_codes": 0}, {"source": "hesin_oper", "path": "/work/sph-huangj/phe/ygb/rap/raw/hesin_oper.tsv.gz", "status": "available", "exists": true, "size_bytes": 150037348, "modified_utc": "2026-11-19T02:38:07+00:00", "rows": 9038952, "matched_records": 40246, "output_rows": 40246, "date_column": "opdate", "code_columns": ["oper4"]}]}
+AOD: 26,609 evidence cases; 18,655 with dates in window; cluster status=ok, K=2; scored=0. Report data contain aggregates only.
+AOD report: /work/sph-huangj/analysis/le8/mi/aod/tmp/.aod.5Vt7zh/aod_course.html
+AOD report: /work/sph-huangj/analysis/le8/mi/aod/main/mi.aod_course.html
+[LE8] AOD complete. Starting C1 timing/twins.
+[C1] mi prot assay/phenotype/family overlap N=41466
+[C1] published /work/sph-huangj/analysis/le8/mi/main/c1_timing_twins/prot.xlsx
+[C1] mi met assay/phenotype/family overlap N=487354
+[C1] published /work/sph-huangj/analysis/le8/mi/main/c1_timing_twins/met.xlsx
+[C1] mi prot_met assay/phenotype/family overlap N=40993
+[C1] published /work/sph-huangj/analysis/le8/mi/main/c1_timing_twins/prot_met.xlsx
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u06a>
+Subject: Job 4463098: <le8.mi.aod.timing-twins> in cluster <qmhpc> Done
+
+Job <le8.mi.aod.timing-twins> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 09:12:32 2026
+Job was executed on host(s) <20*b07u06a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 09:12:33 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/le8> was used as the working directory.
+Started at Wed Dec  2 09:12:33 2026
+Terminated at Wed Dec  2 10:09:01 2026
+Results reported at Wed Dec  2 10:09:01 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J le8.mi.aod.timing-twins.1
+#BSUB -q 33
+#BSUB -n 20
+#BSUB -R "span[hosts=1]"
+#BSUB -o /work/sph-huangj/analysis/le8/jobs/run/logs/aod-focus.mi.%J.out
+#BSUB -e /work/sph-huangj/analysis/le8/jobs/run/logs/aod-focus.mi.%J.err
+set -euo pipefail
+umask 077
+[[ -n "${LSB_JOBID:-}" ]] || exit 2
+[[ ${LSB_DJOB_NUMPROC:-0} -ge 20 ]] || exit 2
+source /work/sph-huangj/scripts/0f/0os.sh
+# Dependencies: (none)
+# Scientific command: /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/le8/f/le8_scheduler.py aod-focus env WORKFLOW_TMP_ROOT=/work/sph-huangj/analysis/le8/tmp/dx_views/icd/tmp/workflows SCRIPT_LOG_DIR=/work/sph-huangj/analysis/le8/tmp/dx_views/icd/logs/runs LE8_DX_OUTPUT=/work/sph-huangj/analysis/le8/mi/aod/tmp/run/phenotypes_LOCAL_ONLY.tsv.gz YGB_PYTHON=/work/sph-huangj/.conda/envs/le8/bin/python3 bash /work/sph-huangj/scripts/le8/f/aod.sh --execute --Y mi --output-dir /work/sph-huangj/analysis/le8/mi/aod --phenotype-dir /work/sph-huangj/phe/ygb --python /work/sph-huangj/.conda/envs/le8/bin/python3 --rscript /work/sph-huangj/scripts/0f/0os.r.sh --cores 20 --seed 2026 --then env WORKFLOW_TMP_ROOT=/work/sph-huangj/analysis/le8/tmp/dx_views/excl.any.b+1/tmp/workflows SCRIPT_LOG_DIR=/work/sph-huangj/analysis/le8/tmp/dx_views/excl.any.b+1/logs/runs LE8_DX=excl.any.b+1 LE8_DX_BASE=/work/sph-huangj/analysis/le8 LE8_DX_REPLACE=TRUE LE8_DX_TABLE=/work/sph-huangj/analysis/le8/cvd_cad/aod/tmp/run/phenotypes_LOCAL_ONLY.tsv.gz /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/le8/f/c1_timing_twins.py --trait-dir /work/sph-huangj/analysis/le8/mi --snapshot /work/sph-huangj/analysis/le8/mi/aod/tmp/run/phenotypes_LOCAL_ONLY.tsv.gz --ygb-phe /work/sph-huangj/phe/ygb --roster /work/sph-huangj/analysis/le8/tmp/dx_views/icd/tmp/freeze/c1_outer_roster_seed2026.tsv --layers prot,met --r-bin /work/sph-huangj/scripts/0f/0os.r.sh --cores 20 --seed 2026 --replace TRUE
+exec /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/le8/f/le8_scheduler.py worker --plan /work/sph-huangj/analysis/le8/jobs/run/plan.json --key aod-focus.mi
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   5194.47 sec.
+    Max Memory :                                 7934 MB
+    Average Memory :                             2837.34 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   187 MB
+    Max Processes :                              7
+    Max Threads :                                45
+    Run time :                                   3387 sec.
+    Turnaround time :                            3389 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/le8/jobs/run/logs/aod-focus.mi.4463098.err> for stderr output of this job.
+

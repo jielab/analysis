@@ -1,0 +1,24 @@
+{
+  "attempts": [
+    {
+      "argv": [
+        "bsub",
+        "-w",
+        "done(4447538)"
+      ],
+      "command_path": "/work/sph-huangj/analysis/metag/refine/jobs/run/Wxiamen.batch002.after.cmd",
+      "command_sha256": "601c4ea591863bac4a8f671dd63370b2068385e33bbca38f92fdd2f06fe3d260",
+      "dependency": "done(4447538)",
+      "finished_at": "2026-11-28T04:43:14.982965+00:00",
+      "job_id": 4447539,
+      "receipt_path": "/work/sph-huangj/analysis/metag/refine/jobs/run/Wxiamen.batch002.after.submission.json",
+      "returncode": 0,
+      "schema": 1,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4447539> is submitted to queue <38>.\n",
+      "submitted_at": "2026-11-28T04:43:14.856349+00:00",
+      "timeout_seconds": 30.0
+    }
+  ]
+}

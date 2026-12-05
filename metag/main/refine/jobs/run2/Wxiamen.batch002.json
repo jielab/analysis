@@ -1,0 +1,67 @@
+{
+  "expected_splits": {
+    "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271691": "9e3152bd48092d2efd81ab77bfc838131c29b2b091d239289fb71bfa5babc597",
+    "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271692": "afb75f453542058042248f7c827c02afd58e139baeb132f5c2a2afd3c7bce3d0",
+    "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271693": "caeb32ba7baf9aca90c54bae7ec48898a784e9c39b9dc3a5d55938eee189e3ca",
+    "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271694": "5d9375fbf51c9d0539716b26d9ce591555505c090beea79933add4e9ecae9dfb",
+    "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271695": "f488ca9e8c0030aaaeb086b8e6165ce291714a369626a512579244801b152e01",
+    "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271696": "e134411bf7ab757d43d6db1d7263becb606c1e146685e9a3965603cd1b6765af",
+    "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271697": "450013300e772dfe2967ef5f96fd57a0f5ff053f5779979a1d8b15fd5ff80136",
+    "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271698": "83950e71ebf898d9c7e33914fb92137b05505e99a10ea96080cfc3bdfc52007f",
+    "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271699": "fe53e1da005dfbefbb729d94af3885a9a0eb4785c475cda3c0e3ca3c75bdf620",
+    "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271700": "93396d20d23456c79139d3779fde9370344d093807dca631a983e535433e77f6"
+  },
+  "inputs": [
+    [
+      "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271691",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271692",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271693",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271694",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271695",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271696",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271697",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271698",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271699",
+      null
+    ],
+    [
+      "/work/sph-huangj/data/metag/species/ranked/Wxiamen/SRR39271700",
+      null
+    ]
+  ],
+  "opts": {
+    "amr_annotation": null,
+    "amr_markers": null,
+    "blast_db": null,
+    "blast_pairs": 100,
+    "cores": 1,
+    "replace": false,
+    "seal": null
+  },
+  "root": "/work/sph-huangj/analysis/metag/refine",
+  "version": "b8d61825ab1bc8c5407425428f83684137c306b3f35d8ab5e130631ff258ad6a"
+}

@@ -1,0 +1,43 @@
+row	REF_history	N	source	interval	time_bin
+1	On/before baseline	23	SRD	-5 to -1 y	-2.0
+1	On/before baseline	23	GP	Undated	
+1	On/before baseline	23	Lipid Rx	Undated	
+1	On/before baseline	23	ICD-10	91 to 365 d	2.0
+1	On/before baseline	23	UKB REF	-5 to -1 y	-2.0
+1	On/before baseline	23	Mapped FOD	-5 to -1 y	-2.0
+2	On/before baseline	21	SRD	< -5 y	-3.0
+2	On/before baseline	21	GP	Undated	
+2	On/before baseline	21	Lipid Rx	Undated	
+2	On/before baseline	21	ICD-10	91 to 365 d	2.0
+2	On/before baseline	21	UKB REF	< -5 y	-3.0
+2	On/before baseline	21	Mapped FOD	< -5 y	-3.0
+3	On/before baseline	8	SRD	Undated	
+3	On/before baseline	8	GP	-365 to -1 d	-1.0
+3	On/before baseline	8	Lipid Rx	Undated	
+3	On/before baseline	8	ICD-10	91 to 365 d	2.0
+3	On/before baseline	8	UKB REF	-365 to -1 d	-1.0
+3	On/before baseline	8	Mapped FOD	-365 to -1 d	-1.0
+4	Other or undated	527	SRD	Undated	
+4	Other or undated	527	GP	Undated	
+4	Other or undated	527	Lipid Rx	Undated	
+4	Other or undated	527	ICD-10	91 to 365 d	2.0
+4	Other or undated	527	UKB REF	91 to 365 d	2.0
+4	Other or undated	527	Mapped FOD	91 to 365 d	2.0
+5	Other or undated	144	SRD	Undated	
+5	Other or undated	144	GP	Undated	
+5	Other or undated	144	Lipid Rx	Undated	
+5	Other or undated	144	ICD-10	1 to 90 d	1.0
+5	Other or undated	144	UKB REF	1 to 90 d	1.0
+5	Other or undated	144	Mapped FOD	1 to 90 d	1.0
+6	Other or undated	52	SRD	Undated	
+6	Other or undated	52	GP	91 to 365 d	2.0
+6	Other or undated	52	Lipid Rx	Undated	
+6	Other or undated	52	ICD-10	91 to 365 d	2.0
+6	Other or undated	52	UKB REF	91 to 365 d	2.0
+6	Other or undated	52	Mapped FOD	91 to 365 d	2.0
+7	Other or undated	25	SRD	Undated	
+7	Other or undated	25	GP	91 to 365 d	2.0
+7	Other or undated	25	Lipid Rx	-5 to -1 y	-2.0
+7	Other or undated	25	ICD-10	91 to 365 d	2.0
+7	Other or undated	25	UKB REF	91 to 365 d	2.0
+7	Other or undated	25	Mapped FOD	91 to 365 d	2.0

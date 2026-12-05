@@ -1,0 +1,9 @@
+panel	endpoint	cut	metric	estimate	lower	upper	TP	FN	FP	TN	families	valid_bootstraps	layer
+All analytes	REF prior vs no recorded history	0.6534050107002258	Sensitivity	0.5714285714285714	0.1666666666666667	1.0	4	3	4	38	49	999	met
+All analytes	REF prior vs no recorded history	0.6534050107002258	Specificity	0.9047619047619048	0.8095238095238095	0.9772727272727273	4	3	4	38	49	1000	met
+All analytes	REF prior vs no recorded history	0.6534050107002258	PPV	0.5	0.125	0.8575892857142853	4	3	4	38	49	1000	met
+All analytes	REF prior vs no recorded history	0.6534050107002258	NPV	0.926829268292683	0.8421052631578947	1.0	4	3	4	38	49	1000	met
+Named non-lipid analytes	REF prior vs no recorded history	0.5821425318717957	Sensitivity	0.1428571428571428	0.0	0.4472222222222197	1	6	6	36	49	999	met
+Named non-lipid analytes	REF prior vs no recorded history	0.5821425318717957	Specificity	0.8571428571428571	0.7498546511627907	0.9555555555555556	1	6	6	36	49	1000	met
+Named non-lipid analytes	REF prior vs no recorded history	0.5821425318717957	PPV	0.1428571428571428	0.0	0.5	1	6	6	36	49	1000	met
+Named non-lipid analytes	REF prior vs no recorded history	0.5821425318717957	NPV	0.8571428571428571	0.7380639097744361	0.9534883720930233	1	6	6	36	49	1000	met

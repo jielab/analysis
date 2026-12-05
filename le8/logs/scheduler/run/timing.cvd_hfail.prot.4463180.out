@@ -1,0 +1,66 @@
+[LE8] timing.cvd_hfail.prot: dependency icd.cvd_hfail.prot.analysis ended without successful results; unavailable results will be skipped
+[LE8] timing.cvd_hfail.prot: dependency any.cvd_hfail.prot.analysis ended without successful results; unavailable results will be skipped
+[LE8] timing.cvd_hfail.prot: dependency ref.cvd_hfail.prot.analysis ended without successful results; unavailable results will be skipped
+[LE8] timing.cvd_hfail.prot: dependency excl_icd_bplus1.cvd_hfail.prot.analysis ended without successful results; unavailable results will be skipped
+[LE8] timing.cvd_hfail.prot: dependency excl_ref_bplus1.cvd_hfail.prot.analysis ended without successful results; unavailable results will be skipped
+[LE8] timing.cvd_hfail.prot: dependency excl_any_bplus1.cvd_hfail.prot.analysis ended without successful results; unavailable results will be skipped
+[EXEC] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/le8/f/timing_study.py --layer-dir /work/sph-huangj/analysis/le8/cvd_hfail/prot --snapshot /work/sph-huangj/analysis/le8/cvd_hfail/aod/tmp/run/phenotypes_LOCAL_ONLY.tsv.gz --ygb-phe /work/sph-huangj/phe/ygb --roster /work/sph-huangj/analysis/le8/tmp/dx_views/excl.any.b+1/tmp/freeze/c1_outer_roster_seed2026.tsv --trait cvd_hfail --layer prot --r-bin /work/sph-huangj/scripts/0f/0os.r.sh --dates icd,any,ref,excl.icd.b+1,excl.ref.b+1,excl.any.b+1 --cores 20
+/work/sph-huangj/analysis/le8/cvd_hfail/prot/main/excl.any.b+1/c1_correlate/timing.xlsx
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u06a>
+Subject: Job 4463180: <le8.cvd_hfail.prot.excl_any_bplus1.timing> in cluster <qmhpc> Done
+
+Job <le8.cvd_hfail.prot.excl_any_bplus1.timing> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 09:12:47 2026
+Job was executed on host(s) <20*b07u06a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 13:26:21 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/le8> was used as the working directory.
+Started at Wed Dec  2 13:26:21 2026
+Terminated at Wed Dec  2 13:28:05 2026
+Results reported at Wed Dec  2 13:28:05 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J le8.cvd_hfail.prot.excl_any_bplus1.timing.1
+#BSUB -q 33
+#BSUB -n 20
+#BSUB -R "span[hosts=1]"
+#BSUB -o /work/sph-huangj/analysis/le8/jobs/run/logs/timing.cvd_hfail.prot.%J.out
+#BSUB -e /work/sph-huangj/analysis/le8/jobs/run/logs/timing.cvd_hfail.prot.%J.err
+set -euo pipefail
+umask 077
+[[ -n "${LSB_JOBID:-}" ]] || exit 2
+[[ ${LSB_DJOB_NUMPROC:-0} -ge 20 ]] || exit 2
+source /work/sph-huangj/scripts/0f/0os.sh
+# Dependencies: icd.cvd_hfail.prot.analysis, any.cvd_hfail.prot.analysis, ref.cvd_hfail.prot.analysis, excl_icd_bplus1.cvd_hfail.prot.analysis, excl_ref_bplus1.cvd_hfail.prot.analysis, excl_any_bplus1.cvd_hfail.prot.analysis
+# Scientific command: /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/le8/f/timing_study.py --layer-dir /work/sph-huangj/analysis/le8/cvd_hfail/prot --snapshot /work/sph-huangj/analysis/le8/cvd_hfail/aod/tmp/run/phenotypes_LOCAL_ONLY.tsv.gz --ygb-phe /work/sph-huangj/phe/ygb --roster /work/sph-huangj/analysis/le8/tmp/dx_views/excl.any.b+1/tmp/freeze/c1_outer_roster_seed2026.tsv --trait cvd_hfail --layer prot --r-bin /work/sph-huangj/scripts/0f/0os.r.sh --dates icd,any,ref,excl.icd.b+1,excl.ref.b+1,excl.any.b+1 --cores 20
+exec /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/le8/f/le8_scheduler.py worker --plan /work/sph-huangj/analysis/le8/jobs/run/plan.json --key timing.cvd_hfail.prot
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   171.27 sec.
+    Max Memory :                                 5867 MB
+    Average Memory :                             1723.29 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              5
+    Max Threads :                                26
+    Run time :                                   103 sec.
+    Turnaround time :                            15318 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/le8/jobs/run/logs/timing.cvd_hfail.prot.4463180.err> for stderr output of this job.
+

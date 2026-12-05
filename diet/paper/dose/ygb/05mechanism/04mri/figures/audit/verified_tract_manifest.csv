@@ -1,0 +1,12 @@
+atlas_key,mask_path,threshold,space,source
+fma,cache/selected_tract_masks/fma.nii.gz,0.10727311735679039,MNI152,/work/sph-huangj/files/diet/mri_atlases/ygb_tracts27/TractsSummed_Tracts1-27.nii.gz
+ifo_l,cache/selected_tract_masks/ifo_l.nii.gz,0.09969095803010666,MNI152,/work/sph-huangj/files/diet/mri_atlases/ygb_tracts27/TractsSummed_Tracts1-27.nii.gz
+ifo_r,cache/selected_tract_masks/ifo_r.nii.gz,0.09940357852882704,MNI152,/work/sph-huangj/files/diet/mri_atlases/ygb_tracts27/TractsSummed_Tracts1-27.nii.gz
+ilf_l,cache/selected_tract_masks/ilf_l.nii.gz,0.11491611123879568,MNI152,/work/sph-huangj/files/diet/mri_atlases/ygb_tracts27/TractsSummed_Tracts1-27.nii.gz
+ilf_r,cache/selected_tract_masks/ilf_r.nii.gz,0.11345586566825505,MNI152,/work/sph-huangj/files/diet/mri_atlases/ygb_tracts27/TractsSummed_Tracts1-27.nii.gz
+ptr_l,cache/selected_tract_masks/ptr_l.nii.gz,0.11030222810500773,MNI152,/work/sph-huangj/files/diet/mri_atlases/ygb_tracts27/TractsSummed_Tracts1-27.nii.gz
+ptr_r,cache/selected_tract_masks/ptr_r.nii.gz,0.10755001075500108,MNI152,/work/sph-huangj/files/diet/mri_atlases/ygb_tracts27/TractsSummed_Tracts1-27.nii.gz
+slf_l,cache/selected_tract_masks/slf_l.nii.gz,0.10078613182826043,MNI152,/work/sph-huangj/files/diet/mri_atlases/ygb_tracts27/TractsSummed_Tracts1-27.nii.gz
+slf_r,cache/selected_tract_masks/slf_r.nii.gz,0.10103051121438675,MNI152,/work/sph-huangj/files/diet/mri_atlases/ygb_tracts27/TractsSummed_Tracts1-27.nii.gz
+unc_l,cache/selected_tract_masks/unc_l.nii.gz,0.10191602119853241,MNI152,/work/sph-huangj/files/diet/mri_atlases/ygb_tracts27/TractsSummed_Tracts1-27.nii.gz
+unc_r,cache/selected_tract_masks/unc_r.nii.gz,0.1026588645929576,MNI152,/work/sph-huangj/files/diet/mri_atlases/ygb_tracts27/TractsSummed_Tracts1-27.nii.gz

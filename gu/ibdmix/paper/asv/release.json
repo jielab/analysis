@@ -1,0 +1,36 @@
+{
+  "build": "GRCh37",
+  "coordinate_system": "0-based half-open",
+  "window_bp": 50000,
+  "min_carriers": 5,
+  "gap_min_bp": 100000,
+  "common_callable": "",
+  "minimum_callable_tile_fraction": 0.8,
+  "source": "",
+  "callable_sha256": null,
+  "cohorts": [
+    {
+      "name": "1kg",
+      "N": 2504,
+      "N_X": 1233,
+      "roster": "bundled Phase 3 panel; assumed tested",
+      "prepared_N": 2504,
+      "prepared_N_X": 1233,
+      "excluded_negative_IDs": 0
+    },
+    {
+      "name": "ygb",
+      "N": 487162,
+      "N_X": 222738,
+      "roster": "merged tested sample rosters",
+      "prepared_N": 487409,
+      "prepared_N_X": 222738,
+      "excluded_negative_IDs": 247
+    }
+  ],
+  "raw_interpretation": {
+    "coordinate_conversion": "native start/end minus 1",
+    "african_denisovan_background": "disabled",
+    "thresholds": "per-chromosome run.meta.tsv lod_cut and len_cut"
+  }
+}

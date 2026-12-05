@@ -1,0 +1,22 @@
+{
+  "attempts": [
+    {
+      "argv": [
+        "bsub"
+      ],
+      "command_path": "/work/sph-huangj/analysis/metag/main/ranked/jobs/split/run/england.batch001.cmd",
+      "command_sha256": "75908043349fb76ea0d8220fd7ed66aa627db763ff43841448fab9721d749f79",
+      "dependency": null,
+      "finished_at": "2026-11-28T04:43:15.153850+00:00",
+      "job_id": 4447540,
+      "receipt_path": "/work/sph-huangj/analysis/metag/main/ranked/jobs/split/run/england.batch001.submission.json",
+      "returncode": 0,
+      "schema": 1,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4447540> is submitted to queue <v3-6t>.\n",
+      "submitted_at": "2026-11-28T04:43:15.007372+00:00",
+      "timeout_seconds": 30.0
+    }
+  ]
+}

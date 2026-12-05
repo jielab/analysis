@@ -1,0 +1,1131 @@
+2026-12-03T02:19:59+00:00
+/work/sph-huangj/scripts/0f/0os.r.sh /work/sph-huangj/scripts/diet/maha/run.R ygb assoc
+Warning: program compiled against libxml 213 using older 209
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# Reviewer validation before YGB main analysis: MAHA is not an arbitrary score
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[YGB VALIDATE] common complete-case N=128562; deaths=7974
+[YGB VALIDATE] fitting 512 matched direction patterns; workers=20
+# A tibble: 1 x 13
+  Cohort       N Deaths MAHA_HR_per_SD MAHA_CI_low MAHA_CI_high Direction_null_n
+  <chr>    <int>  <int>          <dbl>       <dbl>        <dbl>            <int>
+1 UK Bio~ 128562   7974          0.947       0.925        0.970              511
+# i 6 more variables: MAHA_protective_Z <dbl>,
+#   Mortality_percentile_vs_direction_null <dbl>,
+#   Mortality_empirical_one_sided_P <dbl>, MAHA_anchor_Spearman <dbl>,
+#   Anchor_percentile_vs_direction_null <dbl>,
+#   Anchor_empirical_one_sided_P <dbl>
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# Reviewer validation before YGB main analysis: MAHA construct profile
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# Table 1
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Setting theme "Compact"
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# Figure 1: PheWAS
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RAW PHEWAS] Fitting diet.maha.s100
+Merging data using these shared columns:  id
+Finding associations...
+Compiling results...
+Cleaning up...
+Finding significance thresholds...
+[RAW PHEWAS] Fitting diet.dash.s100
+Merging data using these shared columns:  id
+Finding associations...
+Compiling results...
+Cleaning up...
+Finding significance thresholds...
+[RAW PHEWAS] Fitting diet.mind.s100
+Merging data using these shared columns:  id
+Finding associations...
+Compiling results...
+Cleaning up...
+Finding significance thresholds...
+[RAW PHEWAS] Fitting diet.medi24.s100
+Merging data using these shared columns:  id
+Finding associations...
+Compiling results...
+Cleaning up...
+Finding significance thresholds...
+# A tibble: 4 x 7
+  Diet  n_bonf n_fdr mean_logp median_logp n_neg_bonf n_pos_bonf
+  <chr>  <int> <int>     <dbl>       <dbl>      <int>      <int>
+1 MEDI     465   781      8.77       1.57         465          0
+2 DASH     416   702      7.42       1.31         415          1
+3 MIND     390   675      6.18       1.19         390          0
+4 MAHA     287   535      4.95       0.926        286          1
+# A tibble: 34 x 5
+   Diet  category                n_bonf prop_bonf mean_logp
+   <chr> <chr>                    <int>     <dbl>     <dbl>
+ 1 DASH  circulatory system          66    0.443     11.0  
+ 2 DASH  congenital anomalies         3    0.0545     1.05 
+ 3 DASH  dermatologic                12    0.132      3.19 
+ 4 DASH  digestive                   76    0.514     15.1  
+ 5 DASH  endocrine/metabolic         42    0.296     12.9  
+ 6 DASH  genitourinary               35    0.235      5.84 
+ 7 DASH  hematopoietic               16    0.302      4.65 
+ 8 DASH  infectious diseases         16    0.281      4.77 
+ 9 DASH  injuries & poisonings       16    0.176      3.36 
+10 DASH  mental disorders            22    0.324     16.4  
+11 DASH  musculoskeletal             18    0.162      4.62 
+12 DASH  neoplasms                   20    0.150      3.13 
+13 DASH  neurological                15    0.195      3.77 
+14 DASH  pregnancy complications      0    0          0.416
+15 DASH  respiratory                 37    0.493     16.0  
+16 DASH  sense organs                10    0.0909     1.49 
+17 DASH  symptoms                    12    0.4        6.68 
+18 MAHA  circulatory system          45    0.302      7.50 
+19 MAHA  congenital anomalies         1    0.0182     0.718
+20 MAHA  dermatologic                12    0.132      2.40 
+21 MAHA  digestive                   57    0.385      9.06 
+22 MAHA  endocrine/metabolic         24    0.169      7.80 
+23 MAHA  genitourinary               17    0.114      2.58 
+24 MAHA  hematopoietic                6    0.113      1.89 
+25 MAHA  infectious diseases         10    0.175      2.35 
+26 MAHA  injuries & poisonings       11    0.121      2.21 
+27 MAHA  mental disorders            19    0.279     18.9  
+28 MAHA  musculoskeletal             17    0.153      4.44 
+29 MAHA  neoplasms                   17    0.128      2.23 
+30 MAHA  neurological                10    0.130      2.63 
+31 MAHA  pregnancy complications      0    0          0.383
+32 MAHA  respiratory                 28    0.373      8.28 
+33 MAHA  sense organs                 2    0.0182     0.989
+34 MAHA  symptoms                    11    0.367      3.76 
+# A tibble: 50 x 15
+   phenotype description category beta.MAHA beta.DASH  p.MAHA   p.DASH logp.MAHA
+   <chr>     <chr>       <chr>        <dbl>     <dbl>   <dbl>    <dbl>     <dbl>
+ 1 250.7     Diabetic r~ endocri~  -8.08e-5  -2.51e-4 4.34e-3 5.57e-23      2.36
+ 2 250.23    Type 2 dia~ endocri~  -4.85e-5  -1.46e-4 4.05e-3 4.29e-22      2.39
+ 3 280.1     Iron defic~ hematop~  -1.32e-4  -2.81e-4 3.84e-4 1.99e-17      3.42
+ 4 276.1     Electrolyt~ endocri~  -1.39e-4  -2.61e-4 6.99e-5 5.69e-17      4.16
+ 5 280       Iron defic~ hematop~  -1.39e-4  -2.79e-4 2.25e-4 8.89e-17      3.65
+ 6 250.24    Type 2 dia~ endocri~  -3.40e-5  -6.96e-5 3.24e-4 1.71e-16      3.49
+ 7 585.2     Renal fail~ genitou~  -4.20e-5  -8.97e-5 6.88e-4 4.53e-16      3.16
+ 8 250.6     Polyneurop~ endocri~  -3.40e-5  -6.33e-5 1.27e-4 1.39e-15      3.90
+ 9 560.4     Other inte~ digesti~  -1.19e-4  -2.13e-4 9.57e-5 6.60e-15      4.02
+10 586.2     Cyst of ki~ genitou~  -6.61e-5  -1.27e-4 5.16e-4 8.08e-14      3.29
+# i 40 more rows
+# i 7 more variables: logp.DASH <dbl>, sig_bonf.MAHA <lgl>,
+#   sig_bonf.DASH <lgl>, same_direction <lgl>, delta_logp <dbl>,
+#   delta_beta <dbl>, sig_pattern <chr>
+# A tibble: 9 x 15
+  phenotype description   category beta.MAHA beta.DASH  p.MAHA  p.DASH logp.MAHA
+  <chr>     <chr>         <chr>        <dbl>     <dbl>   <dbl>   <dbl>     <dbl>
+1 858       Complication~ injurie~  -1.10e-4  -7.55e-5 6.49e-7 1.22e-4      6.19
+2 741       Symptoms and~ musculo~  -5.87e-5  -3.94e-5 2.52e-6 3.94e-4      5.60
+3 681.7     Cellulitis a~ dermato~  -4.34e-5  -2.72e-5 4.25e-6 1.23e-3      5.37
+4 761       Cervicalgia   symptoms  -5.35e-5  -3.95e-5 8.31e-6 2.19e-4      5.08
+5 704       Diseases of ~ dermato~  -1.03e-4  -5.25e-5 1.04e-5 1.16e-2      4.98
+6 353       Nerve root a~ neurolo~  -6.26e-5  -4.02e-5 1.28e-5 1.66e-3      4.89
+7 433.11    Occlusion of~ circula~  -1.94e-5  -1.32e-5 1.34e-5 8.96e-4      4.87
+8 302       Sexual and g~ mental ~  -4.14e-5  -3.24e-5 1.81e-5 1.67e-4      4.74
+9 764       Sciatica      symptoms  -6.98e-5  -4.94e-5 2.40e-5 8.07e-4      4.62
+# i 7 more variables: logp.DASH <dbl>, sig_bonf.MAHA <lgl>,
+#   sig_bonf.DASH <lgl>, same_direction <lgl>, delta_logp <dbl>,
+#   delta_beta <dbl>, sig_pattern <chr>
+# A tibble: 17 x 6
+   category   n_both n_dash_only n_maha_only mean_delta_logp prop_same_direction
+   <chr>       <int>       <int>       <int>           <dbl>               <dbl>
+ 1 respirato~     28           9           0          7.69                 0.88 
+ 2 digestive      57          19           0          6.08                 0.926
+ 3 endocrine~     24          18           0          5.11                 0.852
+ 4 circulato~     44          22           1          3.50                 0.919
+ 5 genitouri~     17          18           0          3.26                 0.852
+ 6 symptoms        9           3           2          2.92                 0.9  
+ 7 hematopoi~      6          10           0          2.76                 0.792
+ 8 infectiou~     10           6           0          2.42                 0.825
+ 9 injuries ~     10           6           1          1.15                 0.912
+10 neurologi~      9           6           1          1.15                 0.805
+11 neoplasms      17           3           0          0.904                0.857
+12 dermatolo~     10           2           2          0.798                0.846
+13 sense org~      2           8           0          0.500                0.855
+14 congenita~      1           2           0          0.335                0.818
+15 musculosk~     16           2           1          0.182                0.856
+16 pregnancy~      0           0           0          0.0334               0.545
+17 mental di~     18           4           1         -2.52                 0.926
+# A tibble: 0 x 7
+# i 7 variables: Diet <chr>, beta <dbl>, SE <dbl>, p <dbl>, logp <dbl>,
+#   sig_bonf <lgl>, n_total <int>
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# Figure 2: main and alternative MAHA specifications
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+              term  estimate  std.error  conf.low conf.high  statistic
+1    diet.maha.pts 0.9766039 0.01200521 0.9538924 0.9998561  -1.971989
+2    diet.dash.pts 0.9430053 0.01182044 0.9214088 0.9651079  -4.964570
+3    diet.mind.pts 0.9399612 0.01197098 0.9181635 0.9622764  -5.172232
+4  diet.medi24.pts 0.9175944 0.01175238 0.8966995 0.9389762  -7.317646
+5    diet.maha.pts 0.9559501 0.02561812 0.9091356 1.0051753  -1.758502
+6    diet.dash.pts 0.8828450 0.02510635 0.8404532 0.9273751  -4.963113
+7    diet.mind.pts 0.8851588 0.02549597 0.8420126 0.9305159  -4.784608
+8  diet.medi24.pts 0.8839342 0.02506276 0.8415619 0.9284399  -4.922548
+9    diet.maha.pts 0.9487344 0.01880871 0.9143960 0.9843622  -2.797983
+10   diet.dash.pts 0.9118351 0.01848791 0.8793851 0.9454826  -4.992238
+11   diet.mind.pts 0.9010530 0.01880135 0.8684530 0.9348768  -5.541685
+12 diet.medi24.pts 0.8989378 0.01841579 0.8670693 0.9319776  -5.785330
+13   diet.maha.pts 1.0232107 0.01459116 0.9943627 1.0528956   1.572554
+14   diet.dash.pts 0.9119722 0.01417509 0.8869834 0.9376649  -6.500545
+15   diet.mind.pts 0.8902009 0.01462281 0.8650492 0.9160838  -7.953888
+16 diet.medi24.pts 0.8491594 0.01423475 0.8257952 0.8731846 -11.486564
+17   diet.maha.pts 0.9258452 0.01579151 0.8976279 0.9549494  -4.879096
+18   diet.dash.pts 0.8375666 0.01542960 0.8126160 0.8632832 -11.487954
+19   diet.mind.pts 0.8623480 0.01569755 0.8362200 0.8892924  -9.434363
+20 diet.medi24.pts 0.8294350 0.01548899 0.8046331 0.8550015 -12.073772
+21   diet.maha.pts 0.9471568 0.01203515 0.9250759 0.9697648  -4.511002
+22   diet.dash.pts 0.8985591 0.01179673 0.8780214 0.9195773  -9.067156
+23   diet.mind.pts 0.9059817 0.01194192 0.8850224 0.9274374  -8.268028
+24 diet.medi24.pts 0.8977669 0.01174738 0.8773321 0.9186777  -9.180328
+        p.value N_total N_event                 Outcome        Exposure
+1  4.861087e-02  123606    7901 Coronary artery disease   diet.maha.pts
+2  6.885350e-07  123606    7901 Coronary artery disease   diet.dash.pts
+3  2.313145e-07  123606    7901 Coronary artery disease   diet.mind.pts
+4  2.523578e-13  123606    7901 Coronary artery disease diet.medi24.pts
+5  7.866215e-02  128274    1759         Ischemic stroke   diet.maha.pts
+6  6.937228e-07  128274    1759         Ischemic stroke   diet.dash.pts
+7  1.713215e-06  128274    1759         Ischemic stroke   diet.mind.pts
+8  8.542468e-07  128274    1759         Ischemic stroke diet.medi24.pts
+9  5.142289e-03  128043    3253           Heart failure   diet.maha.pts
+10 5.968356e-07  128043    3253           Heart failure   diet.dash.pts
+11 2.995749e-08  128043    3253           Heart failure   diet.mind.pts
+12 7.237000e-09  128043    3253           Heart failure diet.medi24.pts
+13 1.158221e-01  126523    5351         Type 2 diabetes   diet.maha.pts
+14 8.002955e-11  126523    5351         Type 2 diabetes   diet.dash.pts
+15 1.807473e-15  126523    5351         Type 2 diabetes   diet.mind.pts
+16 1.541206e-30  126523    5351         Type 2 diabetes diet.medi24.pts
+17 1.065733e-06  128375    4676  Chronic kidney disease   diet.maha.pts
+18 1.516617e-30  128375    4676  Chronic kidney disease   diet.dash.pts
+19 3.933763e-21  128375    4676  Chronic kidney disease   diet.mind.pts
+20 1.453172e-33  128375    4676  Chronic kidney disease diet.medi24.pts
+21 6.452207e-06  128562    7974     All-cause mortality   diet.maha.pts
+22 1.221634e-19  128562    7974     All-cause mortality   diet.dash.pts
+23 1.361929e-16  128562    7974     All-cause mortality   diet.mind.pts
+24 4.297798e-20  128562    7974     All-cause mortality diet.medi24.pts
+   Model_Type error Diet
+1         t2e  <NA> MAHA
+2         t2e  <NA> DASH
+3         t2e  <NA> MIND
+4         t2e  <NA> MEDI
+5         t2e  <NA> MAHA
+6         t2e  <NA> DASH
+7         t2e  <NA> MIND
+8         t2e  <NA> MEDI
+9         t2e  <NA> MAHA
+10        t2e  <NA> DASH
+11        t2e  <NA> MIND
+12        t2e  <NA> MEDI
+13        t2e  <NA> MAHA
+14        t2e  <NA> DASH
+15        t2e  <NA> MIND
+16        t2e  <NA> MEDI
+17        t2e  <NA> MAHA
+18        t2e  <NA> DASH
+19        t2e  <NA> MIND
+20        t2e  <NA> MEDI
+21        t2e  <NA> MAHA
+22        t2e  <NA> DASH
+23        t2e  <NA> MIND
+24        t2e  <NA> MEDI
+# A tibble: 18 x 8
+   MAHA  Pattern Outcome           contrast estimate conf.low conf.high  p.value
+   <chr> <fct>   <fct>             <chr>       <dbl>    <dbl>     <dbl>    <dbl>
+ 1 MAHA  DASH    Coronary artery ~ DASH lo~     1.17    1.04       1.32 1.01e- 2
+ 2 MAHA  DASH    Ischemic stroke   DASH lo~     1.52    1.19       1.95 9.62e- 4
+ 3 MAHA  DASH    Heart failure     DASH lo~     1.12    0.936      1.34 2.13e- 1
+ 4 MAHA  DASH    Type 2 diabetes   DASH lo~     1.36    1.17       1.57 3.83e- 5
+ 5 MAHA  DASH    Chronic kidney d~ DASH lo~     1.38    1.19       1.61 3.24e- 5
+ 6 MAHA  DASH    All-cause mortal~ DASH lo~     1.26    1.12       1.42 1.58e- 4
+ 7 MAHA  MEDI    Coronary artery ~ MEDI lo~     1.08    0.978      1.19 1.28e- 1
+ 8 MAHA  MEDI    Ischemic stroke   MEDI lo~     1.32    1.07       1.64 9.66e- 3
+ 9 MAHA  MEDI    Heart failure     MEDI lo~     1.08    0.927      1.26 3.16e- 1
+10 MAHA  MEDI    Type 2 diabetes   MEDI lo~     1.49    1.32       1.69 1.31e-10
+11 MAHA  MEDI    Chronic kidney d~ MEDI lo~     1.28    1.12       1.46 2.72e- 4
+12 MAHA  MEDI    All-cause mortal~ MEDI lo~     1.10    0.997      1.21 5.87e- 2
+13 MAHA  MIND    Coronary artery ~ MIND lo~     1.07    0.969      1.19 1.74e- 1
+14 MAHA  MIND    Ischemic stroke   MIND lo~     1.25    1.01       1.55 4.49e- 2
+15 MAHA  MIND    Heart failure     MIND lo~     1.03    0.880      1.20 7.16e- 1
+16 MAHA  MIND    Type 2 diabetes   MIND lo~     1.47    1.29       1.67 2.86e- 9
+17 MAHA  MIND    Chronic kidney d~ MIND lo~     1.15    1.00       1.32 4.28e- 2
+18 MAHA  MIND    All-cause mortal~ MIND lo~     1.10    0.993      1.22 6.64e- 2
+# A tibble: 18 x 12
+   MAHA  Pattern Outcome                    Base MAHA_model Traditional    Both
+   <chr> <chr>   <chr>                     <dbl>      <dbl>       <dbl>   <dbl>
+ 1 MAHA  DASH    Coronary artery disease 178059.    178057.     178036. 178038.
+ 2 MAHA  DASH    Ischemic stroke          39718.     39717.      39695.  39696.
+ 3 MAHA  DASH    Heart failure            71583.     71577.      71560.  71562.
+ 4 MAHA  DASH    Type 2 diabetes         118081.    118081.     118041. 118006.
+ 5 MAHA  DASH    Chronic kidney disease  103264.    103243.     103135. 103135.
+ 6 MAHA  DASH    All-cause mortality     179702.    179683.     179622. 179624.
+ 7 MAHA  MEDI    Coronary artery disease 178059.    178057.     178007. 178009.
+ 8 MAHA  MEDI    Ischemic stroke          39718.     39717.      39695.  39697.
+ 9 MAHA  MEDI    Heart failure            71583.     71577.      71551.  71552.
+10 MAHA  MEDI    Type 2 diabetes         118081.    118081.     117951. 117925.
+11 MAHA  MEDI    Chronic kidney disease  103264.    103243.     103120. 103120.
+12 MAHA  MEDI    All-cause mortality     179702.    179683.     179619. 179618.
+13 MAHA  MIND    Coronary artery disease 178059.    178057.     178034. 178036.
+14 MAHA  MIND    Ischemic stroke          39718.     39717.      39697.  39698.
+15 MAHA  MIND    Heart failure            71583.     71577.      71554.  71556.
+16 MAHA  MIND    Type 2 diabetes         118081.    118081.     118019. 117991.
+17 MAHA  MIND    Chronic kidney disease  103264.    103243.     103177. 103178.
+18 MAHA  MIND    All-cause mortality     179702.    179683.     179635. 179636.
+# i 5 more variables: add_MAHA_given_trad <dbl>, add_trad_given_MAHA <dbl>,
+#   maha_only_information <dbl>, traditional_only_information <dbl>,
+#   net_traditional_gain <dbl>
+Coordinate system already present.
+i Adding new coordinate system, which will replace the existing one.
+                      term  estimate  std.error  conf.low conf.high  statistic
+1        diet.maha_bal.pts 0.9738563 0.01203104 0.9511606 0.9970936 -2.2019306
+2     diet.maha_strict.pts 0.9815523 0.01194699 0.9588352 1.0048077 -1.5585459
+3    diet.maha_nodairy.pts 0.9823627 0.01200376 0.9595200 1.0057491 -1.4824273
+4  diet.maha_noprotein.pts 0.9820334 0.01184603 0.9594950 1.0051012 -1.5304673
+5        diet.maha_bal.pts 0.9487482 0.02560857 0.9023033 0.9975839 -2.0544613
+6     diet.maha_strict.pts 0.9500315 0.02537614 0.9039354 0.9984783 -2.0200122
+7    diet.maha_nodairy.pts 0.9446759 0.02555757 0.8985201 0.9932027 -2.2268693
+8  diet.maha_noprotein.pts 0.9626257 0.02531295 0.9160320 1.0115894 -1.5047881
+9        diet.maha_bal.pts 0.9529610 0.01883529 0.9184219 0.9887991 -2.5580330
+10    diet.maha_strict.pts 0.9662544 0.01865997 0.9315535 1.0022479 -1.8396678
+11   diet.maha_nodairy.pts 0.9469687 0.01878007 0.9127455 0.9824751 -2.9014369
+12 diet.maha_noprotein.pts 0.9551098 0.01857610 0.9209605 0.9905253 -2.4724773
+13       diet.maha_bal.pts 1.0140543 0.01460309 0.9854414 1.0434979  0.9557165
+14    diet.maha_strict.pts 1.0081207 0.01446580 0.9799389 1.0371130  0.5591086
+15   diet.maha_nodairy.pts 1.0344444 0.01458133 1.0052991 1.0644347  2.3224544
+16 diet.maha_noprotein.pts 1.0275231 0.01437709 0.9989726 1.0568896  1.8885037
+17       diet.maha_bal.pts 0.9324405 0.01579003 0.9040248 0.9617493 -4.4300088
+18    diet.maha_strict.pts 0.9485694 0.01562096 0.9199670 0.9780610 -3.3800970
+19   diet.maha_nodairy.pts 0.9329909 0.01578298 0.9045710 0.9623037 -4.3945935
+20 diet.maha_noprotein.pts 0.9346466 0.01562016 0.9064655 0.9637039 -4.3268929
+21       diet.maha_bal.pts 0.9512155 0.01204293 0.9290258 0.9739353 -4.1530240
+22    diet.maha_strict.pts 0.9632879 0.01193781 0.9410104 0.9860928 -3.1331482
+23   diet.maha_nodairy.pts 0.9464245 0.01202529 0.9243785 0.9689963 -4.5790226
+24 diet.maha_noprotein.pts 0.9542309 0.01189584 0.9322395 0.9767410 -3.9383201
+        p.value N_total N_event                 Outcome                Exposure
+1  2.767021e-02  123606    7901 Coronary artery disease       diet.maha_bal.pts
+2  1.191039e-01  123606    7901 Coronary artery disease    diet.maha_strict.pts
+3  1.382266e-01  123606    7901 Coronary artery disease   diet.maha_nodairy.pts
+4  1.259011e-01  123606    7901 Coronary artery disease diet.maha_noprotein.pts
+5  3.993107e-02  128274    1759         Ischemic stroke       diet.maha_bal.pts
+6  4.338212e-02  128274    1759         Ischemic stroke    diet.maha_strict.pts
+7  2.595601e-02  128274    1759         Ischemic stroke   diet.maha_nodairy.pts
+8  1.323786e-01  128274    1759         Ischemic stroke diet.maha_noprotein.pts
+9  1.052661e-02  128043    3253           Heart failure       diet.maha_bal.pts
+10 6.581702e-02  128043    3253           Heart failure    diet.maha_strict.pts
+11 3.714556e-03  128043    3253           Heart failure   diet.maha_nodairy.pts
+12 1.341802e-02  128043    3253           Heart failure diet.maha_noprotein.pts
+13 3.392155e-01  126523    5351         Type 2 diabetes       diet.maha_bal.pts
+14 5.760876e-01  126523    5351         Type 2 diabetes    diet.maha_strict.pts
+15 2.020848e-02  126523    5351         Type 2 diabetes   diet.maha_nodairy.pts
+16 5.895836e-02  126523    5351         Type 2 diabetes diet.maha_noprotein.pts
+17 9.422925e-06  128375    4676  Chronic kidney disease       diet.maha_bal.pts
+18 7.246026e-04  128375    4676  Chronic kidney disease    diet.maha_strict.pts
+19 1.109802e-05  128375    4676  Chronic kidney disease   diet.maha_nodairy.pts
+20 1.512275e-05  128375    4676  Chronic kidney disease diet.maha_noprotein.pts
+21 3.281103e-05  128562    7974     All-cause mortality       diet.maha_bal.pts
+22 1.729421e-03  128562    7974     All-cause mortality    diet.maha_strict.pts
+23 4.671537e-06  128562    7974     All-cause mortality   diet.maha_nodairy.pts
+24 8.205409e-05  128562    7974     All-cause mortality diet.maha_noprotein.pts
+   Model_Type error       Diet
+1         t2e  <NA>   balanced
+2         t2e  <NA>     strict
+3         t2e  <NA>   no dairy
+4         t2e  <NA> no protein
+5         t2e  <NA>   balanced
+6         t2e  <NA>     strict
+7         t2e  <NA>   no dairy
+8         t2e  <NA> no protein
+9         t2e  <NA>   balanced
+10        t2e  <NA>     strict
+11        t2e  <NA>   no dairy
+12        t2e  <NA> no protein
+13        t2e  <NA>   balanced
+14        t2e  <NA>     strict
+15        t2e  <NA>   no dairy
+16        t2e  <NA> no protein
+17        t2e  <NA>   balanced
+18        t2e  <NA>     strict
+19        t2e  <NA>   no dairy
+20        t2e  <NA> no protein
+21        t2e  <NA>   balanced
+22        t2e  <NA>     strict
+23        t2e  <NA>   no dairy
+24        t2e  <NA> no protein
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# Figure 2 right panels: 10-year all-cause mortality risk
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+--- Group Statistics and Calculated Risks ---
+# A tibble: 9 x 5
+  x1     x2         N Events Risk 
+  <fct>  <fct>  <int>  <int> <chr>
+1 low    low    25967   2041 4.8% 
+2 low    middle 19512   1470 4.6% 
+3 low    high    2112    138 4.3% 
+4 middle low    19788   1436 3.9% 
+5 middle middle 55177   3627 3.7% 
+6 middle high   20319   1195 3.5% 
+7 high   low     1912    120 3.3% 
+8 high   middle 20574   1210 3.2% 
+9 high   high   25158   1347 3.0% 
+# A tibble: 3 x 3
+  x1          y bg_lbl
+  <fct>   <dbl> <chr> 
+1 low    0.0470 4.7%  
+2 middle 0.0367 3.7%  
+3 high   0.0308 3.1%  
+
+--- Group Statistics and Calculated Risks ---
+# A tibble: 9 x 5
+  x1     x2         N Events Risk 
+  <fct>  <fct>  <int>  <int> <chr>
+1 low    low    25967   2041 4.8% 
+2 low    middle 19788   1436 3.9% 
+3 low    high    1912    120 3.3% 
+4 middle low    19512   1470 4.6% 
+5 middle middle 55177   3627 3.7% 
+6 middle high   20574   1210 3.2% 
+7 high   low     2112    138 4.3% 
+8 high   middle 20319   1195 3.5% 
+9 high   high   25158   1347 3.0% 
+# A tibble: 3 x 3
+  x1          y bg_lbl
+  <fct>   <dbl> <chr> 
+1 low    0.0438 4.4%  
+2 middle 0.0375 3.7%  
+3 high   0.0325 3.2%  
+# A tibble: 9 x 23
+  Panel     Outcome Facet_var Facet_group Line_var Line_group  time     N Events
+  <chr>     <chr>   <chr>     <chr>       <chr>    <chr>      <dbl> <int>  <int>
+1 b. 10-ye~ All-ca~ DASH      low         MAHA     low           10 25967   2041
+2 b. 10-ye~ All-ca~ DASH      middle      MAHA     low           10 19788   1436
+3 b. 10-ye~ All-ca~ DASH      high        MAHA     low           10  1912    120
+4 b. 10-ye~ All-ca~ DASH      low         MAHA     middle        10 19512   1470
+5 b. 10-ye~ All-ca~ DASH      middle      MAHA     middle        10 55177   3627
+6 b. 10-ye~ All-ca~ DASH      high        MAHA     middle        10 20574   1210
+7 b. 10-ye~ All-ca~ DASH      low         MAHA     high          10  2112    138
+8 b. 10-ye~ All-ca~ DASH      middle      MAHA     high          10 20319   1195
+9 b. 10-ye~ All-ca~ DASH      high        MAHA     high          10 25158   1347
+# i 14 more variables: risk <dbl>, risk_lower <dbl>, risk_upper <dbl>,
+#   risk_pct <dbl>, risk_lower_pct <dbl>, risk_upper_pct <dbl>, N_model <int>,
+#   Events_model <int>, adjustment <chr>, model <chr>, prediction <chr>,
+#   covariate_profile <chr>, time_origin <chr>, N_complete9 <int>
+# A tibble: 9 x 23
+  Panel     Outcome Facet_var Facet_group Line_var Line_group  time     N Events
+  <chr>     <chr>   <chr>     <chr>       <chr>    <chr>      <dbl> <int>  <int>
+1 c. 10-ye~ All-ca~ MAHA      low         DASH     low           10 25967   2041
+2 c. 10-ye~ All-ca~ MAHA      middle      DASH     low           10 19512   1470
+3 c. 10-ye~ All-ca~ MAHA      high        DASH     low           10  2112    138
+4 c. 10-ye~ All-ca~ MAHA      low         DASH     middle        10 19788   1436
+5 c. 10-ye~ All-ca~ MAHA      middle      DASH     middle        10 55177   3627
+6 c. 10-ye~ All-ca~ MAHA      high        DASH     middle        10 20319   1195
+7 c. 10-ye~ All-ca~ MAHA      low         DASH     high          10  1912    120
+8 c. 10-ye~ All-ca~ MAHA      middle      DASH     high          10 20574   1210
+9 c. 10-ye~ All-ca~ MAHA      high        DASH     high          10 25158   1347
+# i 14 more variables: risk <dbl>, risk_lower <dbl>, risk_upper <dbl>,
+#   risk_pct <dbl>, risk_lower_pct <dbl>, risk_upper_pct <dbl>, N_model <int>,
+#   Events_model <int>, adjustment <chr>, model <chr>, prediction <chr>,
+#   covariate_profile <chr>, time_origin <chr>, N_complete9 <int>
+   diet.dash.3c diet.maha.3c      N             Outcome
+1           low          low  26490 All-cause mortality
+2           low       middle  19945 All-cause mortality
+3           low         high   2161 All-cause mortality
+4        middle          low  20161 All-cause mortality
+5        middle       middle  56270 All-cause mortality
+6        middle         high  20761 All-cause mortality
+7          high          low   1945 All-cause mortality
+8          high       middle  20977 All-cause mortality
+9          high         high  25674 All-cause mortality
+10         <NA>         <NA> 277789 All-cause mortality
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# Figure 5: geography vs TDI clustering
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Scale for fill is already present.
+Adding another scale for fill, which will replace the existing scale.
+{"index": 1, "total": 1, "path": "/work/sph-huangj/analysis/diet/main/maha/ygb/Fig5.geography.png", "before_bytes": 3528349, "after_bytes": 861997, "method": "resize+palette256", "before_sha256": "794e7e83f9b1ac2ade09af56f3e6bebefe5f0eba860712c3c11ea520d3574fb3", "before_size": [2750, 1760], "after_size": [2039, 1305], "after_sha256": "383b8495cde577b67d5d9b99061aac457df2884a52f7cb7337e905d4dd2e906d"}
+{"scanned": 1, "oversized": 1, "processed": 1, "errors": []}
+{"index": 1, "total": 1, "path": "/work/sph-huangj/analysis/diet/main/maha/Fig5.ygb.geography.png", "before_bytes": 3528393, "after_bytes": 860930, "method": "resize+palette256", "before_sha256": "e2f50bbe8c0b65236eb1998285722ea9c1cc29e69535a2d386062d25738448ba", "before_size": [2750, 1760], "after_size": [2039, 1305], "after_sha256": "1c277fdeb140d3732ada8b06d810ef4007b20365f4be33ae4991a5d05f5f71cb"}
+{"scanned": 1, "oversized": 1, "processed": 1, "errors": []}
+# A tibble: 4 x 13
+  center_name     N TDI_mean TDI_sd DASH_mean DASH_sd MEDI_mean MEDI_sd
+  <fct>       <int>    <dbl>  <dbl>     <dbl>   <dbl>     <dbl>   <dbl>
+1 Croydon     15075   -0.683   2.87      56.8    14.4      48.6    13.5
+2 Hounslow    16151   -0.494   2.51      57.2    14.6      49.5    13.9
+3 Bristol     20219   -2.47    2.18      57.0    14.5      47.5    13.2
+4 Edinburgh    5871   -2.30    2.72      55.6    14.6      47.8    13.4
+# i 5 more variables: MIND_mean <dbl>, MIND_sd <dbl>, MAHA_mean <dbl>,
+#   MAHA_sd <dbl>, MAHA_minus_DASH_mean <dbl>
+# A tibble: 4 x 12
+  Diet      N R2_TDI_only R2_center_only R2_grid_only adjR2_grid_only
+  <chr> <int>       <dbl>          <dbl>        <dbl>           <dbl>
+1 DASH  51998    0.000500       0.000530       0.0265          0.0190
+2 MEDI  51998    0.000566       0.00395        0.0530          0.0458
+3 MIND  51998    0.000333       0.00375        0.0422          0.0349
+4 MAHA  51998    0.000209       0.000415       0.0185          0.0109
+# i 6 more variables: R2_TDI_plus_center <dbl>, R2_TDI_plus_grid <dbl>,
+#   unique_TDI_given_center <dbl>, unique_center_given_TDI <dbl>,
+#   unique_TDI_given_grid <dbl>, unique_grid_given_TDI <dbl>
+# A tibble: 4 x 4
+  Diet  Geography_to_TDI_ratio TDI_R2_pct Spatial_grid_R2_pct
+  <chr>                  <dbl>      <dbl>               <dbl>
+1 DASH                    53.0     0.0500                2.65
+2 MEDI                    93.7     0.0566                5.30
+3 MIND                   127.      0.0333                4.22
+4 MAHA                    88.2     0.0209                1.85
+Completed and cached MAHA step: fig5
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# YGB follow-up and proportional-hazards diagnostics
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[PH] Coronary artery disease : DASH
+[PH] Coronary artery disease : MEDI
+[PH] Coronary artery disease : MIND
+[PH] Coronary artery disease : MAHA
+[PH] Ischemic stroke : DASH
+[PH] Ischemic stroke : MEDI
+[PH] Ischemic stroke : MIND
+[PH] Ischemic stroke : MAHA
+[PH] Heart failure : DASH
+[PH] Heart failure : MEDI
+[PH] Heart failure : MIND
+[PH] Heart failure : MAHA
+[PH] Type 2 diabetes : DASH
+[PH] Type 2 diabetes : MEDI
+[PH] Type 2 diabetes : MIND
+[PH] Type 2 diabetes : MAHA
+[PH] Chronic kidney disease : DASH
+[PH] Chronic kidney disease : MEDI
+[PH] Chronic kidney disease : MIND
+[PH] Chronic kidney disease : MAHA
+[PH] All-cause mortality : DASH
+[PH] All-cause mortality : MEDI
+[PH] All-cause mortality : MIND
+[PH] All-cause mortality : MAHA
+`height` was translated to `width`.
+`height` was translated to `width`.
+# A tibble: 6 x 14
+  Outcome_key  Outcome                      N Events Event_percent Person_years
+  <chr>        <fct>                    <int>  <int>         <dbl>        <dbl>
+1 cvd_cad      Coronary artery disease 123606   7901          6.39     1342271.
+2 cvd_stroke_i Ischemic stroke         128274   1759          1.37     1425099.
+3 cvd_hfail    Heart failure           128043   3253          2.54     1419347.
+4 t2dm         Type 2 diabetes         126523   5351          4.23     1386311.
+5 ckd          Chronic kidney disease  128375   4676          3.64     1416350.
+6 death        All-cause mortality     128562   7974          6.20     1434781.
+# i 8 more variables: Event_rate_per_1000PY <dbl>, ReverseKM_Q25 <dbl>,
+#   ReverseKM_median <dbl>, ReverseKM_Q75 <dbl>,
+#   Observed_followup_median <dbl>, Observed_followup_min <dbl>,
+#   Observed_followup_max <dbl>, Followup_label <chr>
+# A tibble: 24 x 18
+   Outcome_key  Outcome     Diet       N Events Exposure_PH_chisq Exposure_PH_df
+   <chr>        <fct>       <fct>  <int>  <int>             <dbl>          <dbl>
+ 1 cvd_cad      Coronary a~ DASH  123606   7901            8.14                1
+ 2 cvd_cad      Coronary a~ MEDI  123606   7901            8.26                1
+ 3 cvd_cad      Coronary a~ MIND  123606   7901            9.05                1
+ 4 cvd_cad      Coronary a~ MAHA  123606   7901           14.4                 1
+ 5 cvd_stroke_i Ischemic s~ DASH  128274   1759            0.990               1
+ 6 cvd_stroke_i Ischemic s~ MEDI  128274   1759            1.51                1
+ 7 cvd_stroke_i Ischemic s~ MIND  128274   1759            1.90                1
+ 8 cvd_stroke_i Ischemic s~ MAHA  128274   1759            0.0372              1
+ 9 cvd_hfail    Heart fail~ DASH  128043   3253            1.06                1
+10 cvd_hfail    Heart fail~ MEDI  128043   3253            0.539               1
+# i 14 more rows
+# i 11 more variables: Exposure_PH_P <dbl>, Global_PH_chisq <dbl>,
+#   Global_PH_df <dbl>, Global_PH_P <dbl>, PH_method <chr>, PH_error <chr>,
+#   PH_center_removed <lgl>, PH_covariate_set <chr>, PH_fallback_reason <chr>,
+#   Exposure_PH_flag <lgl>, Global_PH_flag <lgl>
+[PH] Models with exposure-specific or global P < 0.05:
+# A tibble: 24 x 18
+   Outcome_key Outcome      Diet       N Events Exposure_PH_chisq Exposure_PH_df
+   <chr>       <fct>        <fct>  <int>  <int>             <dbl>          <dbl>
+ 1 cvd_cad     Coronary ar~ MAHA  123606   7901             14.4               1
+ 2 cvd_cad     Coronary ar~ MIND  123606   7901              9.05              1
+ 3 death       All-cause m~ DASH  128562   7974              8.82              1
+ 4 cvd_cad     Coronary ar~ MEDI  123606   7901              8.26              1
+ 5 cvd_cad     Coronary ar~ DASH  123606   7901              8.14              1
+ 6 death       All-cause m~ MEDI  128562   7974              7.46              1
+ 7 ckd         Chronic kid~ MAHA  128375   4676              6.48              1
+ 8 death       All-cause m~ MIND  128562   7974              6.27              1
+ 9 t2dm        Type 2 diab~ MIND  126523   5351              3.84              1
+10 t2dm        Type 2 diab~ MAHA  126523   5351              2.41              1
+# i 14 more rows
+# i 11 more variables: Exposure_PH_P <dbl>, Global_PH_chisq <dbl>,
+#   Global_PH_df <dbl>, Global_PH_P <dbl>, PH_method <chr>, PH_error <chr>,
+#   PH_center_removed <lgl>, PH_covariate_set <chr>, PH_fallback_reason <chr>,
+#   Exposure_PH_flag <lgl>, Global_PH_flag <lgl>
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# Figure S3: diet score distributions and correlation
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+       Diet_score      N Mean   SD Median  P25  P75 Min Max
+1 MAHA-no protein 194384 53.7 13.2   54.6 45.0 63.3   0 100
+2   MAHA-no dairy 194384 57.2 14.1   58.2 47.9 67.5   0 100
+3     MAHA-strict 194384 50.2 14.1   50.7 40.6 60.3   0 100
+4   MAHA-balanced 194384 55.9 13.9   56.7 46.6 65.9   0 100
+5            MEDI 194384 46.8 13.5   46.5 37.9 56.1   0 100
+6            MIND 194384 41.7 14.0   41.4 31.0 51.7   0 100
+7            DASH 194384 56.1 14.7   58.1 45.2 67.7   0 100
+8            MAHA 194384 53.6 13.4   54.5 44.8 63.3   0 100
+                MAHA DASH MIND MEDI MAHA-balanced MAHA-strict MAHA-no dairy
+MAHA            1.00 0.58 0.49 0.35          0.95        0.85          0.98
+DASH            0.58 1.00 0.65 0.65          0.56        0.54          0.60
+MIND            0.49 0.65 1.00 0.74          0.45        0.41          0.52
+MEDI            0.35 0.65 0.74 1.00          0.34        0.32          0.36
+MAHA-balanced   0.95 0.56 0.45 0.34          1.00        0.94          0.91
+MAHA-strict     0.85 0.54 0.41 0.32          0.94        1.00          0.81
+MAHA-no dairy   0.98 0.60 0.52 0.36          0.91        0.81          1.00
+MAHA-no protein 0.98 0.58 0.47 0.34          0.93        0.87          0.97
+                MAHA-no protein
+MAHA                       0.98
+DASH                       0.58
+MIND                       0.47
+MEDI                       0.34
+MAHA-balanced              0.93
+MAHA-strict                0.87
+MAHA-no dairy              0.97
+MAHA-no protein            1.00
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# eFigure 2: head-to-head comparison of PheWAS
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# A tibble: 1,572 x 11
+   phenotype description      beta.MAHA beta.DASH logp.MAHA logp.DASH delta_logp
+   <chr>     <chr>                <dbl>     <dbl>     <dbl>     <dbl>      <dbl>
+ 1 008       Intestinal infe~  -1.02e-4  -1.57e-4    6.50     18.2      11.7    
+ 2 008.5     Bacterial enter~  -7.70e-5  -1.13e-4    5.64     14.1       8.42   
+ 3 008.51    Intestinal e.co~  -1.00e-6  -1.42e-7    0.237     0.0315   -0.205  
+ 4 008.52    Intestinal infe~  -4.08e-5  -4.81e-5    5.03      8.34      3.31   
+ 5 008.6     Viral Enteritis   -3.15e-5  -4.20e-5    2.62      5.27      2.65   
+ 6 008.7     Intestinal infe~   1.39e-6   1.24e-6    0.256     0.257     0.00122
+ 7 010       Tuberculosis      -1.20e-6  -3.04e-6    0.108     0.369     0.262  
+ 8 031       Diseases due to~  -3.90e-7  -2.69e-6    0.0905    1.18      1.09   
+ 9 038       Septicemia        -2.22e-4  -3.47e-4   12.1      35.3      23.3    
+10 038.1     Gram negative s~  -4.12e-5  -8.58e-5    2.19      9.70      7.50   
+11 038.2     Gram positive s~  -1.95e-5  -3.35e-5    1.54      4.57      3.03   
+12 041       Bacterial infec~  -3.95e-4  -5.14e-4   25.3      52.7      27.4    
+13 041.1     Staphylococcus ~  -1.26e-4  -1.62e-4    9.95     19.7       9.74   
+14 041.2     Streptococcus i~  -9.29e-5  -9.35e-5    7.54      9.40      1.86   
+15 041.21    Rheumatic fever~  -5.27e-7  -1.28e-7    0.117     0.0293   -0.0876 
+16 041.4     E. coli           -1.27e-4  -1.61e-4    7.90     15.2       7.34   
+17 053       Herpes zoster     -2.39e-5  -2.49e-5    2.50      3.25      0.749  
+18 053.1     Herpes zoster w~  -8.39e-6  -6.44e-6    1.32      1.06     -0.267  
+19 054       Herpes simplex    -6.49e-6  -8.41e-6    0.607     1.04      0.428  
+20 070       Viral hepatitis   -2.77e-5  -6.98e-5    1.47      8.71      7.24   
+21 070.1     Viral hepatitis~   5.63e-7  -2.32e-6    0.0667    0.391     0.324  
+22 070.2     Viral hepatitis~  -5.18e-6  -2.84e-6    0.643     0.338    -0.305  
+23 070.3     Viral hepatitis~  -1.14e-6  -6.51e-6    0.0819    0.789     0.707  
+24 070.4     Chronic hepatit~  -3.22e-6  -1.69e-6    0.225     0.123    -0.102  
+25 070.9     Hepatitis NOS     -2.12e-5  -5.46e-5    1.85     11.8       9.97   
+26 071       Human immunodef~   3.64e-6  -1.80e-6    0.400     0.194    -0.206  
+27 071.1     HIV infection, ~   3.10e-6  -2.54e-6    0.381     0.342    -0.0391 
+28 078       Viral warts & H~  -3.08e-7  -2.14e-6    0.0101    0.0853    0.0751 
+29 079       Viral infection   -2.50e-5  -6.20e-5    0.736     3.66      2.92   
+30 079.1     Varicella infec~  -3.34e-6  -1.42e-6    0.733     0.278    -0.455  
+# i 1,542 more rows
+# i 4 more variables: delta_beta <dbl>, sig_pattern <chr>, logp.MAHA.cap <dbl>,
+#   logp.DASH.cap <dbl>
+# A tibble: 18 x 11
+   phenotype description      beta.MAHA beta.DASH logp.MAHA logp.DASH delta_logp
+   <chr>     <chr>                <dbl>     <dbl>     <dbl>     <dbl>      <dbl>
+ 1 250.7     Diabetic retino~  -8.08e-5  -2.51e-4      2.36     22.3       19.9 
+ 2 250.23    Type 2 diabetes~  -4.85e-5  -1.46e-4      2.39     21.4       19.0 
+ 3 280.1     Iron deficiency~  -1.32e-4  -2.81e-4      3.42     16.7       13.3 
+ 4 280       Iron deficiency~  -1.39e-4  -2.79e-4      3.65     16.1       12.4 
+ 5 250.24    Type 2 diabetes~  -3.40e-5  -6.96e-5      3.49     15.8       12.3 
+ 6 585.2     Renal failure N~  -4.20e-5  -8.97e-5      3.16     15.3       12.2 
+ 7 276.1     Electrolyte imb~  -1.39e-4  -2.61e-4      4.16     16.2       12.1 
+ 8 250.6     Polyneuropathy ~  -3.40e-5  -6.33e-5      3.90     14.9       11.0 
+ 9 251.1     Hypoglycemia      -4.02e-5  -9.33e-5      2.37     13.0       10.6 
+10 580       Nephritis; neph~  -3.09e-5  -7.95e-5      1.91     12.3       10.3 
+11 704       Diseases of hai~  -1.03e-4  -5.25e-5      4.98      1.94      -3.05
+12 681.7     Cellulitis and ~  -4.34e-5  -2.72e-5      5.37      2.91      -2.46
+13 858       Complication of~  -1.10e-4  -7.55e-5      6.19      3.91      -2.27
+14 741       Symptoms and di~  -5.87e-5  -3.94e-5      5.60      3.40      -2.19
+15 250.2     Type 2 diabetes   -6.02e-4  -1.16e-3     40.4     185.       145.  
+16 250       Diabetes mellit~  -6.00e-4  -1.19e-3     36.8     178.       141.  
+17 317       Alcohol-related~  -1.34e-3  -7.92e-4    248.      109.      -138.  
+18 317.1     Alcoholism        -8.74e-4  -5.18e-4    136.       60.6      -75.1 
+# i 4 more variables: delta_beta <dbl>, sig_pattern <chr>, logp.MAHA.cap <dbl>,
+#   logp.DASH.cap <dbl>
+# A tibble: 7 x 11
+  phenotype description       beta.MAHA beta.DASH logp.MAHA logp.DASH delta_logp
+  <chr>     <chr>                 <dbl>     <dbl>     <dbl>     <dbl>      <dbl>
+1 250.7     Diabetic retinop~  -8.08e-5  -2.51e-4      2.36     22.3       19.9 
+2 280.1     Iron deficiency ~  -1.32e-4  -2.81e-4      3.42     16.7       13.3 
+3 280       Iron deficiency ~  -1.39e-4  -2.79e-4      3.65     16.1       12.4 
+4 704       Diseases of hair~  -1.03e-4  -5.25e-5      4.98      1.94      -3.05
+5 858       Complication of ~  -1.10e-4  -7.55e-5      6.19      3.91      -2.27
+6 250       Diabetes mellitus  -6.00e-4  -1.19e-3     36.8     178.       141.  
+7 250.2     Type 2 diabetes    -6.02e-4  -1.16e-3     40.4     185.       145.  
+# i 4 more variables: delta_beta <dbl>, sig_pattern <chr>, logp.MAHA.cap <dbl>,
+#   logp.DASH.cap <dbl>
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# eFigure 4: 10-year joint DASH and MAHA categories
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                   Outcome   dash   maha    risk10            Y N_model
+1  Coronary artery disease    low    low 3.6013824      cvd_cad  123606
+2  Coronary artery disease    low middle 3.4033533      cvd_cad  123606
+3  Coronary artery disease    low   high 3.6296939      cvd_cad  123606
+4  Coronary artery disease middle    low 3.2852215      cvd_cad  123606
+5  Coronary artery disease middle middle 2.9987422      cvd_cad  123606
+6  Coronary artery disease middle   high 3.2780522      cvd_cad  123606
+7  Coronary artery disease   high    low 2.8172834      cvd_cad  123606
+8  Coronary artery disease   high middle 3.0235783      cvd_cad  123606
+9  Coronary artery disease   high   high 3.1092737      cvd_cad  123606
+10         Ischemic stroke    low    low 0.7597575 cvd_stroke_i  128274
+11         Ischemic stroke    low middle 0.7537965 cvd_stroke_i  128274
+12         Ischemic stroke    low   high 1.0703456 cvd_stroke_i  128274
+13         Ischemic stroke middle    low 0.6120653 cvd_stroke_i  128274
+14         Ischemic stroke middle middle 0.5989151 cvd_stroke_i  128274
+15         Ischemic stroke middle   high 0.6230393 cvd_stroke_i  128274
+16         Ischemic stroke   high    low 0.4390276 cvd_stroke_i  128274
+17         Ischemic stroke   high middle 0.5626814 cvd_stroke_i  128274
+18         Ischemic stroke   high   high 0.5956040 cvd_stroke_i  128274
+19           Heart failure    low    low 1.0116104    cvd_hfail  128043
+20           Heart failure    low middle 0.9549567    cvd_hfail  128043
+21           Heart failure    low   high 1.2373241    cvd_hfail  128043
+22           Heart failure middle    low 0.9157705    cvd_hfail  128043
+23           Heart failure middle middle 0.8620160    cvd_hfail  128043
+24           Heart failure middle   high 0.9066334    cvd_hfail  128043
+25           Heart failure   high    low 0.6300661    cvd_hfail  128043
+26           Heart failure   high middle 0.8205879    cvd_hfail  128043
+27           Heart failure   high   high 0.7851665    cvd_hfail  128043
+28         Type 2 diabetes    low    low 1.7694924         t2dm  126523
+29         Type 2 diabetes    low middle 1.9994817         t2dm  126523
+30         Type 2 diabetes    low   high 2.2388692         t2dm  126523
+31         Type 2 diabetes middle    low 1.5896809         t2dm  126523
+32         Type 2 diabetes middle middle 1.6669836         t2dm  126523
+33         Type 2 diabetes middle   high 1.9033357         t2dm  126523
+34         Type 2 diabetes   high    low 1.4504045         t2dm  126523
+35         Type 2 diabetes   high middle 1.5378413         t2dm  126523
+36         Type 2 diabetes   high   high 1.5501680         t2dm  126523
+37  Chronic kidney disease    low    low 2.6490264          ckd  128375
+38  Chronic kidney disease    low middle 2.8269106          ckd  128375
+39  Chronic kidney disease    low   high 3.1546217          ckd  128375
+40  Chronic kidney disease middle    low 1.9606632          ckd  128375
+41  Chronic kidney disease middle middle 2.1831954          ckd  128375
+42  Chronic kidney disease middle   high 2.0094429          ckd  128375
+43  Chronic kidney disease   high    low 1.5577177          ckd  128375
+44  Chronic kidney disease   high middle 1.7933138          ckd  128375
+45  Chronic kidney disease   high   high 1.6265787          ckd  128375
+46     All-cause mortality    low    low 3.1228073        death  128562
+47     All-cause mortality    low middle 3.1512303        death  128562
+48     All-cause mortality    low   high 2.7281570        death  128562
+49     All-cause mortality middle    low 2.6708741        death  128562
+50     All-cause mortality middle middle 2.6537136        death  128562
+51     All-cause mortality middle   high 2.5746290        death  128562
+52     All-cause mortality   high    low 2.3000283        death  128562
+53     All-cause mortality   high middle 2.3121531        death  128562
+54     All-cause mortality   high   high 2.4049754        death  128562
+   Events_model N_group Events_group
+1          7901   15648         1246
+2          7901   12016          796
+3          7901    1329           90
+4          7901   12593          959
+5          7901   36134         2188
+6          7901   13467          766
+7          7901    1297           89
+8          7901   13836          850
+9          7901   17286          917
+10         1759   16323          270
+11         1759   12509          192
+12         1759    1368           30
+13         1759   13169          194
+14         1759   37457          492
+15         1759   13875          172
+16         1759    1354           15
+17         1759   14378          184
+18         1759   17841          210
+19         3253   16266          494
+20         3253   12470          329
+21         3253    1368           47
+22         3253   13154          397
+23         3253   37410          940
+24         3253   13852          321
+25         3253    1354           30
+26         3253   14357          348
+27         3253   17812          347
+28         5351   16063          899
+29         5351   12241          656
+30         5351    1342           74
+31         5351   13003          620
+32         5351   36968         1521
+33         5351   13656          520
+34         5351    1335           57
+35         5351   14250          503
+36         5351   17665          501
+37         4676   16339          693
+38         4676   12505          566
+39         4676    1369           75
+40         4676   13187          467
+41         4676   37501         1429
+42         4676   13875          464
+43         4676    1357           41
+44         4676   14386          464
+45         4676   17856          477
+46         7974   16372         1187
+47         7974   12543          873
+48         7974    1373           84
+49         7974   13204          898
+50         7974   37551         2345
+51         7974   13895          775
+52         7974    1357           83
+53         7974   14402          805
+54         7974   17865          924
+                                                                                              adjustment
+1  age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+2  age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+3  age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+4  age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+5  age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+6  age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+7  age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+8  age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+9  age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+10 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+11 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+12 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+13 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+14 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+15 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+16 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+17 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+18 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+19 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+20 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+21 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+22 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+23 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+24 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+25 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+26 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+27 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+28 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+29 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+30 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+31 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+32 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+33 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+34 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+35 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+36 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+37 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+38 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+39 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+40 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+41 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+42 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+43 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+44 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+45 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+46 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+47 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+48 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+49 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+50 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+51 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+52 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+53 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+54 age.landmark; sex.f; center; tdi; PC1; PC2; bmi.pts; bp.pts; nonhdl.pts; smoke.pts; pa.pts; sleep.pts
+                          model
+1  Cox; DASH * MAHA interaction
+2  Cox; DASH * MAHA interaction
+3  Cox; DASH * MAHA interaction
+4  Cox; DASH * MAHA interaction
+5  Cox; DASH * MAHA interaction
+6  Cox; DASH * MAHA interaction
+7  Cox; DASH * MAHA interaction
+8  Cox; DASH * MAHA interaction
+9  Cox; DASH * MAHA interaction
+10 Cox; DASH * MAHA interaction
+11 Cox; DASH * MAHA interaction
+12 Cox; DASH * MAHA interaction
+13 Cox; DASH * MAHA interaction
+14 Cox; DASH * MAHA interaction
+15 Cox; DASH * MAHA interaction
+16 Cox; DASH * MAHA interaction
+17 Cox; DASH * MAHA interaction
+18 Cox; DASH * MAHA interaction
+19 Cox; DASH * MAHA interaction
+20 Cox; DASH * MAHA interaction
+21 Cox; DASH * MAHA interaction
+22 Cox; DASH * MAHA interaction
+23 Cox; DASH * MAHA interaction
+24 Cox; DASH * MAHA interaction
+25 Cox; DASH * MAHA interaction
+26 Cox; DASH * MAHA interaction
+27 Cox; DASH * MAHA interaction
+28 Cox; DASH * MAHA interaction
+29 Cox; DASH * MAHA interaction
+30 Cox; DASH * MAHA interaction
+31 Cox; DASH * MAHA interaction
+32 Cox; DASH * MAHA interaction
+33 Cox; DASH * MAHA interaction
+34 Cox; DASH * MAHA interaction
+35 Cox; DASH * MAHA interaction
+36 Cox; DASH * MAHA interaction
+37 Cox; DASH * MAHA interaction
+38 Cox; DASH * MAHA interaction
+39 Cox; DASH * MAHA interaction
+40 Cox; DASH * MAHA interaction
+41 Cox; DASH * MAHA interaction
+42 Cox; DASH * MAHA interaction
+43 Cox; DASH * MAHA interaction
+44 Cox; DASH * MAHA interaction
+45 Cox; DASH * MAHA interaction
+46 Cox; DASH * MAHA interaction
+47 Cox; DASH * MAHA interaction
+48 Cox; DASH * MAHA interaction
+49 Cox; DASH * MAHA interaction
+50 Cox; DASH * MAHA interaction
+51 Cox; DASH * MAHA interaction
+52 Cox; DASH * MAHA interaction
+53 Cox; DASH * MAHA interaction
+54 Cox; DASH * MAHA interaction
+                                                        prediction
+1  Fixed profile: numeric means; categorical modes in model sample
+2  Fixed profile: numeric means; categorical modes in model sample
+3  Fixed profile: numeric means; categorical modes in model sample
+4  Fixed profile: numeric means; categorical modes in model sample
+5  Fixed profile: numeric means; categorical modes in model sample
+6  Fixed profile: numeric means; categorical modes in model sample
+7  Fixed profile: numeric means; categorical modes in model sample
+8  Fixed profile: numeric means; categorical modes in model sample
+9  Fixed profile: numeric means; categorical modes in model sample
+10 Fixed profile: numeric means; categorical modes in model sample
+11 Fixed profile: numeric means; categorical modes in model sample
+12 Fixed profile: numeric means; categorical modes in model sample
+13 Fixed profile: numeric means; categorical modes in model sample
+14 Fixed profile: numeric means; categorical modes in model sample
+15 Fixed profile: numeric means; categorical modes in model sample
+16 Fixed profile: numeric means; categorical modes in model sample
+17 Fixed profile: numeric means; categorical modes in model sample
+18 Fixed profile: numeric means; categorical modes in model sample
+19 Fixed profile: numeric means; categorical modes in model sample
+20 Fixed profile: numeric means; categorical modes in model sample
+21 Fixed profile: numeric means; categorical modes in model sample
+22 Fixed profile: numeric means; categorical modes in model sample
+23 Fixed profile: numeric means; categorical modes in model sample
+24 Fixed profile: numeric means; categorical modes in model sample
+25 Fixed profile: numeric means; categorical modes in model sample
+26 Fixed profile: numeric means; categorical modes in model sample
+27 Fixed profile: numeric means; categorical modes in model sample
+28 Fixed profile: numeric means; categorical modes in model sample
+29 Fixed profile: numeric means; categorical modes in model sample
+30 Fixed profile: numeric means; categorical modes in model sample
+31 Fixed profile: numeric means; categorical modes in model sample
+32 Fixed profile: numeric means; categorical modes in model sample
+33 Fixed profile: numeric means; categorical modes in model sample
+34 Fixed profile: numeric means; categorical modes in model sample
+35 Fixed profile: numeric means; categorical modes in model sample
+36 Fixed profile: numeric means; categorical modes in model sample
+37 Fixed profile: numeric means; categorical modes in model sample
+38 Fixed profile: numeric means; categorical modes in model sample
+39 Fixed profile: numeric means; categorical modes in model sample
+40 Fixed profile: numeric means; categorical modes in model sample
+41 Fixed profile: numeric means; categorical modes in model sample
+42 Fixed profile: numeric means; categorical modes in model sample
+43 Fixed profile: numeric means; categorical modes in model sample
+44 Fixed profile: numeric means; categorical modes in model sample
+45 Fixed profile: numeric means; categorical modes in model sample
+46 Fixed profile: numeric means; categorical modes in model sample
+47 Fixed profile: numeric means; categorical modes in model sample
+48 Fixed profile: numeric means; categorical modes in model sample
+49 Fixed profile: numeric means; categorical modes in model sample
+50 Fixed profile: numeric means; categorical modes in model sample
+51 Fixed profile: numeric means; categorical modes in model sample
+52 Fixed profile: numeric means; categorical modes in model sample
+53 Fixed profile: numeric means; categorical modes in model sample
+54 Fixed profile: numeric means; categorical modes in model sample
+                                                                                                                                                                                                                                                                                covariate_profile
+1   age.landmark=58.598513688307; sex.f=Female; center=c11011; tdi=-1.7638638092002; PC1=-11.3087277946932; PC2=3.22241854771159; bmi.pts=73.8619079979936; bp.pts=46.0975599889973; nonhdl.pts=47.0417293658884; smoke.pts=76.1271702020938; pa.pts=86.5046195168519; sleep.pts=91.4117437664838
+2   age.landmark=58.598513688307; sex.f=Female; center=c11011; tdi=-1.7638638092002; PC1=-11.3087277946932; PC2=3.22241854771159; bmi.pts=73.8619079979936; bp.pts=46.0975599889973; nonhdl.pts=47.0417293658884; smoke.pts=76.1271702020938; pa.pts=86.5046195168519; sleep.pts=91.4117437664838
+3   age.landmark=58.598513688307; sex.f=Female; center=c11011; tdi=-1.7638638092002; PC1=-11.3087277946932; PC2=3.22241854771159; bmi.pts=73.8619079979936; bp.pts=46.0975599889973; nonhdl.pts=47.0417293658884; smoke.pts=76.1271702020938; pa.pts=86.5046195168519; sleep.pts=91.4117437664838
+4   age.landmark=58.598513688307; sex.f=Female; center=c11011; tdi=-1.7638638092002; PC1=-11.3087277946932; PC2=3.22241854771159; bmi.pts=73.8619079979936; bp.pts=46.0975599889973; nonhdl.pts=47.0417293658884; smoke.pts=76.1271702020938; pa.pts=86.5046195168519; sleep.pts=91.4117437664838
+5   age.landmark=58.598513688307; sex.f=Female; center=c11011; tdi=-1.7638638092002; PC1=-11.3087277946932; PC2=3.22241854771159; bmi.pts=73.8619079979936; bp.pts=46.0975599889973; nonhdl.pts=47.0417293658884; smoke.pts=76.1271702020938; pa.pts=86.5046195168519; sleep.pts=91.4117437664838
+6   age.landmark=58.598513688307; sex.f=Female; center=c11011; tdi=-1.7638638092002; PC1=-11.3087277946932; PC2=3.22241854771159; bmi.pts=73.8619079979936; bp.pts=46.0975599889973; nonhdl.pts=47.0417293658884; smoke.pts=76.1271702020938; pa.pts=86.5046195168519; sleep.pts=91.4117437664838
+7   age.landmark=58.598513688307; sex.f=Female; center=c11011; tdi=-1.7638638092002; PC1=-11.3087277946932; PC2=3.22241854771159; bmi.pts=73.8619079979936; bp.pts=46.0975599889973; nonhdl.pts=47.0417293658884; smoke.pts=76.1271702020938; pa.pts=86.5046195168519; sleep.pts=91.4117437664838
+8   age.landmark=58.598513688307; sex.f=Female; center=c11011; tdi=-1.7638638092002; PC1=-11.3087277946932; PC2=3.22241854771159; bmi.pts=73.8619079979936; bp.pts=46.0975599889973; nonhdl.pts=47.0417293658884; smoke.pts=76.1271702020938; pa.pts=86.5046195168519; sleep.pts=91.4117437664838
+9   age.landmark=58.598513688307; sex.f=Female; center=c11011; tdi=-1.7638638092002; PC1=-11.3087277946932; PC2=3.22241854771159; bmi.pts=73.8619079979936; bp.pts=46.0975599889973; nonhdl.pts=47.0417293658884; smoke.pts=76.1271702020938; pa.pts=86.5046195168519; sleep.pts=91.4117437664838
+10  age.landmark=58.8054043802987; sex.f=Female; center=c11011; tdi=-1.76242020986326; PC1=-11.3097558399609; PC2=3.22260854007144; bmi.pts=73.457871431467; bp.pts=45.7255562311926; nonhdl.pts=47.3996289193445; smoke.pts=75.958651012676; pa.pts=86.4842446637666; sleep.pts=91.3355005690943
+11  age.landmark=58.8054043802987; sex.f=Female; center=c11011; tdi=-1.76242020986326; PC1=-11.3097558399609; PC2=3.22260854007144; bmi.pts=73.457871431467; bp.pts=45.7255562311926; nonhdl.pts=47.3996289193445; smoke.pts=75.958651012676; pa.pts=86.4842446637666; sleep.pts=91.3355005690943
+12  age.landmark=58.8054043802987; sex.f=Female; center=c11011; tdi=-1.76242020986326; PC1=-11.3097558399609; PC2=3.22260854007144; bmi.pts=73.457871431467; bp.pts=45.7255562311926; nonhdl.pts=47.3996289193445; smoke.pts=75.958651012676; pa.pts=86.4842446637666; sleep.pts=91.3355005690943
+13  age.landmark=58.8054043802987; sex.f=Female; center=c11011; tdi=-1.76242020986326; PC1=-11.3097558399609; PC2=3.22260854007144; bmi.pts=73.457871431467; bp.pts=45.7255562311926; nonhdl.pts=47.3996289193445; smoke.pts=75.958651012676; pa.pts=86.4842446637666; sleep.pts=91.3355005690943
+14  age.landmark=58.8054043802987; sex.f=Female; center=c11011; tdi=-1.76242020986326; PC1=-11.3097558399609; PC2=3.22260854007144; bmi.pts=73.457871431467; bp.pts=45.7255562311926; nonhdl.pts=47.3996289193445; smoke.pts=75.958651012676; pa.pts=86.4842446637666; sleep.pts=91.3355005690943
+15  age.landmark=58.8054043802987; sex.f=Female; center=c11011; tdi=-1.76242020986326; PC1=-11.3097558399609; PC2=3.22260854007144; bmi.pts=73.457871431467; bp.pts=45.7255562311926; nonhdl.pts=47.3996289193445; smoke.pts=75.958651012676; pa.pts=86.4842446637666; sleep.pts=91.3355005690943
+16  age.landmark=58.8054043802987; sex.f=Female; center=c11011; tdi=-1.76242020986326; PC1=-11.3097558399609; PC2=3.22260854007144; bmi.pts=73.457871431467; bp.pts=45.7255562311926; nonhdl.pts=47.3996289193445; smoke.pts=75.958651012676; pa.pts=86.4842446637666; sleep.pts=91.3355005690943
+17  age.landmark=58.8054043802987; sex.f=Female; center=c11011; tdi=-1.76242020986326; PC1=-11.3097558399609; PC2=3.22260854007144; bmi.pts=73.457871431467; bp.pts=45.7255562311926; nonhdl.pts=47.3996289193445; smoke.pts=75.958651012676; pa.pts=86.4842446637666; sleep.pts=91.3355005690943
+18  age.landmark=58.8054043802987; sex.f=Female; center=c11011; tdi=-1.76242020986326; PC1=-11.3097558399609; PC2=3.22260854007144; bmi.pts=73.457871431467; bp.pts=45.7255562311926; nonhdl.pts=47.3996289193445; smoke.pts=75.958651012676; pa.pts=86.4842446637666; sleep.pts=91.3355005690943
+19 age.landmark=58.7943074906983; sex.f=Female; center=c11011; tdi=-1.76196340291933; PC1=-11.3087655772525; PC2=3.22269562516127; bmi.pts=73.4950758729489; bp.pts=45.7267480455784; nonhdl.pts=47.379552181689; smoke.pts=75.9829119905032; pa.pts=86.4918816335137; sleep.pts=91.3486094515124
+20 age.landmark=58.7943074906983; sex.f=Female; center=c11011; tdi=-1.76196340291933; PC1=-11.3087655772525; PC2=3.22269562516127; bmi.pts=73.4950758729489; bp.pts=45.7267480455784; nonhdl.pts=47.379552181689; smoke.pts=75.9829119905032; pa.pts=86.4918816335137; sleep.pts=91.3486094515124
+21 age.landmark=58.7943074906983; sex.f=Female; center=c11011; tdi=-1.76196340291933; PC1=-11.3087655772525; PC2=3.22269562516127; bmi.pts=73.4950758729489; bp.pts=45.7267480455784; nonhdl.pts=47.379552181689; smoke.pts=75.9829119905032; pa.pts=86.4918816335137; sleep.pts=91.3486094515124
+22 age.landmark=58.7943074906983; sex.f=Female; center=c11011; tdi=-1.76196340291933; PC1=-11.3087655772525; PC2=3.22269562516127; bmi.pts=73.4950758729489; bp.pts=45.7267480455784; nonhdl.pts=47.379552181689; smoke.pts=75.9829119905032; pa.pts=86.4918816335137; sleep.pts=91.3486094515124
+23 age.landmark=58.7943074906983; sex.f=Female; center=c11011; tdi=-1.76196340291933; PC1=-11.3087655772525; PC2=3.22269562516127; bmi.pts=73.4950758729489; bp.pts=45.7267480455784; nonhdl.pts=47.379552181689; smoke.pts=75.9829119905032; pa.pts=86.4918816335137; sleep.pts=91.3486094515124
+24 age.landmark=58.7943074906983; sex.f=Female; center=c11011; tdi=-1.76196340291933; PC1=-11.3087655772525; PC2=3.22269562516127; bmi.pts=73.4950758729489; bp.pts=45.7267480455784; nonhdl.pts=47.379552181689; smoke.pts=75.9829119905032; pa.pts=86.4918816335137; sleep.pts=91.3486094515124
+25 age.landmark=58.7943074906983; sex.f=Female; center=c11011; tdi=-1.76196340291933; PC1=-11.3087655772525; PC2=3.22269562516127; bmi.pts=73.4950758729489; bp.pts=45.7267480455784; nonhdl.pts=47.379552181689; smoke.pts=75.9829119905032; pa.pts=86.4918816335137; sleep.pts=91.3486094515124
+26 age.landmark=58.7943074906983; sex.f=Female; center=c11011; tdi=-1.76196340291933; PC1=-11.3087655772525; PC2=3.22269562516127; bmi.pts=73.4950758729489; bp.pts=45.7267480455784; nonhdl.pts=47.379552181689; smoke.pts=75.9829119905032; pa.pts=86.4918816335137; sleep.pts=91.3486094515124
+27 age.landmark=58.7943074906983; sex.f=Female; center=c11011; tdi=-1.76196340291933; PC1=-11.3087655772525; PC2=3.22269562516127; bmi.pts=73.4950758729489; bp.pts=45.7267480455784; nonhdl.pts=47.379552181689; smoke.pts=75.9829119905032; pa.pts=86.4918816335137; sleep.pts=91.3486094515124
+28 age.landmark=58.7450027658356; sex.f=Female; center=c11011; tdi=-1.7689599519455; PC1=-11.3135807685413; PC2=3.22437458738035; bmi.pts=73.8511179785494; bp.pts=45.9181334619002; nonhdl.pts=47.1901551496566; smoke.pts=76.0281134655359; pa.pts=86.5393643843412; sleep.pts=91.3974534274401
+29 age.landmark=58.7450027658356; sex.f=Female; center=c11011; tdi=-1.7689599519455; PC1=-11.3135807685413; PC2=3.22437458738035; bmi.pts=73.8511179785494; bp.pts=45.9181334619002; nonhdl.pts=47.1901551496566; smoke.pts=76.0281134655359; pa.pts=86.5393643843412; sleep.pts=91.3974534274401
+30 age.landmark=58.7450027658356; sex.f=Female; center=c11011; tdi=-1.7689599519455; PC1=-11.3135807685413; PC2=3.22437458738035; bmi.pts=73.8511179785494; bp.pts=45.9181334619002; nonhdl.pts=47.1901551496566; smoke.pts=76.0281134655359; pa.pts=86.5393643843412; sleep.pts=91.3974534274401
+31 age.landmark=58.7450027658356; sex.f=Female; center=c11011; tdi=-1.7689599519455; PC1=-11.3135807685413; PC2=3.22437458738035; bmi.pts=73.8511179785494; bp.pts=45.9181334619002; nonhdl.pts=47.1901551496566; smoke.pts=76.0281134655359; pa.pts=86.5393643843412; sleep.pts=91.3974534274401
+32 age.landmark=58.7450027658356; sex.f=Female; center=c11011; tdi=-1.7689599519455; PC1=-11.3135807685413; PC2=3.22437458738035; bmi.pts=73.8511179785494; bp.pts=45.9181334619002; nonhdl.pts=47.1901551496566; smoke.pts=76.0281134655359; pa.pts=86.5393643843412; sleep.pts=91.3974534274401
+33 age.landmark=58.7450027658356; sex.f=Female; center=c11011; tdi=-1.7689599519455; PC1=-11.3135807685413; PC2=3.22437458738035; bmi.pts=73.8511179785494; bp.pts=45.9181334619002; nonhdl.pts=47.1901551496566; smoke.pts=76.0281134655359; pa.pts=86.5393643843412; sleep.pts=91.3974534274401
+34 age.landmark=58.7450027658356; sex.f=Female; center=c11011; tdi=-1.7689599519455; PC1=-11.3135807685413; PC2=3.22437458738035; bmi.pts=73.8511179785494; bp.pts=45.9181334619002; nonhdl.pts=47.1901551496566; smoke.pts=76.0281134655359; pa.pts=86.5393643843412; sleep.pts=91.3974534274401
+35 age.landmark=58.7450027658356; sex.f=Female; center=c11011; tdi=-1.7689599519455; PC1=-11.3135807685413; PC2=3.22437458738035; bmi.pts=73.8511179785494; bp.pts=45.9181334619002; nonhdl.pts=47.1901551496566; smoke.pts=76.0281134655359; pa.pts=86.5393643843412; sleep.pts=91.3974534274401
+36 age.landmark=58.7450027658356; sex.f=Female; center=c11011; tdi=-1.7689599519455; PC1=-11.3135807685413; PC2=3.22437458738035; bmi.pts=73.8511179785494; bp.pts=45.9181334619002; nonhdl.pts=47.1901551496566; smoke.pts=76.0281134655359; pa.pts=86.5393643843412; sleep.pts=91.3974534274401
+37  age.landmark=58.8100560806213; sex.f=Female; center=c11011; tdi=-1.7621694255112; PC1=-11.3108402990079; PC2=3.22288500554722; bmi.pts=73.4527361246349; bp.pts=45.7180525803311; nonhdl.pts=47.4132814021422; smoke.pts=75.9437585199611; pa.pts=86.4856085686465; sleep.pts=91.338812074002
+38  age.landmark=58.8100560806213; sex.f=Female; center=c11011; tdi=-1.7621694255112; PC1=-11.3108402990079; PC2=3.22288500554722; bmi.pts=73.4527361246349; bp.pts=45.7180525803311; nonhdl.pts=47.4132814021422; smoke.pts=75.9437585199611; pa.pts=86.4856085686465; sleep.pts=91.338812074002
+39  age.landmark=58.8100560806213; sex.f=Female; center=c11011; tdi=-1.7621694255112; PC1=-11.3108402990079; PC2=3.22288500554722; bmi.pts=73.4527361246349; bp.pts=45.7180525803311; nonhdl.pts=47.4132814021422; smoke.pts=75.9437585199611; pa.pts=86.4856085686465; sleep.pts=91.338812074002
+40  age.landmark=58.8100560806213; sex.f=Female; center=c11011; tdi=-1.7621694255112; PC1=-11.3108402990079; PC2=3.22288500554722; bmi.pts=73.4527361246349; bp.pts=45.7180525803311; nonhdl.pts=47.4132814021422; smoke.pts=75.9437585199611; pa.pts=86.4856085686465; sleep.pts=91.338812074002
+41  age.landmark=58.8100560806213; sex.f=Female; center=c11011; tdi=-1.7621694255112; PC1=-11.3108402990079; PC2=3.22288500554722; bmi.pts=73.4527361246349; bp.pts=45.7180525803311; nonhdl.pts=47.4132814021422; smoke.pts=75.9437585199611; pa.pts=86.4856085686465; sleep.pts=91.338812074002
+42  age.landmark=58.8100560806213; sex.f=Female; center=c11011; tdi=-1.7621694255112; PC1=-11.3108402990079; PC2=3.22288500554722; bmi.pts=73.4527361246349; bp.pts=45.7180525803311; nonhdl.pts=47.4132814021422; smoke.pts=75.9437585199611; pa.pts=86.4856085686465; sleep.pts=91.338812074002
+43  age.landmark=58.8100560806213; sex.f=Female; center=c11011; tdi=-1.7621694255112; PC1=-11.3108402990079; PC2=3.22288500554722; bmi.pts=73.4527361246349; bp.pts=45.7180525803311; nonhdl.pts=47.4132814021422; smoke.pts=75.9437585199611; pa.pts=86.4856085686465; sleep.pts=91.338812074002
+44  age.landmark=58.8100560806213; sex.f=Female; center=c11011; tdi=-1.7621694255112; PC1=-11.3108402990079; PC2=3.22288500554722; bmi.pts=73.4527361246349; bp.pts=45.7180525803311; nonhdl.pts=47.4132814021422; smoke.pts=75.9437585199611; pa.pts=86.4856085686465; sleep.pts=91.338812074002
+45  age.landmark=58.8100560806213; sex.f=Female; center=c11011; tdi=-1.7621694255112; PC1=-11.3108402990079; PC2=3.22288500554722; bmi.pts=73.4527361246349; bp.pts=45.7180525803311; nonhdl.pts=47.4132814021422; smoke.pts=75.9437585199611; pa.pts=86.4856085686465; sleep.pts=91.338812074002
+46 age.landmark=58.8144858632701; sex.f=Female; center=c11011; tdi=-1.76160288421151; PC1=-11.3108740890399; PC2=3.22322563568647; bmi.pts=73.4335573497612; bp.pts=45.6969399978221; nonhdl.pts=47.4206997402032; smoke.pts=75.9461971655699; pa.pts=86.4759415690484; sleep.pts=91.332664395389
+47 age.landmark=58.8144858632701; sex.f=Female; center=c11011; tdi=-1.76160288421151; PC1=-11.3108740890399; PC2=3.22322563568647; bmi.pts=73.4335573497612; bp.pts=45.6969399978221; nonhdl.pts=47.4206997402032; smoke.pts=75.9461971655699; pa.pts=86.4759415690484; sleep.pts=91.332664395389
+48 age.landmark=58.8144858632701; sex.f=Female; center=c11011; tdi=-1.76160288421151; PC1=-11.3108740890399; PC2=3.22322563568647; bmi.pts=73.4335573497612; bp.pts=45.6969399978221; nonhdl.pts=47.4206997402032; smoke.pts=75.9461971655699; pa.pts=86.4759415690484; sleep.pts=91.332664395389
+49 age.landmark=58.8144858632701; sex.f=Female; center=c11011; tdi=-1.76160288421151; PC1=-11.3108740890399; PC2=3.22322563568647; bmi.pts=73.4335573497612; bp.pts=45.6969399978221; nonhdl.pts=47.4206997402032; smoke.pts=75.9461971655699; pa.pts=86.4759415690484; sleep.pts=91.332664395389
+50 age.landmark=58.8144858632701; sex.f=Female; center=c11011; tdi=-1.76160288421151; PC1=-11.3108740890399; PC2=3.22322563568647; bmi.pts=73.4335573497612; bp.pts=45.6969399978221; nonhdl.pts=47.4206997402032; smoke.pts=75.9461971655699; pa.pts=86.4759415690484; sleep.pts=91.332664395389
+51 age.landmark=58.8144858632701; sex.f=Female; center=c11011; tdi=-1.76160288421151; PC1=-11.3108740890399; PC2=3.22322563568647; bmi.pts=73.4335573497612; bp.pts=45.6969399978221; nonhdl.pts=47.4206997402032; smoke.pts=75.9461971655699; pa.pts=86.4759415690484; sleep.pts=91.332664395389
+52 age.landmark=58.8144858632701; sex.f=Female; center=c11011; tdi=-1.76160288421151; PC1=-11.3108740890399; PC2=3.22322563568647; bmi.pts=73.4335573497612; bp.pts=45.6969399978221; nonhdl.pts=47.4206997402032; smoke.pts=75.9461971655699; pa.pts=86.4759415690484; sleep.pts=91.332664395389
+53 age.landmark=58.8144858632701; sex.f=Female; center=c11011; tdi=-1.76160288421151; PC1=-11.3108740890399; PC2=3.22322563568647; bmi.pts=73.4335573497612; bp.pts=45.6969399978221; nonhdl.pts=47.4206997402032; smoke.pts=75.9461971655699; pa.pts=86.4759415690484; sleep.pts=91.332664395389
+54 age.landmark=58.8144858632701; sex.f=Female; center=c11011; tdi=-1.76160288421151; PC1=-11.3108740890399; PC2=3.22322563568647; bmi.pts=73.4335573497612; bp.pts=45.6969399978221; nonhdl.pts=47.4206997402032; smoke.pts=75.9461971655699; pa.pts=86.4759415690484; sleep.pts=91.332664395389
+                                                    time_origin
+1  End of all recorded WebQ assessments (or enrolment if later)
+2  End of all recorded WebQ assessments (or enrolment if later)
+3  End of all recorded WebQ assessments (or enrolment if later)
+4  End of all recorded WebQ assessments (or enrolment if later)
+5  End of all recorded WebQ assessments (or enrolment if later)
+6  End of all recorded WebQ assessments (or enrolment if later)
+7  End of all recorded WebQ assessments (or enrolment if later)
+8  End of all recorded WebQ assessments (or enrolment if later)
+9  End of all recorded WebQ assessments (or enrolment if later)
+10 End of all recorded WebQ assessments (or enrolment if later)
+11 End of all recorded WebQ assessments (or enrolment if later)
+12 End of all recorded WebQ assessments (or enrolment if later)
+13 End of all recorded WebQ assessments (or enrolment if later)
+14 End of all recorded WebQ assessments (or enrolment if later)
+15 End of all recorded WebQ assessments (or enrolment if later)
+16 End of all recorded WebQ assessments (or enrolment if later)
+17 End of all recorded WebQ assessments (or enrolment if later)
+18 End of all recorded WebQ assessments (or enrolment if later)
+19 End of all recorded WebQ assessments (or enrolment if later)
+20 End of all recorded WebQ assessments (or enrolment if later)
+21 End of all recorded WebQ assessments (or enrolment if later)
+22 End of all recorded WebQ assessments (or enrolment if later)
+23 End of all recorded WebQ assessments (or enrolment if later)
+24 End of all recorded WebQ assessments (or enrolment if later)
+25 End of all recorded WebQ assessments (or enrolment if later)
+26 End of all recorded WebQ assessments (or enrolment if later)
+27 End of all recorded WebQ assessments (or enrolment if later)
+28 End of all recorded WebQ assessments (or enrolment if later)
+29 End of all recorded WebQ assessments (or enrolment if later)
+30 End of all recorded WebQ assessments (or enrolment if later)
+31 End of all recorded WebQ assessments (or enrolment if later)
+32 End of all recorded WebQ assessments (or enrolment if later)
+33 End of all recorded WebQ assessments (or enrolment if later)
+34 End of all recorded WebQ assessments (or enrolment if later)
+35 End of all recorded WebQ assessments (or enrolment if later)
+36 End of all recorded WebQ assessments (or enrolment if later)
+37 End of all recorded WebQ assessments (or enrolment if later)
+38 End of all recorded WebQ assessments (or enrolment if later)
+39 End of all recorded WebQ assessments (or enrolment if later)
+40 End of all recorded WebQ assessments (or enrolment if later)
+41 End of all recorded WebQ assessments (or enrolment if later)
+42 End of all recorded WebQ assessments (or enrolment if later)
+43 End of all recorded WebQ assessments (or enrolment if later)
+44 End of all recorded WebQ assessments (or enrolment if later)
+45 End of all recorded WebQ assessments (or enrolment if later)
+46 End of all recorded WebQ assessments (or enrolment if later)
+47 End of all recorded WebQ assessments (or enrolment if later)
+48 End of all recorded WebQ assessments (or enrolment if later)
+49 End of all recorded WebQ assessments (or enrolment if later)
+50 End of all recorded WebQ assessments (or enrolment if later)
+51 End of all recorded WebQ assessments (or enrolment if later)
+52 End of all recorded WebQ assessments (or enrolment if later)
+53 End of all recorded WebQ assessments (or enrolment if later)
+54 End of all recorded WebQ assessments (or enrolment if later)
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# Figure S6: MAHA and DASH components
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# A tibble: 36 x 12
+   item      OR conf.low conf.high   p.value   beta     n in_dash in_maha origin
+   <chr>  <dbl>    <dbl>     <dbl>     <dbl>  <dbl> <int> <lgl>   <lgl>   <chr> 
+ 1 p26063 2.67     2.55      2.79  0          0.983 18296 FALSE   TRUE    MAHA ~
+ 2 p26152 0.380    0.361     0.399 6.59e-309 -0.968 18296 FALSE   TRUE    MAHA ~
+ 3 p26150 2.52     2.34      2.71  5.85e-129  0.923 18296 FALSE   TRUE    MAHA ~
+ 4 p26153 0.417    0.395     0.439 9.00e-237 -0.876 18296 FALSE   TRUE    MAHA ~
+ 5 p26067 0.432    0.406     0.460 2.44e-152 -0.839 18296 FALSE   TRUE    MAHA ~
+ 6 oil    1.94     1.87      2.01  5.58e-263  0.662 18296 FALSE   TRUE    MAHA ~
+ 7 p26062 1.64     1.56      1.72  3.49e- 83  0.493 18296 FALSE   TRUE    MAHA ~
+ 8 p26138 0.618    0.589     0.649 2.19e- 84 -0.481 18296 FALSE   TRUE    MAHA ~
+ 9 sauce~ 0.655    0.627     0.684 2.24e- 82 -0.423 18296 TRUE    FALSE   DASH ~
+10 bread~ 1.46     1.41      1.51  1.33e- 97  0.377 18296 FALSE   TRUE    MAHA ~
+# i 26 more rows
+# i 2 more variables: origin2 <chr>, item_label <chr>
+# A tibble: 120 x 13
+   item         Y     Outcome    HR conf.low conf.high  p.value     beta in_dash
+   <chr>        <chr> <chr>   <dbl>    <dbl>     <dbl>    <dbl>    <dbl> <lgl>  
+ 1 p26063       cvd_~ Corona~ 0.998    0.978     1.02  8.20e- 1 -2.36e-3 FALSE  
+ 2 p26063       cvd_~ Ischem~ 1.05     1.01      1.09  2.41e- 2  4.76e-2 FALSE  
+ 3 p26063       cvd_~ Heart ~ 0.999    0.968     1.03  9.59e- 1 -8.18e-4 FALSE  
+ 4 p26063       t2dm  Type 2~ 0.991    0.966     1.02  4.61e- 1 -9.32e-3 FALSE  
+ 5 p26063       ckd   Chroni~ 1.02     0.997     1.05  8.30e- 2  2.34e-2 FALSE  
+ 6 p26063       death All-ca~ 1.03     1.01      1.05  4.97e- 3  2.83e-2 FALSE  
+ 7 p26152       cvd_~ Corona~ 0.953    0.932     0.973 1.05e- 5 -4.86e-2 FALSE  
+ 8 p26152       cvd_~ Ischem~ 0.972    0.929     1.02  2.17e- 1 -2.86e-2 FALSE  
+ 9 p26152       cvd_~ Heart ~ 0.985    0.954     1.02  3.72e- 1 -1.48e-2 FALSE  
+10 p26152       t2dm  Type 2~ 0.905    0.880     0.931 5.09e-12 -9.96e-2 FALSE  
+11 p26152       ckd   Chroni~ 0.864    0.836     0.893 4.49e-18 -1.46e-1 FALSE  
+12 p26152       death All-ca~ 0.960    0.940     0.981 2.41e- 4 -4.07e-2 FALSE  
+13 p26150       cvd_~ Corona~ 0.982    0.961     1.00  9.74e- 2 -1.84e-2 FALSE  
+14 p26150       cvd_~ Ischem~ 1.05     1.02      1.09  5.05e- 3  5.32e-2 FALSE  
+15 p26150       cvd_~ Heart ~ 1.04     1.01      1.07  1.91e- 2  3.56e-2 FALSE  
+16 p26150       t2dm  Type 2~ 1.01     0.981     1.03  5.95e- 1  6.95e-3 FALSE  
+17 p26150       ckd   Chroni~ 1.03     1.00      1.05  4.86e- 2  2.64e-2 FALSE  
+18 p26150       death All-ca~ 1.04     1.02      1.05  2.52e- 4  3.46e-2 FALSE  
+19 p26153       cvd_~ Corona~ 0.954    0.931     0.977 1.16e- 4 -4.75e-2 FALSE  
+20 p26153       cvd_~ Ischem~ 0.975    0.927     1.02  3.13e- 1 -2.56e-2 FALSE  
+21 p26153       cvd_~ Heart ~ 0.935    0.899     0.973 8.47e- 4 -6.68e-2 FALSE  
+22 p26153       t2dm  Type 2~ 0.869    0.840     0.899 5.95e-16 -1.40e-1 FALSE  
+23 p26153       ckd   Chroni~ 0.888    0.857     0.920 7.31e-11 -1.19e-1 FALSE  
+24 p26153       death All-ca~ 0.954    0.932     0.978 1.41e- 4 -4.67e-2 FALSE  
+25 p26067       cvd_~ Corona~ 0.988    0.968     1.01  2.59e- 1 -1.18e-2 FALSE  
+26 p26067       cvd_~ Ischem~ 1.04     1.000     1.09  5.18e- 2  4.16e-2 FALSE  
+27 p26067       cvd_~ Heart ~ 0.999    0.966     1.03  9.32e- 1 -1.43e-3 FALSE  
+28 p26067       t2dm  Type 2~ 0.970    0.947     0.994 1.58e- 2 -3.03e-2 FALSE  
+29 p26067       ckd   Chroni~ 0.946    0.916     0.977 6.83e- 4 -5.55e-2 FALSE  
+30 p26067       death All-ca~ 1.02     0.999     1.04  5.85e- 2  2.01e-2 FALSE  
+31 oil          cvd_~ Corona~ 1.01     0.990     1.03  3.11e- 1  1.07e-2 FALSE  
+32 oil          cvd_~ Ischem~ 1.01     0.968     1.06  6.20e- 1  1.10e-2 FALSE  
+33 oil          cvd_~ Heart ~ 1.01     0.980     1.04  4.91e- 1  1.11e-2 FALSE  
+34 oil          t2dm  Type 2~ 1.01     0.987     1.04  3.68e- 1  1.14e-2 FALSE  
+35 oil          ckd   Chroni~ 1.03     1.00      1.06  3.75e- 2  2.77e-2 FALSE  
+36 oil          death All-ca~ 1.02     1.000     1.04  5.38e- 2  2.00e-2 FALSE  
+37 p26062       cvd_~ Corona~ 1.00     0.983     1.02  7.34e- 1  3.51e-3 FALSE  
+38 p26062       cvd_~ Ischem~ 1.04     0.997     1.08  7.39e- 2  3.54e-2 FALSE  
+39 p26062       cvd_~ Heart ~ 1.01     0.979     1.04  5.63e- 1  8.97e-3 FALSE  
+40 p26062       t2dm  Type 2~ 1.04     1.02      1.07  1.73e- 5  4.39e-2 FALSE  
+41 p26062       ckd   Chroni~ 1.01     0.987     1.04  3.49e- 1  1.23e-2 FALSE  
+42 p26062       death All-ca~ 1.01     0.989     1.03  3.74e- 1  9.09e-3 FALSE  
+43 p26138       cvd_~ Corona~ 1.01     0.986     1.02  5.81e- 1  5.37e-3 FALSE  
+44 p26138       cvd_~ Ischem~ 1.03     0.995     1.07  9.24e- 2  3.31e-2 FALSE  
+45 p26138       cvd_~ Heart ~ 1.01     0.980     1.04  5.25e- 1  9.53e-3 FALSE  
+46 p26138       t2dm  Type 2~ 0.988    0.965     1.01  3.01e- 1 -1.23e-2 FALSE  
+47 p26138       ckd   Chroni~ 1.01     0.986     1.04  3.93e- 1  1.11e-2 FALSE  
+48 p26138       death All-ca~ 1.02     1.00      1.04  3.94e- 2  1.95e-2 FALSE  
+49 sauce.hummus cvd_~ Corona~ 0.978    0.953     1.00  9.11e- 2 -2.22e-2 TRUE   
+50 sauce.hummus cvd_~ Ischem~ 0.955    0.902     1.01  1.21e- 1 -4.57e-2 TRUE   
+# i 70 more rows
+# i 4 more variables: in_maha <lgl>, origin <chr>, origin2 <chr>,
+#   item_label <chr>
+There were 44 warnings (use warnings() to see them)
+MAHA ygb assoc complete

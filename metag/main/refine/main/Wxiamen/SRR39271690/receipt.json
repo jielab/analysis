@@ -1,0 +1,29 @@
+{
+  "amr": "not_run",
+  "amr_ambiguous_pairs": "NA",
+  "amr_engine": "NA",
+  "amr_marker_sha256": "NA",
+  "amr_tested_families": "NA",
+  "baseline_key": "af51bdc53fb356047b7894dc1983ae6e1bd98f1e9f193e898c846058c6c04323",
+  "blast": "not_run",
+  "blast_db_id": "NA",
+  "blast_pairs_per_bin": "NA",
+  "format": "metag-refine-v2",
+  "input_pairs": 1543277,
+  "library_type": "unknown",
+  "refine_version": "b8d61825ab1bc8c5407425428f83684137c306b3f35d8ab5e130631ff258ad6a",
+  "sample": "Wxiamen/SRR39271690",
+  "sample_type": "unknown",
+  "split_database": "517413916fb7977ebd433a287a5d1a1af9c22a5390dce40213e43de313c5013c",
+  "split_method": "9b5ce9f0f51e94d0d89c18112ab186fcc96df9fadeea6fbe3729c7e8a618e81c",
+  "split_sha256": "13329fc87e7bb7020840423adc4ec4a5ce12992deb59f8ae1b50a82271d62478",
+  "state": "complete",
+  "table_hashes": {
+    "refine_amr": "4880fae868be6b881934abdadb8815798b87bb2e0adaebe2d955111d11d4f4a1",
+    "refine_blast": "2c130e3d6fa09a5e4639ad8d118e6bb248ed6641a5f0a3f6100e6280031f3e86",
+    "refine_sources": "955f5033bc40eab728867dae7389637e8dfc16cda1d1b58af36d0dfb5de00432",
+    "refine_status": "05d500651f0503a180dc3a97a00b2583ecce5567be6b0e6e03975cc1111313f2",
+    "refine_virus": "c0f07f7bf870de3b8b518297ed7087ecef0c08ee7c90bdfc871f9650fc2b650c"
+  },
+  "legacy_baseline_key": "0482dcdc44b8e1d2200d804acf597051f73014318fe416ce939e3578992c51d6"
+}

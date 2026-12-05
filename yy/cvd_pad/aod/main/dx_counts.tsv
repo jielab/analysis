@@ -1,0 +1,7 @@
+trait	dx	cohort_N	after_censor	same_day	control	incident	prevalent	excluded_year1	uncertain	invalid_followup	unavailable	endpoint_sha256	short_followup
+cvd_pad	icd	502353	0	0	494513	6061	1362	0	0	417	0	10b129166d4faafe29cccd43f3ab329b4f25f2b42fafce987dca8e0f5f5f24b7	0
+cvd_pad	ref	502353	93	0	486563	9669	5699	0	5	417	0	10b129166d4faafe29cccd43f3ab329b4f25f2b42fafce987dca8e0f5f5f24b7	0
+cvd_pad	any	502353	93	1	486457	9680	5700	0	99	417	0	10b129166d4faafe29cccd43f3ab329b4f25f2b42fafce987dca8e0f5f5f24b7	0
+cvd_pad	excl.icd.b+1	502353	0	0	494513	5825	1362	236	0	417	0	10b129166d4faafe29cccd43f3ab329b4f25f2b42fafce987dca8e0f5f5f24b7	0
+cvd_pad	excl.ref.b+1	502353	93	0	486563	9143	5699	526	5	417	0	10b129166d4faafe29cccd43f3ab329b4f25f2b42fafce987dca8e0f5f5f24b7	0
+cvd_pad	excl.any.b+1	502353	93	1	485443	9124	5700	538	117	417	0	8cb6e783f982f75e7b6f8a6704de12d513ace44f5206c1bb1fd56b3b6af745ec	1014

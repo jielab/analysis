@@ -1,0 +1,60 @@
+[EXEC] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/le8/f/manuscript_figures.py --trait-dir /work/sph-huangj/analysis/le8/cvd_hfail --biom prot,met
+/work/sph-huangj/analysis/le8/cvd_hfail: Fig1–Fig5 and Figs1–Figs3 with individually paired .out.xlsx workbooks
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u25a>
+Subject: Job 4466941: <le8.paper.cvd_hfail> in cluster <qmhpc> Done
+
+Job <le8.paper.cvd_hfail> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Thu Dec  3 00:18:08 2026
+Job was executed on host(s) <b07u25a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Thu Dec  3 00:18:10 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/le8> was used as the working directory.
+Started at Thu Dec  3 00:18:10 2026
+Terminated at Thu Dec  3 00:19:01 2026
+Results reported at Thu Dec  3 00:19:01 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J le8.paper.cvd_hfail.2
+#BSUB -q 33
+#BSUB -n 1
+#BSUB -R "span[hosts=1]"
+#BSUB -o /work/sph-huangj/analysis/le8/paper/jobs/run/logs/paper.cvd_hfail.%J.out
+#BSUB -e /work/sph-huangj/analysis/le8/paper/jobs/run/logs/paper.cvd_hfail.%J.err
+set -euo pipefail
+umask 077
+[[ -n "${LSB_JOBID:-}" ]] || exit 2
+[[ ${LSB_DJOB_NUMPROC:-0} -ge 1 ]] || exit 2
+source /work/sph-huangj/scripts/0f/0os.sh
+# Dependencies: (none)
+# Scientific command: /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/le8/f/manuscript_figures.py --trait-dir /work/sph-huangj/analysis/le8/cvd_hfail --biom prot,met
+exec /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/le8/f/le8_scheduler.py worker --plan /work/sph-huangj/analysis/le8/paper/jobs/run/plan.json --key paper.cvd_hfail
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   13.66 sec.
+    Max Memory :                                 400 MB
+    Average Memory :                             183.50 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                6
+    Run time :                                   51 sec.
+    Turnaround time :                            53 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/le8/paper/jobs/run/logs/paper.cvd_hfail.4466941.err> for stderr output of this job.
+

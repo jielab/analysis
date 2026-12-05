@@ -1,0 +1,3 @@
+id	label	n	pct	train_n	test_n	days_median	bouts_median	span_years_median	active_fraction_median	post_index_active_fraction_median	early_active_fraction_median	late_active_fraction_median	late_minus_early_median	recency_days_median	max_gap_days_median	hospital_fraction_median	margin_median
+C1	单一日期为主	14595	97.8086047446723	10888	3707	1.0	1.0	0.0	0.125	0.0	0.0	0.0	0.0	729.0	3.0		0.9998742053156079
+C2	间歇再现 · 低密度	327	2.191395255327704	242	85	3.0	2.0	1.3004791238877482	0.25	0.14285714285714285	0.0	0.25	0.25	254.0	445.0		0.9828300672256951

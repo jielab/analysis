@@ -1,0 +1,25 @@
+trait	stratum	counterpart	positive	negative	auc	lower	upper	valid_draws
+cvd_cad	All	mi	118	370	0.7458543289051763	0.6952054262204402	0.7917351316181428	1000
+cvd_cad	Without first-year counterpart	mi	110	269	0.7233186887461981	0.6675455699349889	0.7749254062549624	1000
+cvd_cad	Baseline CAD REF negative	mi	0	370				0
+cvd_cad	Baseline CAD REF positive	mi	118	0				0
+mi	All	cvd_cad	13	110	0.8188811188811189	0.6982079646017699	0.9156569070137328	1000
+mi	Without first-year counterpart	cvd_cad	8	5	0.275	0.0	0.6190476190476191	998
+mi	Baseline CAD REF negative	cvd_cad	0	102				0
+mi	Baseline CAD REF positive	cvd_cad	13	8	0.2692307692307692	0.04403511404561825	0.548125	1000
+cvd_afib	All	cvd_cad	40	196	0.6336734693877552	0.5463803267045455	0.7249620563212196	1000
+cvd_afib	Without first-year counterpart	cvd_cad	33	172	0.6055320648343904	0.49203788642418134	0.7055655391120508	1000
+cvd_afib	Baseline CAD REF negative	cvd_cad	32	156	0.6237980769230769	0.5211006990515505	0.7298248271181739	1000
+cvd_afib	Baseline CAD REF positive	cvd_cad	8	40	0.646875	0.47216085271317826	0.8059461450086449	1000
+cvd_hfail	All	cvd_cad	4	77				0
+cvd_hfail	Without first-year counterpart	cvd_cad	4	51				0
+cvd_hfail	Baseline CAD REF negative	cvd_cad	1	42				0
+cvd_hfail	Baseline CAD REF positive	cvd_cad	3	35				0
+cvd_pad	All	cvd_cad	7	42	0.7210884353741497	0.5090239605355884	0.9015489272632128	999
+cvd_pad	Without first-year counterpart	cvd_cad	6	37	0.7252252252252253	0.4880952380952381	0.9285943223443224	1000
+cvd_pad	Baseline CAD REF negative	cvd_cad	2	32				0
+cvd_pad	Baseline CAD REF positive	cvd_cad	5	10	0.5	0.14814814814814814	0.8333333333333334	998
+cvd_stroke_i	All	cvd_cad	1	51				0
+cvd_stroke_i	Without first-year counterpart	cvd_cad	1	49				0
+cvd_stroke_i	Baseline CAD REF negative	cvd_cad	1	41				0
+cvd_stroke_i	Baseline CAD REF positive	cvd_cad	0	10				0

@@ -1,0 +1,43 @@
+excl.any.b+1_state	any_prior	any_undated	any_first_source	any_early_sources	N
+control	False	False			477721
+control	False	False	death		475
+control	False	False	icd10		4
+control	False	False	self_report		22
+excluded_year1	False	False	death	death	19
+excluded_year1	False	False	gp	gp	49
+excluded_year1	False	False	gp	gp|self_report	1
+excluded_year1	False	False	gp	icd10|gp	13
+excluded_year1	False	False	icd10	icd10	363
+excluded_year1	False	False	icd10	icd10|death	8
+excluded_year1	False	False	icd10	icd10|gp	11
+excluded_year1	False	False	icd10	icd10|self_report	1
+excluded_year1	False	False	icd10|gp	icd10|gp	3
+excluded_year1	False	False	self_report	self_report	6
+incident	False	False	death		762
+incident	False	False	gp		700
+incident	False	False	icd10		17896
+incident	False	False	icd10|death		16
+incident	False	False	icd10|gp		56
+incident	False	False	self_report		84
+invalid_followup	False	False			417
+prevalent	True	False	gp		417
+prevalent	True	False	gp	death	1
+prevalent	True	False	gp	icd10	21
+prevalent	True	False	gp	self_report	2
+prevalent	True	False	icd10		1974
+prevalent	True	False	icd10	death	12
+prevalent	True	False	icd10	gp	9
+prevalent	True	False	icd10	self_report	1
+prevalent	True	False	icd10|gp		38
+prevalent	True	False	icd10|gp	death	1
+prevalent	True	False	icd9		19
+prevalent	True	False	icd9|gp		1
+prevalent	True	False	self_report		243
+prevalent	True	False	self_report	death	1
+prevalent	True	False	self_report	gp	1
+prevalent	True	False	self_report	icd10	6
+prevalent	True	True	gp		1
+prevalent	True	True	icd10		4
+short_followup	False	False			962
+uncertain	False	True			5
+uncertain	False	True	icd10		7

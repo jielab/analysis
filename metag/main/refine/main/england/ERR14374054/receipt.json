@@ -1,0 +1,29 @@
+{
+  "amr": "not_run",
+  "amr_ambiguous_pairs": "NA",
+  "amr_engine": "NA",
+  "amr_marker_sha256": "NA",
+  "amr_tested_families": "NA",
+  "baseline_key": "af51bdc53fb356047b7894dc1983ae6e1bd98f1e9f193e898c846058c6c04323",
+  "blast": "not_run",
+  "blast_db_id": "NA",
+  "blast_pairs_per_bin": "NA",
+  "format": "metag-refine-v2",
+  "input_pairs": 42896192,
+  "library_type": "unknown",
+  "refine_version": "b8d61825ab1bc8c5407425428f83684137c306b3f35d8ab5e130631ff258ad6a",
+  "sample": "england/ERR14374054",
+  "sample_type": "unknown",
+  "split_database": "517413916fb7977ebd433a287a5d1a1af9c22a5390dce40213e43de313c5013c",
+  "split_method": "9b5ce9f0f51e94d0d89c18112ab186fcc96df9fadeea6fbe3729c7e8a618e81c",
+  "split_sha256": "f999d6e2ba5a858f1071a93f747fb8aed1625d92642066b69edbe99cbc5403d5",
+  "state": "complete",
+  "table_hashes": {
+    "refine_amr": "4880fae868be6b881934abdadb8815798b87bb2e0adaebe2d955111d11d4f4a1",
+    "refine_blast": "2c130e3d6fa09a5e4639ad8d118e6bb248ed6641a5f0a3f6100e6280031f3e86",
+    "refine_sources": "ebd7392225c22136ede7cdbe6d7a30ce8a2bb46208b0fbcb677a330b556025e8",
+    "refine_status": "6a8454a07222e30694012c9f5e886ba38a3ff9b9c2429db9b9f0dfc5ddff33e8",
+    "refine_virus": "bf95e7593712236bc0f6ff1f42d6a04281191a014c65a53e4d36006229120668"
+  },
+  "legacy_baseline_key": "0482dcdc44b8e1d2200d804acf597051f73014318fe416ce939e3578992c51d6"
+}
