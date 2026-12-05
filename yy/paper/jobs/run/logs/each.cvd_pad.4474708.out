@@ -3,15 +3,15 @@ cvd_pad: /work/sph-huangj/analysis/yy/paper/cvd_pad
 
 ------------------------------------------------------------
 Sender: LSF System <lsfadmin@r13n25>
-Subject: Job 4474494: <yy.each.cvd_pad> in cluster <qmhpc> Done
+Subject: Job 4474708: <yy.each.cvd_pad> in cluster <qmhpc> Done
 
-Job <yy.each.cvd_pad> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 15:30:50 2026
-Job was executed on host(s) <r13n25>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 15:30:51 2026
+Job <yy.each.cvd_pad> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 17:40:51 2026
+Job was executed on host(s) <r13n25>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 17:40:53 2026
 </work/sph-huangj> was used as the home directory.
 </work/sph-huangj/scripts/yy> was used as the working directory.
-Started at Sat Dec  5 15:30:51 2026
-Terminated at Sat Dec  5 15:31:48 2026
-Results reported at Sat Dec  5 15:31:48 2026
+Started at Sat Dec  5 17:40:53 2026
+Terminated at Sat Dec  5 17:41:50 2026
+Results reported at Sat Dec  5 17:41:50 2026
 
 Your job looked like:
 
@@ -39,16 +39,16 @@ Successfully completed.
 
 Resource usage summary:
 
-    CPU time :                                   33.54 sec.
-    Max Memory :                                 362 MB
-    Average Memory :                             224.30 MB
+    CPU time :                                   32.70 sec.
+    Max Memory :                                 921 MB
+    Average Memory :                             316.30 MB
     Total Requested Memory :                     -
     Delta Memory :                               -
     Max Swap :                                   -
     Max Processes :                              5
     Max Threads :                                8
-    Run time :                                   53 sec.
-    Turnaround time :                            58 sec.
+    Run time :                                   57 sec.
+    Turnaround time :                            59 sec.
 
 The output (if any) is above this job summary.
 
@@ -56,5 +56,5 @@ The output (if any) is above this job summary.
 
 PS:
 
-Read file </work/sph-huangj/analysis/yy/paper/jobs/run/logs/each.cvd_pad.4474494.err> for stderr output of this job.
+Read file </work/sph-huangj/analysis/yy/paper/jobs/run/logs/each.cvd_pad.4474708.err> for stderr output of this job.
 

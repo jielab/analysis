@@ -1,11 +1,11 @@
 {
   "completion_contract": "process_exit_only",
-  "ended": "2026-12-05T07:31:44.858785+00:00",
-  "job_id": "4474496",
+  "ended": "2026-12-05T09:41:50.294286+00:00",
+  "job_id": "4474710",
   "key": "each.cvd_hfail",
-  "pid": 1739231,
+  "pid": 1747803,
   "plan_sha256": "981317019d7c18315c81595af09b5da25db2ec88ff2524600bb6feb0f5dc6707",
   "returncode": 0,
-  "started": "2026-12-05T07:30:52.742122+00:00",
+  "started": "2026-12-05T09:40:55.715511+00:00",
   "status": "DONE"
 }

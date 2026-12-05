@@ -1,18 +1,18 @@
 [EXEC] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/ehj_publish.py --analysis-root /work/sph-huangj/analysis/yy --r-bin /work/sph-huangj/scripts/0f/0os.r.sh --bootstrap 1000
-cvd_cad: /work/sph-huangj/analysis/yy/paper/tmp025aquu2/article
+cvd_cad: /work/sph-huangj/analysis/yy/paper/tmpcbalpv0e/article
 Six-outcome EHJ article: /work/sph-huangj/analysis/yy/paper/ehj
 
 ------------------------------------------------------------
-Sender: LSF System <lsfadmin@r13n25>
-Subject: Job 4474498: <yy.ehj> in cluster <qmhpc> Done
+Sender: LSF System <lsfadmin@b08u16a>
+Subject: Job 4474712: <yy.ehj> in cluster <qmhpc> Done
 
-Job <yy.ehj> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 15:30:50 2026
-Job was executed on host(s) <r13n25>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 15:31:55 2026
+Job <yy.ehj> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 17:40:52 2026
+Job was executed on host(s) <b08u16a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 17:41:54 2026
 </work/sph-huangj> was used as the home directory.
 </work/sph-huangj/scripts/yy> was used as the working directory.
-Started at Sat Dec  5 15:31:55 2026
-Terminated at Sat Dec  5 15:33:20 2026
-Results reported at Sat Dec  5 15:33:20 2026
+Started at Sat Dec  5 17:41:54 2026
+Terminated at Sat Dec  5 17:43:25 2026
+Results reported at Sat Dec  5 17:43:25 2026
 
 Your job looked like:
 
@@ -40,16 +40,16 @@ Successfully completed.
 
 Resource usage summary:
 
-    CPU time :                                   67.89 sec.
-    Max Memory :                                 704 MB
-    Average Memory :                             431.15 MB
+    CPU time :                                   75.32 sec.
+    Max Memory :                                 661 MB
+    Average Memory :                             451.79 MB
     Total Requested Memory :                     -
     Delta Memory :                               -
     Max Swap :                                   -
     Max Processes :                              6
     Max Threads :                                10
-    Run time :                                   92 sec.
-    Turnaround time :                            150 sec.
+    Run time :                                   89 sec.
+    Turnaround time :                            153 sec.
 
 The output (if any) is above this job summary.
 
@@ -57,5 +57,5 @@ The output (if any) is above this job summary.
 
 PS:
 
-Read file </work/sph-huangj/analysis/yy/paper/jobs/run/logs/ehj.4474498.err> for stderr output of this job.
+Read file </work/sph-huangj/analysis/yy/paper/jobs/run/logs/ehj.4474712.err> for stderr output of this job.
 

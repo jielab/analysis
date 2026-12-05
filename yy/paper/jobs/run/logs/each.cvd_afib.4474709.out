@@ -3,15 +3,15 @@ cvd_afib: /work/sph-huangj/analysis/yy/paper/cvd_afib
 
 ------------------------------------------------------------
 Sender: LSF System <lsfadmin@r13n25>
-Subject: Job 4474495: <yy.each.cvd_afib> in cluster <qmhpc> Done
+Subject: Job 4474709: <yy.each.cvd_afib> in cluster <qmhpc> Done
 
-Job <yy.each.cvd_afib> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 15:30:50 2026
-Job was executed on host(s) <r13n25>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 15:30:51 2026
+Job <yy.each.cvd_afib> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 17:40:51 2026
+Job was executed on host(s) <r13n25>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 17:40:55 2026
 </work/sph-huangj> was used as the home directory.
 </work/sph-huangj/scripts/yy> was used as the working directory.
-Started at Sat Dec  5 15:30:51 2026
-Terminated at Sat Dec  5 15:31:44 2026
-Results reported at Sat Dec  5 15:31:44 2026
+Started at Sat Dec  5 17:40:55 2026
+Terminated at Sat Dec  5 17:41:54 2026
+Results reported at Sat Dec  5 17:41:54 2026
 
 Your job looked like:
 
@@ -39,16 +39,16 @@ Successfully completed.
 
 Resource usage summary:
 
-    CPU time :                                   33.66 sec.
-    Max Memory :                                 362 MB
-    Average Memory :                             260.90 MB
+    CPU time :                                   32.43 sec.
+    Max Memory :                                 928 MB
+    Average Memory :                             297.00 MB
     Total Requested Memory :                     -
     Delta Memory :                               -
     Max Swap :                                   -
     Max Processes :                              5
     Max Threads :                                8
-    Run time :                                   53 sec.
-    Turnaround time :                            54 sec.
+    Run time :                                   57 sec.
+    Turnaround time :                            63 sec.
 
 The output (if any) is above this job summary.
 
@@ -56,5 +56,5 @@ The output (if any) is above this job summary.
 
 PS:
 
-Read file </work/sph-huangj/analysis/yy/paper/jobs/run/logs/each.cvd_afib.4474495.err> for stderr output of this job.
+Read file </work/sph-huangj/analysis/yy/paper/jobs/run/logs/each.cvd_afib.4474709.err> for stderr output of this job.
 
