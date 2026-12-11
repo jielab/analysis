@@ -1,0 +1,4 @@
+split	prepared	usable_for_world	exactly_two_clinical_days	at_least_three_clinical_days	eligible_landmarks	excluded
+test	74968	74963	8009	50449	58458	16510
+train	351777	351749	38069	236433	274502	77275
+validation	75191	75182	8292	50399	58691	16500

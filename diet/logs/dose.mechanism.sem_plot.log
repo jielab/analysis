@@ -1,0 +1,27 @@
+2026-12-03T12:18:56+00:00
+/work/sph-huangj/scripts/0f/0os.r.sh /work/sph-huangj/scripts/diet/dose/adapter.R
+DOSE mechanism/sem_plot
+       marker    std.all residual_variance improper
+          SII  0.9867765        0.02668914    FALSE
+          NLR  0.8915007        0.20611401    FALSE
+      bc_NEUT  0.6336814        0.56877914    FALSE
+  M_HDL_C.pct  0.9766407        0.04873824    FALSE
+ S_HDL_TG.pct -0.9485211        0.10323653    FALSE
+ M_HDL_CE.pct  0.9445107        0.11863646    FALSE
+Plots and selection audit saved to: /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/sem/M2_Cox/all_met_all_inf/plots
+       marker    std.all residual_variance improper
+          SII  0.9884259        0.02338038    FALSE
+          NLR  0.8907172        0.20750025    FALSE
+      bc_NEUT  0.6297466        0.57341977    FALSE
+ S_HDL_TG.pct -0.8938392        0.19379799    FALSE
+ L_LDL_TG.pct -0.8463257        0.29512534    FALSE
+    IDL_C.pct  0.8384819        0.30857357    FALSE
+Plots and selection audit saved to: /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/sem/M2_Cox/top10_met_all_inf/plots
+     marker    std.all residual_variance improper
+        SII  0.9842002        0.03184293    FALSE
+        NLR  0.8946700        0.20045446    FALSE
+    bc_NEUT  0.6288570        0.57447512    FALSE
+      GlycA  0.7340617        0.46307917    FALSE
+ Creatinine  0.5142343        0.58035598    FALSE
+ IDL_CE.pct -0.4782342        0.74063599    FALSE
+Plots and selection audit saved to: /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/sem/M2_Cox/top5_met_all_inf/plots

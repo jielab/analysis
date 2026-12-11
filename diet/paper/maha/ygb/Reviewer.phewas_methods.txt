@@ -1,0 +1,4 @@
+Raw P preserved; BH FDR computed separately for each score.
+Main figure uses common phecodes, raw P for significance, and score-specific linear compression above 10. Supplementary comparison uses the shared scale.
+P=0 is retained in p_raw and flagged; logp uses .Machine$double.xmin for underflow.
+Input signature: 883d0ee42b8b49fa42b42dbfe0db12f4

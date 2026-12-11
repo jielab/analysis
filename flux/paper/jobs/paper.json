@@ -1,0 +1,18 @@
+{
+  "paper": {
+    "argv": [
+      "bsub"
+    ],
+    "command_sha256": "21ab7c7189ca3359e084dcd19b778a339f7bf63779868f7219793d38e6af2949",
+    "dependency": "",
+    "finished_at": "2026-12-07T00:50:42.582433+00:00",
+    "job_id": "4479964",
+    "output_format": 2,
+    "returncode": 0,
+    "status": "submitted",
+    "stderr": "",
+    "stdout": "Job <4479964> is submitted to queue <33>.\n",
+    "submitted_at": "2026-12-07T00:50:42.530667+00:00",
+    "timeout_seconds": 300.0
+  }
+}

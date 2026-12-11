@@ -1,0 +1,52 @@
+[fit] independent model processes=3; native threads/process=1
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n23>
+Subject: Job 4465080: <brics.t2dm.csx> in cluster <qmhpc> Done
+
+Job <brics.t2dm.csx> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:20 2026
+Job was executed on host(s) <3*r13n23>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 19:23:00 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec  2 19:23:00 2026
+Terminated at Wed Dec  2 19:28:30 2026
+Results reported at Wed Dec  2 19:28:30 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=3
+export OMP_NUM_THREADS=3
+export MKL_NUM_THREADS=3
+export NUMEXPR_NUM_THREADS=3
+export WORKFLOW_CORES=3
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run t2dm csx
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   641.07 sec.
+    Max Memory :                                 4750 MB
+    Average Memory :                             3099.33 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              8
+    Max Threads :                                21
+    Run time :                                   328 sec.
+    Turnaround time :                            12850 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.t2dm.csx.4465080.err> for stderr output of this job.
+

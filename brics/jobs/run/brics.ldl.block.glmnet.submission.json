@@ -1,0 +1,28 @@
+{
+  "status": "submitted",
+  "argv": [
+    "bsub",
+    "-J",
+    "brics.ldl.block.glmnet",
+    "-n",
+    "40",
+    "-R",
+    "span[hosts=1]",
+    "-oo",
+    "/work/sph-huangj/analysis/brics/logs/run/brics.ldl.block.glmnet.%J.out",
+    "-eo",
+    "/work/sph-huangj/analysis/brics/logs/run/brics.ldl.block.glmnet.%J.err",
+    "-q",
+    "33",
+    "-w",
+    "done(4465062) && done(4465060)"
+  ],
+  "submitted_at": "2026-12-02T07:54:11.436477+00:00",
+  "job_id": "4465064",
+  "returncode": 0,
+  "stdout": "Job <4465064> is submitted to queue <33>.\n",
+  "stderr": "",
+  "timeout_seconds": 300.0,
+  "command_sha256": "be072ca269e0ea0d9f648ef245e4e4ec7265df4dff4d9ae6b6894e300e2c252d",
+  "finished_at": "2026-12-02T07:54:11.828605+00:00"
+}

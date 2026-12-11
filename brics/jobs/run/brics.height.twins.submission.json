@@ -1,0 +1,28 @@
+{
+  "status": "submitted",
+  "argv": [
+    "bsub",
+    "-J",
+    "brics.height.twins",
+    "-n",
+    "8",
+    "-R",
+    "span[hosts=1]",
+    "-oo",
+    "/work/sph-huangj/analysis/brics/logs/run/brics.height.twins.%J.out",
+    "-eo",
+    "/work/sph-huangj/analysis/brics/logs/run/brics.height.twins.%J.err",
+    "-q",
+    "33",
+    "-w",
+    "done(4465039)"
+  ],
+  "submitted_at": "2026-12-02T07:54:06.887426+00:00",
+  "job_id": "4465053",
+  "returncode": 0,
+  "stdout": "Job <4465053> is submitted to queue <33>.\n",
+  "stderr": "",
+  "timeout_seconds": 300.0,
+  "command_sha256": "adda83d84e570f13cfab59c4e25ae564d37a4168087d31c923195ac20fd721e6",
+  "finished_at": "2026-12-02T07:54:07.007910+00:00"
+}

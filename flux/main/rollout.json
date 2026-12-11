@@ -1,0 +1,253 @@
+{
+  "particles": 8,
+  "horizons": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    18.0,
+    19.0,
+    20.0
+  ],
+  "max_events": null,
+  "trajectories": 467664,
+  "truncated_trajectories": 0,
+  "absorbing_deaths": 88335,
+  "simulated_events": 11514330,
+  "unknown_events": 2446,
+  "horizon_status": {
+    "1": {
+      "horizon_years": 1.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "2": {
+      "horizon_years": 2.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "3": {
+      "horizon_years": 3.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "4": {
+      "horizon_years": 4.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "5": {
+      "horizon_years": 5.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "6": {
+      "horizon_years": 6.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "7": {
+      "horizon_years": 7.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "8": {
+      "horizon_years": 8.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "9": {
+      "horizon_years": 9.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "10": {
+      "horizon_years": 10.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "11": {
+      "horizon_years": 11.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "12": {
+      "horizon_years": 12.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "13": {
+      "horizon_years": 13.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "14": {
+      "horizon_years": 14.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "15": {
+      "horizon_years": 15.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "16": {
+      "horizon_years": 16.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "17": {
+      "horizon_years": 17.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "18": {
+      "horizon_years": 18.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "19": {
+      "horizon_years": 19.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    },
+    "20": {
+      "horizon_years": 20.0,
+      "completed_trajectories": 467664,
+      "incomplete_trajectories": 0,
+      "completed_participants": 58458,
+      "affected_participants": 0,
+      "status": "complete",
+      "performance_reported": true
+    }
+  },
+  "unsupported_endpoints": [],
+  "supported_endpoint_count": 1541,
+  "unsupported_endpoint_reason": "No generatable vocabulary token maps to this endpoint.",
+  "truncation_policy": "Incomplete person/horizon scores are NaN; cohort performance is withheld whenever any trajectory is incomplete at that horizon. Completed shorter horizons remain eligible.",
+  "calibration_validation_n": 50000,
+  "temperature": 1.0,
+  "no_observed_post_landmark_input": true,
+  "risk_key": "de646d7de71b5034e4296031d81f0c805e67f47dda0906809e92c8c02334060e",
+  "config": {
+    "particles": 8,
+    "horizons": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "max_events": null,
+    "batch_size": 16,
+    "min_interval_days": 1.0,
+    "calibration_batches": 100,
+    "max_calibration_events": 50000
+  },
+  "score_definition": "Mean across particles of 1 minus product of (1 minus conditional endpoint probability) at generated arrivals through horizon; death is absorbing.",
+  "interpretation": "Particle-average conditional-incidence ranking scores; not calibrated lifetime or treatment-effect probabilities."
+}

@@ -1,0 +1,52 @@
+[disco] OOF processes=5; native threads/process=1
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n46>
+Subject: Job 4465061: <brics.ldl.disco> in cluster <qmhpc> Done
+
+Job <brics.ldl.disco> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:10 2026
+Job was executed on host(s) <8*r13n46>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 19:17:45 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec  2 19:17:45 2026
+Terminated at Wed Dec  2 19:20:57 2026
+Results reported at Wed Dec  2 19:20:57 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=8
+export OMP_NUM_THREADS=8
+export MKL_NUM_THREADS=8
+export NUMEXPR_NUM_THREADS=8
+export WORKFLOW_CORES=8
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run ldl disco
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   212.00 sec.
+    Max Memory :                                 4452 MB
+    Average Memory :                             2445.07 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              10
+    Max Threads :                                40
+    Run time :                                   190 sec.
+    Turnaround time :                            12407 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.ldl.disco.4465061.err> for stderr output of this job.
+

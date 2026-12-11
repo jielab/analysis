@@ -1,0 +1,51 @@
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n12>
+Subject: Job 4465085: <brics.t2dm.block.glmnet.disco> in cluster <qmhpc> Done
+
+Job <brics.t2dm.block.glmnet.disco> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:23 2026
+Job was executed on host(s) <3*r13n12>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 23:25:49 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec  2 23:25:49 2026
+Terminated at Wed Dec  2 23:41:04 2026
+Results reported at Wed Dec  2 23:41:04 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=3
+export OMP_NUM_THREADS=3
+export MKL_NUM_THREADS=3
+export NUMEXPR_NUM_THREADS=3
+export WORKFLOW_CORES=3
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run t2dm block.glmnet.disco
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   955.93 sec.
+    Max Memory :                                 34644 MB
+    Average Memory :                             9876.03 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   2 MB
+    Max Processes :                              7
+    Max Threads :                                13
+    Run time :                                   913 sec.
+    Turnaround time :                            28001 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.t2dm.block.glmnet.disco.4465085.err> for stderr output of this job.
+

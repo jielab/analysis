@@ -1,0 +1,301 @@
+[2026-12-04 10:01:27] train: /work/sph-huangj/analysis/flux
+[2026-12-04 10:02:57] EHR initialization: 2,920,108 training clinical days, 1543 token embeddings
+[flux] CUDA: compiled float32 RK4 and recurrent/KL algebra; first batch includes compilation
+[2026-12-04 10:03:20] World model: 351,749 train participants; 6,076,111 parameters; cuda; effective batch 3072
+[2026-12-04 10:03:20] Recurrent state, attained age and RK4 integration use float32 to preserve small time increments.
+[2026-12-04 10:10:36] train timing through step 10: 43.54 s/update over 10 updates (training only); host wait for DataLoader=1.72 s/update
+[2026-12-04 10:16:19] train timing through step 20: 34.35 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 10:22:01] train timing through step 30: 34.19 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 10:27:44] train timing through step 40: 34.31 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 10:33:26] train timing through step 50: 34.16 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 10:38:42] train step 50/2000; loss=6.9214; validation=5.6725; best=5.6725; validation_seconds=315.7
+[2026-12-04 10:44:28] train timing through step 60: 34.57 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 10:50:14] train timing through step 70: 34.66 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 10:55:56] train timing through step 80: 34.17 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 11:01:33] train timing through step 90: 33.77 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 11:07:07] train timing through step 100: 33.36 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 11:12:00] train step 100/2000; loss=5.3615; validation=4.9504; best=4.9504; validation_seconds=292.3
+[2026-12-04 11:17:30] train timing through step 110: 33.00 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 11:23:35] train timing through step 120: 36.52 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 11:29:13] train timing through step 130: 33.86 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 11:34:47] train timing through step 140: 33.38 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 11:40:23] train timing through step 150: 33.57 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 11:45:13] train step 150/2000; loss=4.7844; validation=4.6258; best=4.6258; validation_seconds=289.9
+[2026-12-04 11:50:48] train timing through step 160: 33.49 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 11:56:20] train timing through step 170: 33.25 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 12:01:52] train timing through step 180: 33.17 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 12:07:24] train timing through step 190: 33.17 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 12:12:55] train timing through step 200: 33.09 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 12:17:42] train step 200/2000; loss=4.5807; validation=4.5186; best=4.5186; validation_seconds=287.5
+[2026-12-04 12:23:15] train timing through step 210: 33.21 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 12:28:51] train timing through step 220: 33.60 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 12:34:10] train timing through step 230: 31.89 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 12:40:31] train timing through step 240: 38.10 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 12:46:04] train timing through step 250: 33.37 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 12:50:52] train step 250/2000; loss=4.4906; validation=4.4743; best=4.4743; validation_seconds=287.0
+[2026-12-04 12:56:27] train timing through step 260: 33.51 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 13:02:01] train timing through step 270: 33.39 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 13:07:31] train timing through step 280: 33.08 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 13:13:04] train timing through step 290: 33.28 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 13:18:37] train timing through step 300: 33.26 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 13:23:28] train step 300/2000; loss=4.4521; validation=4.4405; best=4.4405; validation_seconds=290.8
+[2026-12-04 13:29:00] train timing through step 310: 33.18 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 13:34:36] train timing through step 320: 33.62 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 13:40:12] train timing through step 330: 33.63 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 13:45:49] train timing through step 340: 33.63 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 13:51:51] train timing through step 350: 36.21 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 13:56:36] train step 350/2000; loss=4.4119; validation=4.4127; best=4.4127; validation_seconds=284.7
+[2026-12-04 14:02:08] train timing through step 360: 33.21 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 14:07:40] train timing through step 370: 33.19 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 14:13:15] train timing through step 380: 33.49 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 14:18:50] train timing through step 390: 33.56 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 14:24:25] train timing through step 400: 33.47 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 14:29:14] train step 400/2000; loss=4.3872; validation=4.3954; best=4.3954; validation_seconds=288.7
+[2026-12-04 14:34:50] train timing through step 410: 33.60 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 14:40:25] train timing through step 420: 33.49 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 14:46:01] train timing through step 430: 33.60 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 14:51:40] train timing through step 440: 33.90 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 14:57:15] train timing through step 450: 33.52 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 15:02:13] train step 450/2000; loss=4.3679; validation=4.3802; best=4.3802; validation_seconds=297.5
+[2026-12-04 15:07:28] train timing through step 460: 31.57 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 15:13:51] train timing through step 470: 38.32 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 15:19:31] train timing through step 480: 33.94 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 15:25:08] train timing through step 490: 33.68 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 15:30:47] train timing through step 500: 33.96 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 15:35:39] train step 500/2000; loss=4.3502; validation=4.3618; best=4.3618; validation_seconds=291.5
+[2026-12-04 15:41:18] train timing through step 510: 33.88 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 15:46:54] train timing through step 520: 33.57 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 15:52:35] train timing through step 530: 34.08 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 15:58:10] train timing through step 540: 33.56 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 16:03:44] train timing through step 550: 33.43 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 16:08:34] train step 550/2000; loss=4.3432; validation=4.3528; best=4.3528; validation_seconds=289.4
+[2026-12-04 16:14:09] train timing through step 560: 33.46 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 16:19:48] train timing through step 570: 33.96 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 16:25:51] train timing through step 580: 36.32 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 16:31:25] train timing through step 590: 33.31 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 16:36:57] train timing through step 600: 33.22 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 16:41:47] train step 600/2000; loss=4.3251; validation=4.3420; best=4.3420; validation_seconds=290.3
+[2026-12-04 16:47:28] train timing through step 610: 34.03 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 16:53:00] train timing through step 620: 33.27 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 16:58:33] train timing through step 630: 33.23 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 17:04:08] train timing through step 640: 33.53 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 17:09:42] train timing through step 650: 33.44 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 17:14:33] train step 650/2000; loss=4.3122; validation=4.3383; best=4.3383; validation_seconds=290.6
+[2026-12-04 17:20:09] train timing through step 660: 33.59 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 17:25:44] train timing through step 670: 33.44 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 17:31:22] train timing through step 680: 33.86 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 17:36:39] train timing through step 690: 31.71 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 17:43:01] train timing through step 700: 38.22 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 17:47:50] train step 700/2000; loss=4.3124; validation=4.3347; best=4.3347; validation_seconds=288.3
+[2026-12-04 17:53:28] train timing through step 710: 33.76 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 17:59:06] train timing through step 720: 33.80 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 18:04:41] train timing through step 730: 33.51 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 18:10:13] train timing through step 740: 33.27 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 18:15:50] train timing through step 750: 33.65 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 18:20:48] train step 750/2000; loss=4.3050; validation=4.3286; best=4.3286; validation_seconds=297.7
+[2026-12-04 18:26:24] train timing through step 760: 33.65 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 18:32:02] train timing through step 770: 33.81 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 18:37:38] train timing through step 780: 33.60 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 18:43:14] train timing through step 790: 33.58 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 18:48:49] train timing through step 800: 33.47 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 18:53:46] train step 800/2000; loss=4.2984; validation=4.3232; best=4.3232; validation_seconds=296.6
+[2026-12-04 18:59:50] train timing through step 810: 36.38 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 19:05:28] train timing through step 820: 33.81 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 19:11:05] train timing through step 830: 33.76 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 19:16:41] train timing through step 840: 33.55 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 19:22:15] train timing through step 850: 33.37 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 19:27:04] train step 850/2000; loss=4.2859; validation=4.3218; best=4.3218; validation_seconds=289.3
+[2026-12-04 19:32:35] train timing through step 860: 33.04 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 19:38:06] train timing through step 870: 33.13 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 19:43:38] train timing through step 880: 33.16 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 19:49:10] train timing through step 890: 33.28 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 19:54:43] train timing through step 900: 33.30 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 19:59:31] train step 900/2000; loss=4.2798; validation=4.3099; best=4.3099; validation_seconds=287.4
+[2026-12-04 20:05:04] train timing through step 910: 33.30 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 20:10:19] train timing through step 920: 31.46 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 20:16:40] train timing through step 930: 38.12 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 20:22:18] train timing through step 940: 33.81 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 20:27:55] train timing through step 950: 33.63 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 20:32:43] train step 950/2000; loss=4.2795; validation=4.3062; best=4.3062; validation_seconds=288.1
+[2026-12-04 20:38:22] train timing through step 960: 33.94 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 20:44:00] train timing through step 970: 33.79 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 20:49:36] train timing through step 980: 33.54 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 20:55:08] train timing through step 990: 33.26 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 21:00:45] train timing through step 1000: 33.72 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 21:05:45] train step 1000/2000; loss=4.2697; validation=4.3044; best=4.3044; validation_seconds=299.8
+[2026-12-04 21:11:22] train timing through step 1010: 33.69 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 21:17:01] train timing through step 1020: 33.86 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 21:22:39] train timing through step 1030: 33.77 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 21:28:49] train timing through step 1040: 37.01 s/update over 10 updates (training only); host wait for DataLoader=0.77 s/update
+[2026-12-04 21:34:25] train timing through step 1050: 33.65 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 21:39:20] train step 1050/2000; loss=4.2710; validation=4.3022; best=4.3022; validation_seconds=294.7
+[2026-12-04 21:44:56] train timing through step 1060: 33.59 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 21:50:32] train timing through step 1070: 33.58 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 21:56:08] train timing through step 1080: 33.65 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 22:01:44] train timing through step 1090: 33.51 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 22:07:24] train timing through step 1100: 34.01 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 22:12:20] train step 1100/2000; loss=4.2622; validation=4.2953; best=4.2953; validation_seconds=295.7
+[2026-12-04 22:17:57] train timing through step 1110: 33.72 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 22:23:36] train timing through step 1120: 33.88 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 22:29:19] train timing through step 1130: 34.30 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 22:34:53] train timing through step 1140: 33.39 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 22:40:10] train timing through step 1150: 31.78 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 22:45:01] train step 1150/2000; loss=4.2687; validation=4.3002; best=4.2953; validation_seconds=290.6
+[2026-12-04 22:51:21] train timing through step 1160: 37.98 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 22:56:58] train timing through step 1170: 33.67 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 23:02:32] train timing through step 1180: 33.46 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 23:08:07] train timing through step 1190: 33.41 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 23:13:43] train timing through step 1200: 33.61 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 23:18:37] train step 1200/2000; loss=4.2515; validation=4.2939; best=4.2939; validation_seconds=293.6
+[2026-12-04 23:24:13] train timing through step 1210: 33.69 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 23:29:48] train timing through step 1220: 33.44 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 23:35:23] train timing through step 1230: 33.48 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 23:41:00] train timing through step 1240: 33.72 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 23:46:34] train timing through step 1250: 33.41 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-04 23:51:32] train step 1250/2000; loss=4.2502; validation=4.2869; best=4.2869; validation_seconds=297.5
+[2026-12-04 23:57:16] train timing through step 1260: 34.39 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 00:03:20] train timing through step 1270: 36.41 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 00:09:01] train timing through step 1280: 34.14 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 00:14:38] train timing through step 1290: 33.71 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 00:20:15] train timing through step 1300: 33.69 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 00:25:04] train step 1300/2000; loss=4.2524; validation=4.2893; best=4.2869; validation_seconds=288.5
+[2026-12-05 00:30:35] train timing through step 1310: 33.15 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 00:36:08] train timing through step 1320: 33.26 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 00:41:46] train timing through step 1330: 33.78 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 00:47:20] train timing through step 1340: 33.42 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 00:52:58] train timing through step 1350: 33.78 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 00:57:50] train step 1350/2000; loss=4.2495; validation=4.2876; best=4.2869; validation_seconds=291.7
+[2026-12-05 01:03:27] train timing through step 1360: 33.71 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 01:09:02] train timing through step 1370: 33.56 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 01:14:19] train timing through step 1380: 31.71 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 01:20:39] train timing through step 1390: 37.99 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 01:26:14] train timing through step 1400: 33.47 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 01:31:02] train step 1400/2000; loss=4.2462; validation=4.2877; best=4.2869; validation_seconds=287.9
+[2026-12-05 01:36:33] train timing through step 1410: 33.09 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 01:42:07] train timing through step 1420: 33.43 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 01:47:39] train timing through step 1430: 33.12 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 01:53:10] train timing through step 1440: 33.10 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 01:58:43] train timing through step 1450: 33.39 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 02:03:36] train step 1450/2000; loss=4.2430; validation=4.2869; best=4.2869; validation_seconds=292.0
+[2026-12-05 02:09:11] train timing through step 1460: 33.52 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 02:14:45] train timing through step 1470: 33.43 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 02:20:25] train timing through step 1480: 33.99 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 02:26:00] train timing through step 1490: 33.47 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 02:31:58] train timing through step 1500: 35.85 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 02:36:46] train step 1500/2000; loss=4.2376; validation=4.2849; best=4.2849; validation_seconds=287.8
+[2026-12-05 02:42:23] train timing through step 1510: 33.68 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 02:48:02] train timing through step 1520: 33.83 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 02:53:35] train timing through step 1530: 33.33 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 02:59:09] train timing through step 1540: 33.43 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 03:04:48] train timing through step 1550: 33.87 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 03:09:38] train step 1550/2000; loss=4.2410; validation=4.2792; best=4.2792; validation_seconds=290.2
+[2026-12-05 03:15:12] train timing through step 1560: 33.39 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 03:20:48] train timing through step 1570: 33.55 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 03:26:23] train timing through step 1580: 33.57 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 03:32:01] train timing through step 1590: 33.76 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 03:37:38] train timing through step 1600: 33.74 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 03:42:30] train step 1600/2000; loss=4.2310; validation=4.2809; best=4.2792; validation_seconds=290.9
+[2026-12-05 03:47:49] train timing through step 1610: 31.94 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 03:54:06] train timing through step 1620: 37.69 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 03:59:40] train timing through step 1630: 33.47 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 04:05:14] train timing through step 1640: 33.37 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 04:10:48] train timing through step 1650: 33.42 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 04:15:40] train step 1650/2000; loss=4.2376; validation=4.2791; best=4.2791; validation_seconds=291.2
+[2026-12-05 04:21:14] train timing through step 1660: 33.46 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 04:26:49] train timing through step 1670: 33.46 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 04:32:28] train timing through step 1680: 33.94 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 04:38:05] train timing through step 1690: 33.66 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 04:43:40] train timing through step 1700: 33.49 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 04:48:33] train step 1700/2000; loss=4.2209; validation=4.2827; best=4.2791; validation_seconds=292.8
+[2026-12-05 04:54:08] train timing through step 1710: 33.53 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 04:59:44] train timing through step 1720: 33.57 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 05:05:46] train timing through step 1730: 36.18 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 05:11:15] train timing through step 1740: 32.95 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 05:16:46] train timing through step 1750: 33.07 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 05:21:35] train step 1750/2000; loss=4.2362; validation=4.2763; best=4.2763; validation_seconds=289.3
+[2026-12-05 05:27:08] train timing through step 1760: 33.31 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 05:32:44] train timing through step 1770: 33.60 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 05:38:19] train timing through step 1780: 33.47 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 05:43:49] train timing through step 1790: 33.04 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 05:49:20] train timing through step 1800: 33.10 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 05:54:08] train step 1800/2000; loss=4.2275; validation=4.2761; best=4.2761; validation_seconds=286.8
+[2026-12-05 05:59:36] train timing through step 1810: 32.86 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 06:05:09] train timing through step 1820: 33.30 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 06:10:39] train timing through step 1830: 33.02 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 06:15:56] train timing through step 1840: 31.63 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 06:22:11] train timing through step 1850: 37.57 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 06:26:57] train step 1850/2000; loss=4.2297; validation=4.2784; best=4.2761; validation_seconds=285.8
+[2026-12-05 06:32:31] train timing through step 1860: 33.38 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 06:38:04] train timing through step 1870: 33.30 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 06:43:37] train timing through step 1880: 33.25 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 06:49:07] train timing through step 1890: 33.06 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 06:54:42] train timing through step 1900: 33.44 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 06:59:28] train step 1900/2000; loss=4.2256; validation=4.2766; best=4.2761; validation_seconds=286.3
+[2026-12-05 07:05:04] train timing through step 1910: 33.58 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 07:10:37] train timing through step 1920: 33.30 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 07:16:10] train timing through step 1930: 33.31 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 07:21:42] train timing through step 1940: 33.23 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 07:27:15] train timing through step 1950: 33.28 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 07:32:02] train step 1950/2000; loss=4.2300; validation=4.2749; best=4.2749; validation_seconds=286.2
+[2026-12-05 07:38:01] train timing through step 1960: 35.93 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 07:43:32] train timing through step 1970: 33.15 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 07:49:05] train timing through step 1980: 33.30 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 07:54:35] train timing through step 1990: 32.94 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 08:00:05] train timing through step 2000: 32.98 s/update over 10 updates (training only); host wait for DataLoader=0.01 s/update
+[2026-12-05 08:04:57] train step 2000/2000; loss=4.2292; validation=4.2767; best=4.2749; validation_seconds=292.5
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u22g>
+Subject: Job 4470916: <flux.train> in cluster <qmhpc> Done
+
+Job <flux.train> was submitted from host <a04u31l> by user <sph-huangj> in cluster <qmhpc> at Fri Dec  4 09:25:03 2026
+Job was executed on host(s) <8*b07u22g>, in queue <2v100-32-e5>, as user <sph-huangj> in cluster <qmhpc> at Fri Dec  4 10:01:19 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj> was used as the working directory.
+Started at Fri Dec  4 10:01:19 2026
+Terminated at Sat Dec  5 08:05:09 2026
+Results reported at Sat Dec  5 08:05:09 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J flux.train
+#BSUB -q 2v100-32-e5
+#BSUB -n 8
+#BSUB -R "span[hosts=1]"
+#BSUB -o "/work/sph-huangj/analysis/flux/logs/train.%J.out"
+#BSUB -e "/work/sph-huangj/analysis/flux/logs/train.%J.err"
+#BSUB -gpu "num=1"
+set -euo pipefail
+cd /work/sph-huangj/scripts/flux
+export WORKFLOW_CORES=8 OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 NUMEXPR_NUM_THREADS=8
+export PYTHONDONTWRITEBYTECODE=1
+exec /work/sph-huangj/.conda/envs/ai/bin/python /work/sph-huangj/scripts/flux/f/flux.py train --worker --device gpu --machine local --cores 8 --settings-json '{"seed":2026,"paths":{"ygb":"/work/sph-huangj/phe/ygb","out":"/work/sph-huangj/analysis/flux"},"data":{"split":[0.7,0.15,0.15],"modalities":["clinical","bbc","prot","met","img"],"sources":{},"allow_first_occurrence":false,"prot_date":"baseline","min_token_count":20,"min_feature_count":20,"max_missing_fraction":0.99,"endpoints":"all","landmark":"midpoint","min_clinical_days":2,"max_nodes":96,"admin_end":"2023-04-01"},"model":{"deterministic_dim":256,"stochastic_dim":128,"embedding_dim":256,"context_hidden_dim":128,"age_dim":64,"hidden_dim":384,"dropout":0.1,"max_ode_step_years":1.0,"max_ode_steps":256,"kl_weight":0.01,"kl_balance":0.8,"free_nats":0.0,"time_weight":1.0,"no_ode":false,"no_update":false,"age_scale":100.0},"train":{"workers":4,"prefetch_factor":2,"ehr_initialization":"local_transition","batch_size":128,"global_batch_size":3072,"accumulation_steps":24,"epochs":100,"max_steps":2000,"learning_rate":0.0006,"weight_decay":0.01,"warmup_steps":100,"schedule_steps":2000,"final_lr_ratio":0.1,"gradient_clip":1.0,"validate_every":50,"validation_batches":0,"patience":1000},"readout":{"horizon_years":5.0,"hidden_dims":[1024,512],"dropout":0.08,"batch_size":4096,"state_batch_size":16,"history_chunk_size":96,"epochs":50,"learning_rate":0.0002,"weight_decay":0.0001,"patience":6,"min_cases":10,"positive_weight_cap":20.0},"baseline":{"methods":["lightgbm","histgb","logistic"],"max_numeric_features":256,"min_cases":10,"max_iter":150,"endpoint_workers":2,"options":{"logistic":{"max_iter":500}}},"evaluation":{"horizons":[5.0,10.0],"weight_cap":20.0},"rollout":{"particles":8,"horizons":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],"max_events":null,"batch_size":16,"min_interval_days":1.0,"calibration_batches":100,"max_calibration_events":50000},"blackout":{"lags":[1,2,3,4,5],"support_lag":10,"min_cases":20,"min_controls":100},"resources":{"gpu_cores":8,"gpus":1,"cpu_queue":"auto","gpu_queue":"2v100-32-e5","cores":20},"followup_provenance":{"date":"2023-04-01","source":"/work/sph-huangj/scripts/0f/pheno.R","variable":"date_follow_end","source_sha256":"6130f7b65b92daeb73674615af92178b62d187f9b112ff72fea65ef0d7461846"}}'
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   93354.00 sec.
+    Max Memory :                                 21615 MB
+    Average Memory :                             13569.30 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   1 MB
+    Max Processes :                              21
+    Max Threads :                                150
+    Run time :                                   79427 sec.
+    Turnaround time :                            81606 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/flux/logs/train.4470916.err> for stderr output of this job.
+

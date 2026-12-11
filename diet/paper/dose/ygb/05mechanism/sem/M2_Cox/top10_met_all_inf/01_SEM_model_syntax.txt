@@ -1,0 +1,15 @@
+# Measurement model (automatically generated)
+Metabolites =~ Met001 + Met002 + Met003 + Met004 + Met005 + Met006 + Met007 + Met008 + Met009 + Met010
+Inflammation =~ Inf001 + Inf002 + Inf003 + Inf004
+
+# Structural model (M2 covariates enter every endogenous regression)
+Metabolites ~ a*DOSE + Cov001 + Cov002 + Cov003 + Cov004 + Cov005 + Cov006 + Cov007 + Cov008 + Cov009 + Cov010 + Cov011 + Cov012 + Cov013 + Cov014 + Cov015 + Cov016 + Cov017 + Cov018 + Cov019 + Cov020 + Cov021 + Cov022
+Inflammation ~ d*Metabolites + e*DOSE + Cov001 + Cov002 + Cov003 + Cov004 + Cov005 + Cov006 + Cov007 + Cov008 + Cov009 + Cov010 + Cov011 + Cov012 + Cov013 + Cov014 + Cov015 + Cov016 + Cov017 + Cov018 + Cov019 + Cov020 + Cov021 + Cov022
+IS ~ cprime*DOSE + b_met*Metabolites + b_inf*Inflammation + Cov001 + Cov002 + Cov003 + Cov004 + Cov005 + Cov006 + Cov007 + Cov008 + Cov009 + Cov010 + Cov011 + Cov012 + Cov013 + Cov014 + Cov015 + Cov016 + Cov017 + Cov018 + Cov019 + Cov020 + Cov021 + Cov022
+
+# Defined effects on the lavaan/probit coefficient scale
+ind_met_direct := a*b_met
+ind_inf_direct := e*b_inf
+ind_serial_met_inf := a*d*b_inf
+total_indirect := ind_met_direct + ind_inf_direct + ind_serial_met_inf
+total_effect := cprime + total_indirect

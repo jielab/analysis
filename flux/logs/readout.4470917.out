@@ -1,0 +1,116 @@
+[2026-12-05 08:35:38] readout: /work/sph-huangj/analysis/flux
+[flux] CUDA: compiled float32 RK4 and recurrent/KL algebra; first batch includes compilation
+[2026-12-05 08:40:29] Frozen states train: 10,000/274,502
+[2026-12-05 08:43:14] Frozen states train: 20,000/274,502
+[2026-12-05 08:45:51] Frozen states train: 30,000/274,502
+[2026-12-05 08:48:24] Frozen states train: 40,000/274,502
+[2026-12-05 08:51:05] Frozen states train: 50,000/274,502
+[2026-12-05 08:53:50] Frozen states train: 60,000/274,502
+[2026-12-05 08:56:31] Frozen states train: 70,000/274,502
+[2026-12-05 08:59:24] Frozen states train: 80,000/274,502
+[2026-12-05 09:02:04] Frozen states train: 90,000/274,502
+[2026-12-05 09:04:45] Frozen states train: 100,000/274,502
+[2026-12-05 09:07:17] Frozen states train: 110,000/274,502
+[2026-12-05 09:09:57] Frozen states train: 120,000/274,502
+[2026-12-05 09:12:39] Frozen states train: 130,000/274,502
+[2026-12-05 09:15:22] Frozen states train: 140,000/274,502
+[2026-12-05 09:18:06] Frozen states train: 150,000/274,502
+[2026-12-05 09:20:49] Frozen states train: 160,000/274,502
+[2026-12-05 09:23:22] Frozen states train: 170,000/274,502
+[2026-12-05 09:26:00] Frozen states train: 180,000/274,502
+[2026-12-05 09:28:37] Frozen states train: 190,000/274,502
+[2026-12-05 09:31:14] Frozen states train: 200,000/274,502
+[2026-12-05 09:33:56] Frozen states train: 210,000/274,502
+[2026-12-05 09:36:35] Frozen states train: 220,000/274,502
+[2026-12-05 09:39:13] Frozen states train: 230,000/274,502
+[2026-12-05 09:41:58] Frozen states train: 240,000/274,502
+[2026-12-05 09:44:47] Frozen states train: 250,000/274,502
+[2026-12-05 09:47:31] Frozen states train: 260,000/274,502
+[2026-12-05 09:50:26] Frozen states train: 270,000/274,502
+[2026-12-05 09:51:46] Frozen states train: 274,502; every observation at/before each landmark included
+[2026-12-05 09:54:56] Frozen states validation: 10,000/58,691
+[2026-12-05 09:57:36] Frozen states validation: 20,000/58,691
+[2026-12-05 10:00:18] Frozen states validation: 30,000/58,691
+[2026-12-05 10:02:56] Frozen states validation: 40,000/58,691
+[2026-12-05 10:05:41] Frozen states validation: 50,000/58,691
+[2026-12-05 10:08:03] Frozen states validation: 58,691; every observation at/before each landmark included
+[2026-12-05 10:11:25] Frozen states test: 10,000/58,458
+[2026-12-05 10:14:11] Frozen states test: 20,000/58,458
+[2026-12-05 10:16:50] Frozen states test: 30,000/58,458
+[2026-12-05 10:19:40] Frozen states test: 40,000/58,458
+[2026-12-05 10:22:20] Frozen states test: 50,000/58,458
+[2026-12-05 10:24:38] Frozen states test: 58,458; every observation at/before each landmark included
+[2026-12-05 10:24:47] readout epoch 1; train=0.1983; validation=0.1462; endpoints=1321/1541
+[2026-12-05 10:24:49] readout epoch 2; train=0.1418; validation=0.1387; endpoints=1321/1541
+[2026-12-05 10:24:51] readout epoch 3; train=0.1370; validation=0.1362; endpoints=1321/1541
+[2026-12-05 10:24:53] readout epoch 4; train=0.1347; validation=0.1350; endpoints=1321/1541
+[2026-12-05 10:24:55] readout epoch 5; train=0.1332; validation=0.1342; endpoints=1321/1541
+[2026-12-05 10:24:57] readout epoch 6; train=0.1320; validation=0.1337; endpoints=1321/1541
+[2026-12-05 10:24:59] readout epoch 7; train=0.1311; validation=0.1335; endpoints=1321/1541
+[2026-12-05 10:25:00] readout epoch 8; train=0.1304; validation=0.1334; endpoints=1321/1541
+[2026-12-05 10:25:02] readout epoch 9; train=0.1298; validation=0.1330; endpoints=1321/1541
+[2026-12-05 10:25:04] readout epoch 10; train=0.1291; validation=0.1330; endpoints=1321/1541
+[2026-12-05 10:25:06] readout epoch 11; train=0.1285; validation=0.1328; endpoints=1321/1541
+[2026-12-05 10:25:08] readout epoch 12; train=0.1279; validation=0.1327; endpoints=1321/1541
+[2026-12-05 10:25:10] readout epoch 13; train=0.1274; validation=0.1329; endpoints=1321/1541
+[2026-12-05 10:25:12] readout epoch 14; train=0.1270; validation=0.1329; endpoints=1321/1541
+[2026-12-05 10:25:14] readout epoch 15; train=0.1264; validation=0.1329; endpoints=1321/1541
+[2026-12-05 10:25:16] readout epoch 16; train=0.1259; validation=0.1329; endpoints=1321/1541
+[2026-12-05 10:25:18] readout epoch 17; train=0.1255; validation=0.1331; endpoints=1321/1541
+[2026-12-05 10:25:20] readout epoch 18; train=0.1251; validation=0.1332; endpoints=1321/1541
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u22g>
+Subject: Job 4470917: <flux.readout> in cluster <qmhpc> Done
+
+Job <flux.readout> was submitted from host <a04u31l> by user <sph-huangj> in cluster <qmhpc> at Fri Dec  4 09:25:03 2026
+Job was executed on host(s) <8*b07u22g>, in queue <2v100-32-e5>, as user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 08:35:32 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj> was used as the working directory.
+Started at Sat Dec  5 08:35:32 2026
+Terminated at Sat Dec  5 10:25:31 2026
+Results reported at Sat Dec  5 10:25:31 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J flux.readout
+#BSUB -q 2v100-32-e5
+#BSUB -n 8
+#BSUB -R "span[hosts=1]"
+#BSUB -o "/work/sph-huangj/analysis/flux/logs/readout.%J.out"
+#BSUB -e "/work/sph-huangj/analysis/flux/logs/readout.%J.err"
+#BSUB -gpu "num=1"
+set -euo pipefail
+cd /work/sph-huangj/scripts/flux
+export WORKFLOW_CORES=8 OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 NUMEXPR_NUM_THREADS=8
+export PYTHONDONTWRITEBYTECODE=1
+exec /work/sph-huangj/.conda/envs/ai/bin/python /work/sph-huangj/scripts/flux/f/flux.py readout --worker --device gpu --machine local --cores 8 --settings-json '{"seed":2026,"paths":{"ygb":"/work/sph-huangj/phe/ygb","out":"/work/sph-huangj/analysis/flux"},"data":{"split":[0.7,0.15,0.15],"modalities":["clinical","bbc","prot","met","img"],"sources":{},"allow_first_occurrence":false,"prot_date":"baseline","min_token_count":20,"min_feature_count":20,"max_missing_fraction":0.99,"endpoints":"all","landmark":"midpoint","min_clinical_days":2,"max_nodes":96,"admin_end":"2023-04-01"},"model":{"deterministic_dim":256,"stochastic_dim":128,"embedding_dim":256,"context_hidden_dim":128,"age_dim":64,"hidden_dim":384,"dropout":0.1,"max_ode_step_years":1.0,"max_ode_steps":256,"kl_weight":0.01,"kl_balance":0.8,"free_nats":0.0,"time_weight":1.0,"no_ode":false,"no_update":false,"age_scale":100.0},"train":{"workers":4,"prefetch_factor":2,"ehr_initialization":"local_transition","batch_size":128,"global_batch_size":3072,"accumulation_steps":24,"epochs":100,"max_steps":2000,"learning_rate":0.0006,"weight_decay":0.01,"warmup_steps":100,"schedule_steps":2000,"final_lr_ratio":0.1,"gradient_clip":1.0,"validate_every":50,"validation_batches":0,"patience":1000},"readout":{"horizon_years":5.0,"hidden_dims":[1024,512],"dropout":0.08,"batch_size":4096,"state_batch_size":16,"history_chunk_size":96,"epochs":50,"learning_rate":0.0002,"weight_decay":0.0001,"patience":6,"min_cases":10,"positive_weight_cap":20.0},"baseline":{"methods":["lightgbm","histgb","logistic"],"max_numeric_features":256,"min_cases":10,"max_iter":150,"endpoint_workers":2,"options":{"logistic":{"max_iter":500}}},"evaluation":{"horizons":[5.0,10.0],"weight_cap":20.0},"rollout":{"particles":8,"horizons":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],"max_events":null,"batch_size":16,"min_interval_days":1.0,"calibration_batches":100,"max_calibration_events":50000},"blackout":{"lags":[1,2,3,4,5],"support_lag":10,"min_cases":20,"min_controls":100},"resources":{"gpu_cores":8,"gpus":1,"cpu_queue":"auto","gpu_queue":"2v100-32-e5","cores":20},"followup_provenance":{"date":"2023-04-01","source":"/work/sph-huangj/scripts/0f/pheno.R","variable":"date_follow_end","source_sha256":"6130f7b65b92daeb73674615af92178b62d187f9b112ff72fea65ef0d7461846"}}'
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   9492.00 sec.
+    Max Memory :                                 9105 MB
+    Average Memory :                             7525.34 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   1 MB
+    Max Processes :                              20
+    Max Threads :                                85
+    Run time :                                   6600 sec.
+    Turnaround time :                            90028 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/flux/logs/readout.4470917.err> for stderr output of this job.
+

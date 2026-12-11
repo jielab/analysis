@@ -1,0 +1,52 @@
+[scoring] chromosome processes=1; PLINK threads/process=3; PLINK memory/process=8192 MiB
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n46>
+Subject: Job 4465058: <brics.ldl.single.stack> in cluster <qmhpc> Done
+
+Job <brics.ldl.single.stack> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:08 2026
+Job was executed on host(s) <3*r13n46>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 17:12:43 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec  2 17:12:43 2026
+Terminated at Wed Dec  2 18:18:50 2026
+Results reported at Wed Dec  2 18:18:50 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=3
+export OMP_NUM_THREADS=3
+export MKL_NUM_THREADS=3
+export NUMEXPR_NUM_THREADS=3
+export WORKFLOW_CORES=3
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run ldl single.stack
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   4181.05 sec.
+    Max Memory :                                 27646 MB
+    Average Memory :                             3073.99 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   2 MB
+    Max Processes :                              7
+    Max Threads :                                13
+    Run time :                                   3966 sec.
+    Turnaround time :                            8682 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.ldl.single.stack.4465058.err> for stderr output of this job.
+

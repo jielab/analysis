@@ -1,0 +1,10 @@
+W1206 22:18:21.543000 8612 site-packages/torch/_dynamo/convert_frame.py:906] [1/8] torch._dynamo hit config.cache_size_limit (8)
+W1206 22:18:21.543000 8612 site-packages/torch/_dynamo/convert_frame.py:906] [1/8]    function: 'finish' (/work/sph-huangj/scripts/flux/f/local_model.py:62)
+W1206 22:18:21.543000 8612 site-packages/torch/_dynamo/convert_frame.py:906] [1/8]    last reason: 1/1: Duplicate tensors found: ["L['h']", "L['proposed_h']"]
+W1206 22:18:21.543000 8612 site-packages/torch/_dynamo/convert_frame.py:906] [1/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1206 22:18:21.543000 8612 site-packages/torch/_dynamo/convert_frame.py:906] [1/8] To diagnose recompilation issues, see https://pytorch.org/docs/main/torch.compiler_troubleshooting.html.
+W1207 00:33:14.004000 8612 site-packages/torch/_dynamo/convert_frame.py:906] [1/9] torch._dynamo hit config.cache_size_limit (8)
+W1207 00:33:14.004000 8612 site-packages/torch/_dynamo/convert_frame.py:906] [1/9]    function: 'finish' (/work/sph-huangj/scripts/flux/f/local_model.py:62)
+W1207 00:33:14.004000 8612 site-packages/torch/_dynamo/convert_frame.py:906] [1/9]    last reason: 1/1: tensor 'L['proposed_h']' dispatch key set mismatch. expected DispatchKeySet(CUDA, BackendSelect, ADInplaceOrView, AutogradCUDA), actual DispatchKeySet(CUDA, BackendSelect)
+W1207 00:33:14.004000 8612 site-packages/torch/_dynamo/convert_frame.py:906] [1/9] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1207 00:33:14.004000 8612 site-packages/torch/_dynamo/convert_frame.py:906] [1/9] To diagnose recompilation issues, see https://pytorch.org/docs/main/torch.compiler_troubleshooting.html.
