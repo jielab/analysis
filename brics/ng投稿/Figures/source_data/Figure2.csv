@@ -1,0 +1,13 @@
+trait,endpoint,ancestry,method,reference,metric,difference,ci_low,ci_high,valid_draws,ci_status
+height,height,ALL,single.regional,single.global,predictive_R2,0.01521908625437972,0.01446932951374439,0.01589663583057318,200,available
+height,height,ALL,universal.auto,universal.global.auto,predictive_R2,0.009932004063224302,0.00934319588574447,0.01043751018182109,200,available
+height,height,ALL,block.stack,csx.population,predictive_R2,0.006964822392978146,0.006640417307795386,0.007267860866080183,200,available
+height,height,ALL,block.stack,disco,predictive_R2,0.006766847353509344,0.00640741059413596,0.007055612037791201,200,available
+ldl,ldl,ALL,single.regional,single.global,predictive_R2,0.009951833263000916,0.00911836498303161,0.01083304076204773,200,available
+ldl,ldl,ALL,universal.auto,universal.global.auto,predictive_R2,0.01091121974122611,0.01004746890988545,0.01192885815344198,200,available
+ldl,ldl,ALL,block.stack,csx.population,predictive_R2,0.0477956214457342,0.04603332738139716,0.0492251974100661,200,available
+ldl,ldl,ALL,block.stack,disco,predictive_R2,0.05184538762970437,0.05045706396533941,0.05313428471945068,200,available
+t2dm,t2dm,ALL,single.regional,single.global,AUROC,0.005613728474340163,0.003968090838388691,0.006997417108048537,200,available
+t2dm,t2dm,ALL,universal.auto,universal.global.auto,AUROC,0.008536101021559328,0.00671812849874682,0.01039531878500105,200,available
+t2dm,t2dm,ALL,block.stack,csx.population,AUROC,0.004329021015691215,0.003298991058728962,0.00523866261204757,200,available
+t2dm,t2dm,ALL,block.stack,disco,AUROC,0.000670948902140811,6.31056291410137e-05,0.001294167836154056,200,available

@@ -1,0 +1,13 @@
+All input files are from jielab/analysis, brics/paper/<trait>/, for height, ldl and t2dm. File names and sheets for each new figure:
+Figure1: Fig1.out.xlsx / ranked_blocks
+Figure2: Fig2.out.xlsx / contrasts and Fig3.out.xlsx / contrasts and matched_META_contrasts
+Figure3: Fig3.out.xlsx / contrasts
+Figure4: Fig4.out.xlsx / policies
+Figure5: Fig5.out.xlsx / policies, Figs3.out.xlsx / forecast
+FigureS1: Figs1.out.xlsx / curves
+FigureS2: Fig1.out.xlsx / concentration
+FigureS3: Fig4.out.xlsx / coverage
+FigureS4: Fig2.out.xlsx and Fig3.out.xlsx / stack_weights
+FigureS5: Figs2.out.xlsx / counts
+FigureS6: Fig4.out.xlsx / coverage
+In Figures 4 and 5, reported raw loss difference intervals are divided by the observed full-sample denominator. They are intervals for the rescaled difference, not recomputed bootstrap intervals for a ratio.

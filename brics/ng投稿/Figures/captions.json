@@ -1,0 +1,46 @@
+{
+  "Figure1": {
+    "title": "Concentration of regional polygenic score variance across 2,356 autosomal blocks.",
+    "legend": "a\u2013c, Each point shows the TRAIN variance of a regional score derived from the single European-discovery PRS-CS weights as a percentage of the sum of all regional score variances. Alternating colours distinguish chromosomes. The ordinate is linear around zero and logarithmic above 0.04%. d\u2013f, Blocks ranked by decreasing variance share for the same traits. Points identify the cumulative share of the first ten blocks. These shares describe the score distribution and do not estimate proportions of phenotype variance explained."
+  },
+  "Figure2": {
+    "title": "Paired performance differences on the full test roster.",
+    "legend": "a\u2013c, Points show differences in predictive R\u00b2 for height and LDL cholesterol and in AUROC for type 2 diabetes. Higher values favour the first method. The two upper rows compare regional versus global fitting using the same weight source within each row, either independent European-discovery PRS-CS weights (EUR) or the matched csx.auto META weights. The two lower rows compare the multichannel block stack with the project implementations of PRS-CSx and DiscoDivas. Horizontal lines show the reported 95% family-bootstrap intervals (200 resamples). All estimates use the previously inspected TEST partition."
+  },
+  "Figure3": {
+    "title": "Block-stack performance relative to multichannel comparators by projected genetic ancestry.",
+    "legend": "a\u2013c, Points and horizontal lines show paired differences and 95% family-bootstrap intervals (200 resamples) for block stack minus each comparator. Test participants are grouped by their 1000 Genomes PCA assignment. EUR, European; AFR, African; SAS, South Asian; EAS, East Asian; OTH, other assignment. The type 2 diabetes OTH stratum had no reportable interval and is omitted from the plot. Each panel has its own scale."
+  },
+  "Figure4": {
+    "title": "Performance after selecting test participants by neighbourhood support or forecast error.",
+    "legend": "a\u2013c, For a fixed single-source regional predictor, points show selected-participant loss minus full-roster loss, expressed as a percentage of full-roster loss. Negative values indicate lower average error among selected participants. The first two rows partition the roster using the fitted support cutoff. The remaining rules target approximately 20% coverage using pooled count, ancestry-specific count, or a calibrated error forecast with or without count. The risk-only model uses predictors of error available before observing the test outcome. Lower Brier scores in selected diabetes subgroups can reflect differences in event prevalence. Horizontal lines show the reported family-bootstrap interval for the loss difference, scaled by the observed full-roster loss."
+  },
+  "Figure5": {
+    "title": "Tests of neighbourhood trimming, matched prediction and individual loss forecasting.",
+    "legend": "a, Difference in full-test prediction loss between a model refitted after support-based trimming and a control refitted after random removal matched on role and ancestry. b, Difference between the calibrated matched-residual blend and its single-source regional anchor. c, Difference in mean squared error (MSE) for forecasting individual loss when neighbour count is added to the risk-only forecast. Negative values favour the first method in each panel. Points and the reported 95% family-bootstrap intervals are divided by the observed full-roster reference loss (a,b) or reference forecast MSE (c) and expressed as a percentage. In b the diabetes blend has zero fitted matching weight."
+  },
+  "FigureS1": {
+    "title": "Observed and predicted values by test score bin.",
+    "legend": "Panels a\u2013c show the mean observed outcome against the mean prediction on the full test roster. Bin boundaries were obtained in the calibration partition. The dashed diagonal denotes equality. Individual bins, their sample sizes and the original axis coordinates are retained in the figure source data."
+  },
+  "FigureS2": {
+    "title": "Sensitivity of regional concentration to the SNP-weight source.",
+    "legend": "a,b, Fraction of summed TRAIN regional score variances in the leading block or the leading ten blocks using the score sources labelled cs.EUR and csx.auto in the atlas. Ranks are determined separately for each trait and weight source."
+  },
+  "FigureS3": {
+    "title": "Donor support across projected genetic ancestry groups.",
+    "legend": "a, Median number of matching donors per TEST profile. The algorithm excludes donors in the query family. b, Percentage of TEST profiles below the fitted support cutoff in each ancestry group and trait. Coverage denominators include people with available profiles, including those without an evaluable phenotype."
+  },
+  "FigureS4": {
+    "title": "Contributions of fitted ensemble components.",
+    "legend": "a,b, Mixture weights for each component of the single-source and multichannel stacks. For each trait and stack the fitted weights sum to one. Labels identify the component models and do not measure the importance of individual LD blocks."
+  },
+  "FigureS5": {
+    "title": "Coverage of the autosomal block catalogue.",
+    "legend": "a, Fraction of scoring variants in the single-source map that were unassigned, by trait and chromosome. b, Number of catalogue blocks without an assigned scoring variant. Point positions are offset horizontally to distinguish traits with the same count."
+  },
+  "FigureS6": {
+    "title": "Overlap between low neighbourhood support and an extreme regional score.",
+    "legend": "a, Percentage below the fitted support cutoff among TEST profiles classified as extreme or nonextreme. An extreme profile had at least one absolute regional z-score above the TRAIN 99th percentile of each TRAIN participant\u2019s maximum absolute regional z-score. Block means and standard deviations came from TRAIN. b, Percentage of rejected TEST profiles meeting the same extreme-score definition. All 244,309 profiles enter these descriptive counts for each trait."
+  }
+}
