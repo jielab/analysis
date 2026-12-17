@@ -1,0 +1,58 @@
+/work/sph-huangj/analysis/metag/paper/main/index.html
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@a03u24s>
+Subject: Job 4496595: <metag.paper> in cluster <qmhpc> Done
+
+Job <metag.paper> was submitted from host <a04u31l> by user <sph-huangj> in cluster <qmhpc> at Fri Dec 11 09:04:30 2026
+Job was executed on host(s) <8*a03u24s>, in queue <v3-6t>, as user <sph-huangj> in cluster <qmhpc> at Fri Dec 11 09:04:30 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/metag> was used as the working directory.
+Started at Fri Dec 11 09:04:30 2026
+Terminated at Fri Dec 11 10:08:08 2026
+Results reported at Fri Dec 11 10:08:08 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J "metag.paper"
+#BSUB -q v3-6t
+#BSUB -n 8
+#BSUB -R "span[hosts=1] rusage[mem=2048GB/host]"
+#BSUB -o /work/sph-huangj/analysis/metag/paper/logs/run3/paper.out
+#BSUB -e /work/sph-huangj/analysis/metag/paper/logs/run3/paper.err
+
+set -euo pipefail
+export submit="${submit:-hpc}" WORKFLOW_WORKER=1
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 BLIS_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+cd -- /work/sph-huangj/scripts/metag
+exec /work/sph-huangj/software/venvs/metag-20261115/bin/python -B /work/sph-huangj/scripts/metag/f/rank_paper.py --worker /work/sph-huangj/analysis/metag/paper/jobs/run3/request.json
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   3923.16 sec.
+    Max Memory :                                 1590782 MB
+    Average Memory :                             755041.12 MB
+    Total Requested Memory :                     2097152.00 MB
+    Delta Memory :                               506370.00 MB
+    Max Swap :                                   2 MB
+    Max Processes :                              4
+    Max Threads :                                14
+    Run time :                                   3815 sec.
+    Turnaround time :                            3818 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/metag/paper/logs/run3/paper.err> for stderr output of this job.
+

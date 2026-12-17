@@ -1,0 +1,60 @@
+[RUNNING] flt-paper-fig4
+Saved shared-scale tract maps: /work/sph-huangj/analysis/flt/paper/tmp/flt-paper-fig4/anxiety/G694/anatomy/p20606
+Saved shared-scale tract maps: /work/sph-huangj/analysis/flt/paper/tmp/flt-paper-fig4/anxiety/G825/anatomy/p20714
+Saved shared-scale tract maps: /work/sph-huangj/analysis/flt/paper/tmp/flt-paper-fig4/anxiety/G719/anatomy/p20630
+Saved shared-scale tract maps: /work/sph-huangj/analysis/flt/paper/tmp/flt-paper-fig4/bmi/G755/anatomy/p20653
+Saved shared-scale tract maps: /work/sph-huangj/analysis/flt/paper/tmp/flt-paper-fig4/bmi/G732/anatomy/p20638
+Saved shared-scale tract maps: /work/sph-huangj/analysis/flt/paper/tmp/flt-paper-fig4/bmi/G694/anatomy/p20606
+Saved shared-scale tract maps: /work/sph-huangj/analysis/flt/paper/tmp/flt-paper-fig4/edu/G771/anatomy/p20666
+Saved shared-scale tract maps: /work/sph-huangj/analysis/flt/paper/tmp/flt-paper-fig4/edu/G693/anatomy/p20605
+Saved shared-scale tract maps: /work/sph-huangj/analysis/flt/paper/tmp/flt-paper-fig4/edu/G745/anatomy/p20646
+Saved shared-scale tract maps: /work/sph-huangj/analysis/flt/paper/tmp/flt-paper-fig4/mdd/G719/anatomy/p20630
+Saved shared-scale tract maps: /work/sph-huangj/analysis/flt/paper/tmp/flt-paper-fig4/mdd/G728/anatomy/p20635
+Saved shared-scale tract maps: /work/sph-huangj/analysis/flt/paper/tmp/flt-paper-fig4/mdd/G872/anatomy/F-Wine
+[DONE] flt-paper-fig4
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u25a>
+Subject: Job 4520385: <flt-paper-fig4> in cluster <qmhpc> Done
+
+Job <flt-paper-fig4> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec 16 20:28:24 2026
+Job was executed on host(s) <b07u25a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec 16 20:32:22 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/flt> was used as the working directory.
+Started at Wed Dec 16 20:32:22 2026
+Terminated at Wed Dec 16 20:40:43 2026
+Results reported at Wed Dec 16 20:40:43 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+exec /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/flt/f/workflow.py worker /work/sph-huangj/analysis/flt/paper/jobs/run-2/plan.json flt-paper-fig4
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   476.66 sec.
+    Max Memory :                                 737 MB
+    Average Memory :                             485.21 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              5
+    Max Threads :                                8
+    Run time :                                   501 sec.
+    Turnaround time :                            739 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/flt/paper/logs/run-2/flt-paper-fig4.err> for stderr output of this job.
+

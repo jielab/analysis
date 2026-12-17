@@ -1,0 +1,29 @@
+{
+  "job_id": 4521226,
+  "signature": {
+    "root": "/work/sph-huangj/analysis/brics",
+    "trait": "height",
+    "cores": 20,
+    "plink_memory_mb": 8192,
+    "analysis": "all",
+    "seeds": [
+      104729,
+      130363,
+      155921
+    ],
+    "implementation": {
+      "run.py": "7f77544666143e2f954f99d0656051c9b51bb07021e80363d3602567ed0cc7b8",
+      "predictability.py": "1c2333736447bb7b689e475bcf08694de7d24213461de3b8d3b61ddb2f5d66b2",
+      "map_control.py": "26640ddf05bee8205921d265d2003cc5d0b27a8fe0f4e31da7b56425913d3087",
+      "genomics.py": "b958ab5a9c33ec7c17994100b8f11e1d31f861c537dd56c343dc0b45f7ee38f9",
+      "twin_refit.py": "a62d0ce7eb3776b93a2371ee6e4d1e50656ffac9746f582037aaaaaa4059bef7",
+      "universal_blocks.py": "805cc7b64013d40e90f3215de64704fd483409139af846b74d1a1e6417bc592a",
+      "core2.py": "c8951a1c48fa7cddcb6f6364dd202aaa5ab39c2740d387c639cc515f40c46a11",
+      "block_models.py": "a164b850a72381999ca1fb234f6e2a59620f9d84baddb0ae421ed8d0cc057dc8",
+      "block_glmnet.R": "1672325e472c376f57f599ba3354c989d46035078bdd741ec3419c9290a38ca1",
+      "benchmark2.py": "ac62b65e7fe51bab8ca57dca0c09ac2a61df6d980fb40cb1a463884e0d235955",
+      "trait_context.py": "a9a529b66d411e5252d3530742acbd969f9893743f7ba752e9fd935ca76411f7",
+      "parallel_runtime.py": "4950718367bb4481fb48f36fa48727ba9e7949bbb1878008a2b654b9dc0dcaa8"
+    }
+  }
+}

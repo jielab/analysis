@@ -1,0 +1,65 @@
+{
+  "flt-paper-check": {
+    "status": "submitted",
+    "job_id": "4520381",
+    "dependency": "done(4520376)",
+    "command_sha256": "2e3beba263d0b3786ff90f757f618671eb8953611c07266bb9b832ba170e1392",
+    "recovered_from": "bjobs"
+  },
+  "flt-paper-fig1": {
+    "status": "submitted",
+    "job_id": "4520382",
+    "dependency": "done(4520381)",
+    "command_sha256": "3c26134735ecca1208aeea60b8b9a8e386db2094077fb8ea5f6924207cef0354",
+    "recovered_from": "bjobs"
+  },
+  "flt-paper-fig2": {
+    "status": "submitted",
+    "job_id": "4520383",
+    "dependency": "done(4520381)",
+    "command_sha256": "0070e1164df8dd7dd285d4567d7d3de61a47fdff81ce0c33455867fe23c5c83c",
+    "recovered_from": "bjobs"
+  },
+  "flt-paper-fig3": {
+    "status": "submitted",
+    "job_id": "4520384",
+    "dependency": "done(4520381)",
+    "command_sha256": "b5066ee6ec2983fdf361cd32b1225590d580b19d7b02528f68e9ae76f724ea06",
+    "recovered_from": "bjobs"
+  },
+  "flt-paper-fig4": {
+    "status": "submitted",
+    "job_id": "4520385",
+    "dependency": "done(4520381)",
+    "command_sha256": "be0d1d07177543f2192573d006b4261e063a6ffc2a764513e5a274d7083c5d70",
+    "recovered_from": "bjobs"
+  },
+  "flt-paper-fig5": {
+    "status": "submitted",
+    "job_id": "4520386",
+    "dependency": "done(4520381)",
+    "command_sha256": "1e2c6fca61144d7b5ba2b3d0ba21a4f7f2f05d2690ff52347e534a946e9fdbc5",
+    "recovered_from": "bjobs"
+  },
+  "flt-paper-tables": {
+    "status": "submitted",
+    "job_id": "4520387",
+    "dependency": "done(4520381)",
+    "command_sha256": "9534e465d03a1d5607adeb0774375cc4081e4633dbe17aebbf1f241685d4cb8b",
+    "recovered_from": "bjobs"
+  },
+  "flt-paper-supplement": {
+    "status": "submitted",
+    "job_id": "4520388",
+    "dependency": "done(4520381)",
+    "command_sha256": "c409af5ad683240d6912701b62b06e4c65b80fb8a40558ecf6d5d88947ddbd8f",
+    "recovered_from": "bjobs"
+  },
+  "flt-paper-finalize": {
+    "status": "submitted",
+    "job_id": "4520389",
+    "dependency": "done(4520382) && done(4520383) && done(4520384) && done(4520385) && done(4520386) && done(4520387) && done(4520388)",
+    "command_sha256": "4de038799a07bc63414945d0b5083d388947110cf889b7b5c01c295449e0b365",
+    "recovered_from": "bjobs"
+  }
+}

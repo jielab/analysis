@@ -1,0 +1,28 @@
+{
+  "job_id": 4521225,
+  "signature": {
+    "command": [
+      "/work/sph-huangj/.conda/envs/brics/bin/python",
+      "/work/sph-huangj/scripts/brics/controls/locus_ablation.py",
+      "run",
+      "--traits",
+      "t2dm",
+      "--config",
+      "/work/sph-huangj/scripts/brics/config/brics.yml",
+      "--analysis-root",
+      "/work/sph-huangj/analysis/brics",
+      "--submit",
+      "local",
+      "--cores",
+      "20",
+      "--bootstrap",
+      "500"
+    ],
+    "input": {
+      "path": "/work/sph-huangj/analysis/brics/main/t2dm/state/single.stack.json",
+      "size": 19404,
+      "mtime_ns": 1796327608837229000
+    },
+    "script_sha256": "72f7a9554da42fb477cf18cb58309ac5d217b31969f51e46655f8d09aa74c682"
+  }
+}

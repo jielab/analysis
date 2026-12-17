@@ -1,0 +1,52 @@
+[scoring] chromosome processes=4; PLINK threads/process=2; PLINK memory/process=8192 MiB
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n05>
+Subject: Job 4465062: <brics.ldl.regions> in cluster <qmhpc> Done
+
+Job <brics.ldl.regions> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:10 2026
+Job was executed on host(s) <8*r13n05>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 19:17:45 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec  2 19:17:45 2026
+Terminated at Wed Dec  2 22:46:53 2026
+Results reported at Wed Dec  2 22:46:53 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=8
+export OMP_NUM_THREADS=8
+export MKL_NUM_THREADS=8
+export NUMEXPR_NUM_THREADS=8
+export WORKFLOW_CORES=8
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run ldl regions
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   36516.00 sec.
+    Max Memory :                                 15793 MB
+    Average Memory :                             11196.74 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              13
+    Max Threads :                                43
+    Run time :                                   12545 sec.
+    Turnaround time :                            24763 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.ldl.regions.4465062.err> for stderr output of this job.
+

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/brics/controls/run.py", line 185, in <module>
+    work(json.loads(Path(sys.argv[2]).read_text()))
+  File "/work/sph-huangj/scripts/brics/controls/run.py", line 74, in work
+    docs = lock_stages(home, ["single.stack"]+(["abm"] if support else []), locks, maps)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/scripts/brics/controls/run.py", line 53, in lock_stages
+    read(name)
+  File "/work/sph-huangj/scripts/brics/controls/run.py", line 42, in read
+    read(Path(parent["path"]).stem)
+  File "/work/sph-huangj/scripts/brics/controls/run.py", line 50, in read
+    raise ValueError("Genotype input differs from the primary fit: " + src["path"])
+ValueError: Genotype input differs from the primary fit: /work/sph-huangj/data/gen/ygb/38/imp/chr1.pvar

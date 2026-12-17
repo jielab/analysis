@@ -1,0 +1,152 @@
+{
+  "env": {
+    "FLT_ADJUST": "/work/sph-huangj/analysis/flt/main/results/available/run-001/design/adjust.tsv",
+    "FLT_AFTER_ANALYSIS": "4520376",
+    "FLT_BRAINMETA": "/work/sph-huangj/files/flt/eqtl/BrainMeta_cis_eqtl_summary",
+    "FLT_BWMR": "/work/sph-huangj/software/flt/sources/BWMR_updated.R",
+    "FLT_CACHE": "/work/sph-huangj/analysis/flt/cache",
+    "FLT_CODE": "/work/sph-huangj/scripts/flt/f",
+    "FLT_COHORT": "/work/sph-huangj/analysis/flt/tmp/available/run-001/cohort",
+    "FLT_CONFIG": "/work/sph-huangj/scripts/flt/config",
+    "FLT_COVARIATE_COMMON": "/work/sph-huangj/data/gwas/covs/common",
+    "FLT_DESIGN": "integrated",
+    "FLT_DICTIONARY": "/work/sph-huangj/analysis/flt/main/results/available/run-001/design/dictionary.xlsx",
+    "FLT_EDITION": "/work/sph-huangj/analysis/flt/paper/tmp/editions/run-2",
+    "FLT_EQTLGEN": "/work/sph-huangj/files/flt/eqtl/eqtlgen_v1/cis-eQTLs-full_eQTLGen_AF_incl_nr_formatted_20191212.new.txt_besd-dense",
+    "FLT_EXPOSURE_COMMON": "/work/sph-huangj/data/gwas/flt/common",
+    "FLT_EXTERNAL_ROOT": "/work/sph-huangj/files/flt",
+    "FLT_FOLLOWUP_LIMIT": "0",
+    "FLT_FOLLOWUP_SHARDS": "3",
+    "FLT_GTEX": "/work/sph-huangj/files/flt/eqtl/gtex_v8_whole_blood/Whole_Blood/Whole_Blood",
+    "FLT_GWAS": "/work/sph-huangj/data/gwas",
+    "FLT_GWAS_COV": "income,physical_activity",
+    "FLT_GWAS_Y": "anxiety,bald0,bmi,edu,mdd",
+    "FLT_LDREF": "/work/sph-huangj/data/LD",
+    "FLT_MAGMA": "/work/sph-huangj/software/bin/magma",
+    "FLT_MRI_ATLAS": "/work/sph-huangj/.local/share/dose/mri_atlases",
+    "FLT_MRI_DICTIONARY": "/work/sph-huangj/files/diet/MRI_analysis_dictionary.csv",
+    "FLT_MRI_TOOLS": "/work/sph-huangj/software/diet/.tools",
+    "FLT_MR_LD_PREFIX": "/work/sph-huangj/data/gen/1kg/37/openGWAS/EUR",
+    "FLT_NATIVE": "/work/sph-huangj/analysis/flt/main/results/03annotation/native",
+    "FLT_OUT": "/work/sph-huangj/analysis/flt/main/results/available/run-001",
+    "FLT_OUTCOMES": "/work/sph-huangj/analysis/flt/main/results/available/run-001/design/outcomes.tsv",
+    "FLT_OUTCOME_COMMON": "/work/sph-huangj/data/gwas/main/common",
+    "FLT_PANEL": "available",
+    "FLT_PAPER": "/work/sph-huangj/analysis/flt/paper/tmp/build",
+    "FLT_PAPER_LIMIT": "3",
+    "FLT_PAPER_REPORTS": "/work/sph-huangj/analysis/flt/paper/qc",
+    "FLT_PAPER_TMP": "/work/sph-huangj/analysis/flt/paper/tmp",
+    "FLT_PHEWAS_CACHE": "/work/sph-huangj/analysis/flt/cache/phewas",
+    "FLT_PLACO_DIR": "/work/sph-huangj/analysis/flt/main/results/03placo",
+    "FLT_PLINK": "/work/sph-huangj/.conda/envs/le8/bin/plink",
+    "FLT_PREP": "/work/sph-huangj/analysis/flt/tmp/available/run-001/prepared",
+    "FLT_PREPARE_BRAINMETA": "0",
+    "FLT_PROJECT": "/work/sph-huangj/analysis/flt",
+    "FLT_PROXIES": "/work/sph-huangj/analysis/flt/main/results/available/run-001/design/proxies.tsv",
+    "FLT_PUBLIC": "/work/sph-huangj/analysis/flt/paper/main",
+    "FLT_PYTHON": "/work/sph-huangj/.conda/envs/le8/bin/python3",
+    "FLT_QC": "/work/sph-huangj/analysis/flt/qc",
+    "FLT_REFERENCE_CACHE": "/work/sph-huangj/analysis/flt/cache/references",
+    "FLT_REFERENCE_FILES": "",
+    "FLT_REPORTS": "/work/sph-huangj/analysis/flt/main/reports/available/run-001",
+    "FLT_RESOURCE_DIR": "/work/sph-huangj/files/flt",
+    "FLT_RSCRIPT": "/work/sph-huangj/scripts/0f/0os.r.sh",
+    "FLT_RUN_ID": "run-001",
+    "FLT_R_LIBRARY": "/work/sph-huangj/software/flt/R-library",
+    "FLT_SHARED": "/work/sph-huangj/scripts/0f",
+    "FLT_SMR": "/work/sph-huangj/software/flt/resources/smr/smr",
+    "FLT_SMR_INPUT": "/work/sph-huangj/analysis/flt/tmp/available/run-001/smr-input",
+    "FLT_SOFTWARE_DIR": "/work/sph-huangj/software/flt",
+    "FLT_TMP": "/work/sph-huangj/analysis/flt/tmp/available/run-001",
+    "FLT_YGB": "/work/sph-huangj/phe/ygb"
+  },
+  "jobs": {
+    "flt-paper-check": {
+      "cores": 1,
+      "deps": [],
+      "env": {},
+      "slots": 1,
+      "stage": "paper-check"
+    },
+    "flt-paper-fig1": {
+      "cores": 1,
+      "deps": [
+        "flt-paper-check"
+      ],
+      "env": {},
+      "slots": 1,
+      "stage": "fig1"
+    },
+    "flt-paper-fig2": {
+      "cores": 1,
+      "deps": [
+        "flt-paper-check"
+      ],
+      "env": {},
+      "slots": 1,
+      "stage": "fig2"
+    },
+    "flt-paper-fig3": {
+      "cores": 1,
+      "deps": [
+        "flt-paper-check"
+      ],
+      "env": {},
+      "slots": 1,
+      "stage": "fig3"
+    },
+    "flt-paper-fig4": {
+      "cores": 1,
+      "deps": [
+        "flt-paper-check"
+      ],
+      "env": {},
+      "slots": 1,
+      "stage": "fig4"
+    },
+    "flt-paper-fig5": {
+      "cores": 1,
+      "deps": [
+        "flt-paper-check"
+      ],
+      "env": {},
+      "slots": 1,
+      "stage": "fig5"
+    },
+    "flt-paper-finalize": {
+      "cores": 1,
+      "deps": [
+        "flt-paper-fig1",
+        "flt-paper-fig2",
+        "flt-paper-fig3",
+        "flt-paper-fig4",
+        "flt-paper-fig5",
+        "flt-paper-tables",
+        "flt-paper-supplement"
+      ],
+      "env": {},
+      "slots": 1,
+      "stage": "finalize"
+    },
+    "flt-paper-supplement": {
+      "cores": 1,
+      "deps": [
+        "flt-paper-check"
+      ],
+      "env": {},
+      "slots": 1,
+      "stage": "supplement"
+    },
+    "flt-paper-tables": {
+      "cores": 1,
+      "deps": [
+        "flt-paper-check"
+      ],
+      "env": {},
+      "slots": 1,
+      "stage": "tables"
+    }
+  },
+  "qc": "/work/sph-huangj/analysis/flt/paper/qc",
+  "queue": "33"
+}

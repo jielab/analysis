@@ -1,0 +1,13 @@
+{
+  "implementation": "actual R glmnet",
+  "version": "5.0",
+  "family": "gaussian OOF residual",
+  "alpha": 0.5,
+  "lambda": 0.0001,
+  "blend": 1,
+  "tune_loss": 25.3474,
+  "selection_metric": "MSE",
+  "train_n": 169131,
+  "tune_n": 36627,
+  "test_outcomes_used": false
+}

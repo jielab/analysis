@@ -1,0 +1,10 @@
+Metabolites =~ Met001 + Met002 + Met003 + Met005 + Met007 + Met008 + Met009 + Met010 + Met011 + Met012 + Met013 + Met015 + Met016 + Met017 + Met018 + Met019 + Met020 + Met021 + Met022 + Met023 + Met024 + Met025 + Met026 + Met030 + Met031 + Met032 + Met034 + Met035 + Met036 + Met038 + Met045
+Inflammation =~ Inf001 + Inf002 + Inf003 + Inf006 + Inf007
+Metabolites ~ a*DOSE + Cov001 + Cov002 + Cov003 + Cov004 + Cov005 + Cov006 + Cov007 + Cov008 + Cov009 + Cov010 + Cov011 + Cov012 + Cov013 + Cov014 + Cov015 + Cov016 + Cov017 + Cov018 + Cov019 + Cov020 + Cov021 + Cov022
+Inflammation ~ d*Metabolites + e*DOSE + Cov001 + Cov002 + Cov003 + Cov004 + Cov005 + Cov006 + Cov007 + Cov008 + Cov009 + Cov010 + Cov011 + Cov012 + Cov013 + Cov014 + Cov015 + Cov016 + Cov017 + Cov018 + Cov019 + Cov020 + Cov021 + Cov022
+IS ~ cprime*DOSE + b_met*Metabolites + b_inf*Inflammation + Cov001 + Cov002 + Cov003 + Cov004 + Cov005 + Cov006 + Cov007 + Cov008 + Cov009 + Cov010 + Cov011 + Cov012 + Cov013 + Cov014 + Cov015 + Cov016 + Cov017 + Cov018 + Cov019 + Cov020 + Cov021 + Cov022
+ind_met := a*b_met
+ind_inf := e*b_inf
+ind_serial := a*d*b_inf
+total_indirect := a*b_met + e*b_inf + a*d*b_inf
+total_effect := cprime + a*b_met + e*b_inf + a*d*b_inf

@@ -1,0 +1,60 @@
+[EXEC] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/le8/f/icd_endpoint.py --Y cvd_afib --ygb-phe /work/sph-huangj/phe/ygb --output /work/sph-huangj/analysis/le8/cvd_afib/tmp/icd_endpoints/run/endpoint_LOCAL_ONLY.tsv.gz --r-bin /work/sph-huangj/scripts/0f/0os.r.sh
+{"trait": "cvd_afib", "dx": "icd", "rule": "ICD10_REF_mask_v1", "followup_end": "2023-04-01", "cohort_N": 502353, "unavailable": 2089, "endpoint_sha256": "039e5c94b050fc1919e461db30eaa9df22c95149d87e17b2270664c145ebdb1e", "control": 457109, "incident": 36771, "prevalent": 6384, "ref_only": 1672, "invalid_followup": 417}
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n26>
+Subject: Job 4498657: <le8.endpoint.cvd_afib> in cluster <qmhpc> Done
+
+Job <le8.endpoint.cvd_afib> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Fri Dec 11 17:18:41 2026
+Job was executed on host(s) <r13n26>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Fri Dec 11 17:18:42 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/le8> was used as the working directory.
+Started at Fri Dec 11 17:18:42 2026
+Terminated at Fri Dec 11 17:19:50 2026
+Results reported at Fri Dec 11 17:19:50 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J le8.endpoint.cvd_afib
+#BSUB -q 33
+#BSUB -n 1
+#BSUB -R "span[hosts=1]"
+#BSUB -o /work/sph-huangj/analysis/le8/jobs/run/logs/endpoint.cvd_afib.%J.out
+#BSUB -e /work/sph-huangj/analysis/le8/jobs/run/logs/endpoint.cvd_afib.%J.err
+set -euo pipefail
+umask 077
+[[ -n "${LSB_JOBID:-}" ]] || exit 2
+[[ ${LSB_DJOB_NUMPROC:-0} -ge 1 ]] || exit 2
+source /work/sph-huangj/scripts/0f/0os.sh
+# Dependencies: (none)
+# Scientific command: /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/le8/f/icd_endpoint.py --Y cvd_afib --ygb-phe /work/sph-huangj/phe/ygb --output /work/sph-huangj/analysis/le8/cvd_afib/tmp/icd_endpoints/run/endpoint_LOCAL_ONLY.tsv.gz --r-bin /work/sph-huangj/scripts/0f/0os.r.sh
+exec /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/le8/f/le8_scheduler.py worker --plan /work/sph-huangj/analysis/le8/jobs/run/plan.json --key endpoint.cvd_afib
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   52.72 sec.
+    Max Memory :                                 6214 MB
+    Average Memory :                             1940.92 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              5
+    Max Threads :                                7
+    Run time :                                   68 sec.
+    Turnaround time :                            69 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/le8/jobs/run/logs/endpoint.cvd_afib.4498657.err> for stderr output of this job.
+

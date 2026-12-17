@@ -1,0 +1,24 @@
+{
+  "primary_weights_sha256": "96d80d4e02620a9aa4a0c33ef3b462e3d1d60da4f68fb3928f9b8d6bd1ce6581",
+  "variant_assignment_sha256": "b5b9babbe03d89b0db91158099992f77bba4364d4c9a68b2b1c7253e95753910",
+  "seed": 155921,
+  "max_total_score_error": 3.6196565780244327e-06,
+  "fit": {
+    "train_n": 169631,
+    "tune_n": 36730,
+    "fit": {
+      "implementation": "actual R glmnet",
+      "version": "5.0",
+      "family": "binomial with OOF baseline offset",
+      "alpha": 1,
+      "lambda": 8.0121e-08,
+      "blend": 0.25,
+      "tune_loss": 0.0783,
+      "selection_metric": "logloss",
+      "train_n": 169631,
+      "tune_n": 36730,
+      "test_outcomes_used": false
+    }
+  },
+  "test_labels_used": false
+}

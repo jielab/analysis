@@ -1,0 +1,418 @@
+[2026-12-05 11:06:25] rollout: /work/sph-huangj/analysis/flux
+[flux] CUDA: compiled float32 RK4 and recurrent/KL algebra; first batch includes compilation
+[2026-12-05 11:08:27] Generation calibration: validation n=50,000; temperature=1.0
+[2026-12-05 11:10:47] Rollout: 1,008/58,458; 8 particles each
+[2026-12-05 11:11:38] Rollout: 2,000/58,458; 8 particles each
+[2026-12-05 11:12:34] Rollout: 3,008/58,458; 8 particles each
+[2026-12-05 11:13:27] Rollout: 4,000/58,458; 8 particles each
+[2026-12-05 11:14:17] Rollout: 5,008/58,458; 8 particles each
+[2026-12-05 11:15:13] Rollout: 6,000/58,458; 8 particles each
+[2026-12-05 11:16:04] Rollout: 7,008/58,458; 8 particles each
+[2026-12-05 11:16:51] Rollout: 8,000/58,458; 8 particles each
+[2026-12-05 11:17:42] Rollout: 9,008/58,458; 8 particles each
+[2026-12-05 11:18:33] Rollout: 10,000/58,458; 8 particles each
+[2026-12-05 11:19:20] Rollout: 11,008/58,458; 8 particles each
+[2026-12-05 11:20:10] Rollout: 12,000/58,458; 8 particles each
+[2026-12-05 11:20:59] Rollout: 13,008/58,458; 8 particles each
+[2026-12-05 11:21:46] Rollout: 14,000/58,458; 8 particles each
+[2026-12-05 11:22:33] Rollout: 15,008/58,458; 8 particles each
+[2026-12-05 11:23:20] Rollout: 16,000/58,458; 8 particles each
+[2026-12-05 11:24:10] Rollout: 17,008/58,458; 8 particles each
+[2026-12-05 11:24:58] Rollout: 18,000/58,458; 8 particles each
+[2026-12-05 11:25:44] Rollout: 19,008/58,458; 8 particles each
+[2026-12-05 11:26:32] Rollout: 20,000/58,458; 8 particles each
+[2026-12-05 11:27:25] Rollout: 21,008/58,458; 8 particles each
+[2026-12-05 11:28:11] Rollout: 22,000/58,458; 8 particles each
+[2026-12-05 11:28:59] Rollout: 23,008/58,458; 8 particles each
+[2026-12-05 11:29:45] Rollout: 24,000/58,458; 8 particles each
+[2026-12-05 11:30:33] Rollout: 25,008/58,458; 8 particles each
+[2026-12-05 11:31:22] Rollout: 26,000/58,458; 8 particles each
+[2026-12-05 11:32:16] Rollout: 27,008/58,458; 8 particles each
+[2026-12-05 11:33:04] Rollout: 28,000/58,458; 8 particles each
+[2026-12-05 11:33:52] Rollout: 29,008/58,458; 8 particles each
+[2026-12-05 11:34:37] Rollout: 30,000/58,458; 8 particles each
+[2026-12-05 11:35:26] Rollout: 31,008/58,458; 8 particles each
+[2026-12-05 11:36:14] Rollout: 32,000/58,458; 8 particles each
+[2026-12-05 11:37:05] Rollout: 33,008/58,458; 8 particles each
+[2026-12-05 11:37:55] Rollout: 34,000/58,458; 8 particles each
+[2026-12-05 11:38:52] Rollout: 35,008/58,458; 8 particles each
+[2026-12-05 11:39:50] Rollout: 36,000/58,458; 8 particles each
+[2026-12-05 11:40:40] Rollout: 37,008/58,458; 8 particles each
+[2026-12-05 11:41:29] Rollout: 38,000/58,458; 8 particles each
+[2026-12-05 11:42:16] Rollout: 39,008/58,458; 8 particles each
+[2026-12-05 11:43:05] Rollout: 40,000/58,458; 8 particles each
+[2026-12-05 11:44:03] Rollout: 41,008/58,458; 8 particles each
+[2026-12-05 11:45:03] Rollout: 42,000/58,458; 8 particles each
+[2026-12-05 11:46:02] Rollout: 43,008/58,458; 8 particles each
+[2026-12-05 11:47:05] Rollout: 44,000/58,458; 8 particles each
+[2026-12-05 11:47:54] Rollout: 45,008/58,458; 8 particles each
+[2026-12-05 11:48:45] Rollout: 46,000/58,458; 8 particles each
+[2026-12-05 11:49:45] Rollout: 47,008/58,458; 8 particles each
+[2026-12-05 11:50:45] Rollout: 48,000/58,458; 8 particles each
+[2026-12-05 11:51:46] Rollout: 49,008/58,458; 8 particles each
+[2026-12-05 11:52:43] Rollout: 50,000/58,458; 8 particles each
+[2026-12-05 11:53:36] Rollout: 51,008/58,458; 8 particles each
+[2026-12-05 11:54:24] Rollout: 52,000/58,458; 8 particles each
+[2026-12-05 11:55:11] Rollout: 53,008/58,458; 8 particles each
+[2026-12-05 11:56:01] Rollout: 54,000/58,458; 8 particles each
+[2026-12-05 11:56:48] Rollout: 55,008/58,458; 8 particles each
+[2026-12-05 11:57:36] Rollout: 56,000/58,458; 8 particles each
+[2026-12-05 11:58:25] Rollout: 57,008/58,458; 8 particles each
+[2026-12-05 11:59:10] Rollout: 58,000/58,458; 8 particles each
+[2026-12-05 12:00:12] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:00:27] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:00:42] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:00:57] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:01:12] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:01:28] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:01:43] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:01:58] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:02:13] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:02:28] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:02:43] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:02:58] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:03:13] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:03:27] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:03:42] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:04:04] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:04:19] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:04:33] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:04:48] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:05:03] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:05:18] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:05:33] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:05:47] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:06:03] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:06:17] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:06:32] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:06:47] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:07:02] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:07:16] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:07:31] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:07:52] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:08:07] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:08:22] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:08:37] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:08:51] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:09:07] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:09:21] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:09:36] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:09:51] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:10:06] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:10:20] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:10:35] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:10:50] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:11:04] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:11:19] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:11:41] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:11:58] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:12:14] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:12:30] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:12:46] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:13:02] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:13:19] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:13:34] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:13:50] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:14:06] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:14:22] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:14:39] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:14:55] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:15:11] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:15:28] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:15:50] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:16:05] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:16:19] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:16:34] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:16:49] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:17:04] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:17:19] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:17:33] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:17:48] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:18:03] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:18:18] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:18:33] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:18:47] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:19:02] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:19:16] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:19:37] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:19:52] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:20:07] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:20:22] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:20:36] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:20:51] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:21:06] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:21:21] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:21:36] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:21:50] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:22:05] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:22:19] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:22:34] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:22:48] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:23:03] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:23:24] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:23:39] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:23:54] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:24:08] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:24:23] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:24:38] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:24:52] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:25:07] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:25:22] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:25:37] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:25:52] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:26:06] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:26:21] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:26:35] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:26:50] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:27:11] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:27:26] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:27:40] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:27:55] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:28:10] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:28:25] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:28:39] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:28:54] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:29:09] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:29:23] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:29:38] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:29:53] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:30:08] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:30:22] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:30:37] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:30:58] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:31:12] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:31:27] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:31:41] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:31:56] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:32:11] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:32:26] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:32:40] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:32:56] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:33:10] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:33:25] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:33:40] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:33:54] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:34:09] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:34:23] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:34:44] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:34:59] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:35:13] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:35:28] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:35:43] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:35:58] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:36:12] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:36:27] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:36:42] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:36:57] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:37:11] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:37:26] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:37:41] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:37:55] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:38:10] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:38:30] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:38:45] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:39:00] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:39:15] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:39:29] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:39:44] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:39:59] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:40:13] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:40:28] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:40:43] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:40:57] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:41:12] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:41:27] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:41:41] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:41:56] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:42:16] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:42:31] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:42:46] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:43:00] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:43:15] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:43:30] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:43:44] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:43:59] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:44:14] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:44:28] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:44:43] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:44:58] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:45:12] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:45:27] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:45:41] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:46:02] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:46:17] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:46:31] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:46:46] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:47:00] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:47:15] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:47:30] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:47:45] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:48:00] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:48:14] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:48:29] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:48:44] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:48:58] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:49:12] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:49:27] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:49:48] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:50:03] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:50:17] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:50:32] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:50:46] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:51:01] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:51:16] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:51:31] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:51:45] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:51:59] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:52:14] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:52:29] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:52:43] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:52:58] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:53:12] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:53:34] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:53:48] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:54:03] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:54:18] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:54:32] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:54:47] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:55:02] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:55:17] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:55:32] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:55:47] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:56:02] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 12:56:16] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 12:56:32] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 12:56:46] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 12:57:01] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 12:57:21] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 12:57:36] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 12:57:51] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 12:58:05] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 12:58:20] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 12:58:35] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 12:58:49] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 12:59:03] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 12:59:19] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 12:59:33] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 12:59:48] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 13:00:02] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 13:00:16] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 13:00:31] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 13:00:45] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 13:01:06] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 13:01:21] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 13:01:35] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 13:01:50] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 13:02:04] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 13:02:19] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 13:02:33] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 13:02:49] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 13:03:03] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 13:03:17] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 13:03:32] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 13:03:47] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 13:04:01] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 13:04:15] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 13:04:30] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 13:04:51] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 13:05:05] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 13:05:20] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 13:05:35] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 13:05:49] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 13:06:04] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 13:06:18] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 13:06:33] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 13:06:48] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 13:07:02] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 13:07:17] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 13:07:32] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 13:07:46] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 13:08:00] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 13:08:15] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 13:08:36] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 13:08:50] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 13:09:05] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 13:09:19] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 13:09:34] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 13:09:48] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 13:10:03] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 13:10:18] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 13:10:32] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 13:10:47] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 13:11:01] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 13:11:16] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 13:11:30] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 13:11:44] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 13:11:59] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 13:12:20] Evaluated rollout: 100/1541 endpoints
+[2026-12-05 13:12:34] Evaluated rollout: 200/1541 endpoints
+[2026-12-05 13:12:49] Evaluated rollout: 300/1541 endpoints
+[2026-12-05 13:13:03] Evaluated rollout: 400/1541 endpoints
+[2026-12-05 13:13:18] Evaluated rollout: 500/1541 endpoints
+[2026-12-05 13:13:32] Evaluated rollout: 600/1541 endpoints
+[2026-12-05 13:13:47] Evaluated rollout: 700/1541 endpoints
+[2026-12-05 13:14:02] Evaluated rollout: 800/1541 endpoints
+[2026-12-05 13:14:17] Evaluated rollout: 900/1541 endpoints
+[2026-12-05 13:14:31] Evaluated rollout: 1000/1541 endpoints
+[2026-12-05 13:14:46] Evaluated rollout: 1100/1541 endpoints
+[2026-12-05 13:15:00] Evaluated rollout: 1200/1541 endpoints
+[2026-12-05 13:15:15] Evaluated rollout: 1300/1541 endpoints
+[2026-12-05 13:15:29] Evaluated rollout: 1400/1541 endpoints
+[2026-12-05 13:15:43] Evaluated rollout: 1500/1541 endpoints
+[2026-12-05 13:15:49] Rollout complete; generated events feed back into the state, death is absorbing.
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u22g>
+Subject: Job 4470921: <flux.rollout> in cluster <qmhpc> Done
+
+Job <flux.rollout> was submitted from host <a04u31l> by user <sph-huangj> in cluster <qmhpc> at Fri Dec  4 09:25:03 2026
+Job was executed on host(s) <8*b07u22g>, in queue <2v100-32-e5>, as user <sph-huangj> in cluster <qmhpc> at Sat Dec  5 11:06:18 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj> was used as the working directory.
+Started at Sat Dec  5 11:06:18 2026
+Terminated at Sat Dec  5 13:16:00 2026
+Results reported at Sat Dec  5 13:16:00 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J flux.rollout
+#BSUB -q 2v100-32-e5
+#BSUB -n 8
+#BSUB -R "span[hosts=1]"
+#BSUB -o "/work/sph-huangj/analysis/flux/logs/rollout.%J.out"
+#BSUB -e "/work/sph-huangj/analysis/flux/logs/rollout.%J.err"
+#BSUB -gpu "num=1"
+set -euo pipefail
+cd /work/sph-huangj/scripts/flux
+export WORKFLOW_CORES=8 OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 NUMEXPR_NUM_THREADS=8
+export PYTHONDONTWRITEBYTECODE=1
+exec /work/sph-huangj/.conda/envs/ai/bin/python /work/sph-huangj/scripts/flux/f/flux.py rollout --worker --device gpu --machine local --cores 8 --settings-json '{"seed":2026,"paths":{"ygb":"/work/sph-huangj/phe/ygb","out":"/work/sph-huangj/analysis/flux"},"data":{"split":[0.7,0.15,0.15],"modalities":["clinical","bbc","prot","met","img"],"sources":{},"allow_first_occurrence":false,"prot_date":"baseline","min_token_count":20,"min_feature_count":20,"max_missing_fraction":0.99,"endpoints":"all","landmark":"midpoint","min_clinical_days":2,"max_nodes":96,"admin_end":"2023-04-01"},"model":{"deterministic_dim":256,"stochastic_dim":128,"embedding_dim":256,"context_hidden_dim":128,"age_dim":64,"hidden_dim":384,"dropout":0.1,"max_ode_step_years":1.0,"max_ode_steps":256,"kl_weight":0.01,"kl_balance":0.8,"free_nats":0.0,"time_weight":1.0,"no_ode":false,"no_update":false,"age_scale":100.0},"train":{"workers":4,"prefetch_factor":2,"ehr_initialization":"local_transition","batch_size":128,"global_batch_size":3072,"accumulation_steps":24,"epochs":100,"max_steps":2000,"learning_rate":0.0006,"weight_decay":0.01,"warmup_steps":100,"schedule_steps":2000,"final_lr_ratio":0.1,"gradient_clip":1.0,"validate_every":50,"validation_batches":0,"patience":1000},"readout":{"horizon_years":5.0,"hidden_dims":[1024,512],"dropout":0.08,"batch_size":4096,"state_batch_size":16,"history_chunk_size":96,"epochs":50,"learning_rate":0.0002,"weight_decay":0.0001,"patience":6,"min_cases":10,"positive_weight_cap":20.0},"baseline":{"methods":["lightgbm","histgb","logistic"],"max_numeric_features":256,"min_cases":10,"max_iter":150,"endpoint_workers":2,"options":{"logistic":{"max_iter":500}}},"evaluation":{"horizons":[5.0,10.0],"weight_cap":20.0},"rollout":{"particles":8,"horizons":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],"max_events":null,"batch_size":16,"min_interval_days":1.0,"calibration_batches":100,"max_calibration_events":50000},"blackout":{"lags":[1,2,3,4,5],"support_lag":10,"min_cases":20,"min_controls":100},"resources":{"gpu_cores":8,"gpus":1,"cpu_queue":"auto","gpu_queue":"2v100-32-e5","cores":20},"followup_provenance":{"date":"2023-04-01","source":"/work/sph-huangj/scripts/0f/pheno.R","variable":"date_follow_end","source_sha256":"6130f7b65b92daeb73674615af92178b62d187f9b112ff72fea65ef0d7461846"}}'
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   39417.00 sec.
+    Max Memory :                                 4503 MB
+    Average Memory :                             3819.18 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   1 MB
+    Max Processes :                              22
+    Max Threads :                                90
+    Run time :                                   7780 sec.
+    Turnaround time :                            100257 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/flux/logs/rollout.4470921.err> for stderr output of this job.
+

@@ -1,0 +1,51 @@
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n12>
+Subject: Job 4465086: <brics.t2dm.block.glmnet.constant> in cluster <qmhpc> Done
+
+Job <brics.t2dm.block.glmnet.constant> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:24 2026
+Job was executed on host(s) <3*r13n12>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 23:41:04 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec  2 23:41:04 2026
+Terminated at Wed Dec  2 23:56:54 2026
+Results reported at Wed Dec  2 23:56:54 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=3
+export OMP_NUM_THREADS=3
+export MKL_NUM_THREADS=3
+export NUMEXPR_NUM_THREADS=3
+export WORKFLOW_CORES=3
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run t2dm block.glmnet.constant
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   989.26 sec.
+    Max Memory :                                 34131 MB
+    Average Memory :                             8269.73 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              7
+    Max Threads :                                13
+    Run time :                                   951 sec.
+    Turnaround time :                            28950 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.t2dm.block.glmnet.constant.4465086.err> for stderr output of this job.
+

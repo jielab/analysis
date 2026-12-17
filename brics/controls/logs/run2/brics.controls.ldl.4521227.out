@@ -1,0 +1,53 @@
+[map] ldl seed 104729
+[map] ldl seed 130363
+[map] ldl seed 155921
+[done] /work/sph-huangj/analysis/brics/controls/ldl/reports/0276435f537e8e03b742
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n26>
+Subject: Job 4521227: <brics.controls.ldl> in cluster <qmhpc> Done
+
+Job <brics.controls.ldl> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec 16 23:42:38 2026
+Job was executed on host(s) <20*r13n26>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec 16 23:42:38 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec 16 23:42:38 2026
+Terminated at Thu Dec 17 05:07:34 2026
+Results reported at Thu Dec 17 05:07:34 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+export WORKFLOW_CORES=20
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/controls/run.py worker /work/sph-huangj/analysis/brics/controls/jobs/run2/ldl.json
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   31281.03 sec.
+    Max Memory :                                 27715 MB
+    Average Memory :                             3340.93 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              7
+    Max Threads :                                26
+    Run time :                                   19493 sec.
+    Turnaround time :                            19496 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/controls/logs/run2/brics.controls.ldl.4521227.err> for stderr output of this job.
+

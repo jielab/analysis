@@ -1,0 +1,15 @@
+2026-12-03T23:10:47+00:00
+/work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/diet/dose/mechanism.py
+             tested  significant
+category                        
+Brainstem         1            0
+Cerebellar       28            5
+Cortical         96            6
+Subcortical      14            5
+/work/sph-huangj/software/diet/python/enigmatoolbox/datasets/base.py:411: SyntaxWarning: "is" with 'str' literal. Did you mean "=="?
+  if parcellation is 'aparc':
+/work/sph-huangj/software/diet/python/enigmatoolbox/vtk_interface/io_support/freesurfer_support.py:61: SyntaxWarning: invalid escape sequence '\s'
+  re_npoints_cells = re.compile('[\s]*(\d+)[\s]*(\d+)[\s]*$')
+Finished real atlas-based tract rendering.
+Volume anatomy: Harvard-Oxford cortex/subcortex and MNI-FNIRT cerebellum; reference anatomy, retaining BH across 139 volumes.
+b anatomy: YGB group-average 27-tract atlas; intensity threshold 1000; smoothing sigma 0.7 voxels. Not individual streamlines.

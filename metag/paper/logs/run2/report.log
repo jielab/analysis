@@ -1,0 +1,67 @@
+Mapped Kraken index. Demand-paged index: the complete index is not preloaded; virtual size may exceed RAM. Resident pages depend on OS reclaim and storage I/O; no hard RSS limit is imposed.
+[Wxiamen/SRR39271681] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 100,000 fragments; elapsed=57050.5s
+[Wxiamen/SRR39271682] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 200,000 fragments; elapsed=83638.2s
+[Wxiamen/SRR39271683] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 300,000 fragments; elapsed=104303.6s
+[Wxiamen/SRR39271684] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 400,000 fragments; elapsed=128460.0s
+[Wxiamen/SRR39271685] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 500,000 fragments; elapsed=139705.6s
+[Wxiamen/SRR39271686] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 600,000 fragments; elapsed=154144.5s
+[Wxiamen/SRR39271687] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 700,000 fragments; elapsed=164548.9s
+[Wxiamen/SRR39271688] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 800,000 fragments; elapsed=177894.4s
+[Wxiamen/SRR39271689] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 900,000 fragments; elapsed=186796.2s
+[Wxiamen/SRR39271690] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 1,000,000 fragments; elapsed=195350.8s
+[Wxiamen/SRR39271691] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 1,100,000 fragments; elapsed=206092.1s
+[Wxiamen/SRR39271692] query streamed 100,000 fragments
+[Wxiamen/SRR39271681] query classified 1,200,000 fragments; elapsed=219432.2s
+[Wxiamen/SRR39271693] query streamed 100,000 fragments
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/metag/f/ordinal_query.py", line 429, in query_many
+    line = process.stdout.readline(16 << 20)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/metag/f/ordinal_query.py", line 101, in stop_process
+    process.wait(timeout=3)
+  File "/work/sph-huangj/software/gu/conda/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/software/gu/conda/lib/python3.12/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['/work/sph-huangj/software/metag_parallel/metag_union/releases/d310185c62c675e2/bin/metag_classify', '-H', '/work/sph-huangj/data/annot/metag/lib/index/microbes/hash.k2d', '-t', '/work/sph-huangj/data/annot/metag/lib/index/taxo.k2d', '-o', '/work/sph-huangj/data/annot/metag/lib/index/opts.k2d', '-p', '8', '-T', '0.1', '-g', '2', '-Q', '0', '--metag-hashes', '/work/sph-huangj/data/annot/metag/lib/index/hashes.txt', '-M', '-S']' timed out after 3 seconds
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/metag/f/rank_paper.py", line 515, in execute_paper
+    info['evidence_qc_rows'] = report(job['config'], job['params'])
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/scripts/metag/f/rank_paper.py", line 326, in report
+    diagnostic_report.publish_report(folder,cfg,params,folders,report_splits)
+  File "/work/sph-huangj/scripts/metag/f/paper/diagnostic_report.py", line 152, in publish_report
+    compare(cfg,params,items,out)
+  File "/work/sph-huangj/scripts/metag/f/paper/diagnostic_compare.py", line 76, in compare
+    results=query_many(settings,samples,snapshot,Path(tmp),taxonomy=taxonomy,observe=observe)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/scripts/metag/f/ordinal_query.py", line 493, in query_many
+    stop_process(process)
+  File "/work/sph-huangj/scripts/metag/f/ordinal_query.py", line 107, in stop_process
+    process.wait(timeout=3)
+  File "/work/sph-huangj/software/gu/conda/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/software/gu/conda/lib/python3.12/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['/work/sph-huangj/software/metag_parallel/metag_union/releases/d310185c62c675e2/bin/metag_classify', '-H', '/work/sph-huangj/data/annot/metag/lib/index/microbes/hash.k2d', '-t', '/work/sph-huangj/data/annot/metag/lib/index/taxo.k2d', '-o', '/work/sph-huangj/data/annot/metag/lib/index/opts.k2d', '-p', '8', '-T', '0.1', '-g', '2', '-Q', '0', '--metag-hashes', '/work/sph-huangj/data/annot/metag/lib/index/hashes.txt', '-M', '-S']' timed out after 3 seconds

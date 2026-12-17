@@ -1,0 +1,126 @@
+[EXEC] bash /work/sph-huangj/scripts/diet/diet.paper.sh paper,web --cores 20
+[paper/maha] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/diet/f/publication.py --output /work/sph-huangj/analysis/diet --study maha --scope all --rscript /work/sph-huangj/scripts/0f/0os.r.sh
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[publication] wrote FigS1.score_distribution_concordance.png
+[publication] wrote Fig1.ygb.phewas.png
+[publication] wrote Fig2.ygb.precision.png
+[publication] wrote FigS3.ygb.prospective_sensitivity.png
+[publication] wrote FigS4.ygb.joint_risk.png
+[publication] wrote FigS8.ygb.construct_stress_tests.png
+[publication] wrote Fig3.nhanes.mortality.png
+[publication] wrote FigS9.nhanes.validation.png
+[publication] wrote FigS10.nhanes.construct_concordance.png
+[publication] wrote Fig4.chns.mortality.png
+[publication] wrote Exploratory_CHNS_construct_validation.png
+Scale for colour is already present.
+Adding another scale for colour, which will replace the existing scale.
+[publication] wrote Exploratory_CHNS_external_validation.png
+[publication] wrote FigS7.chns.high_event_sensitivity.png
+[publication] wrote FigS6.chns.mortality_sensitivity.png
+[publication] verified contiguous Fig numbering: 1-5
+[publication] verified contiguous FigS numbering: 1-10
+[publication] complete: /work/sph-huangj/analysis/diet/.cache/publication/tmpa488i6kr/paper/maha
+MAHA all final complete
+/work/sph-huangj/analysis/diet/.cache/publication/tmpa488i6kr/paper/maha/MAHA.Supplementary.Tables.xlsx
+Published maha (all): /work/sph-huangj/analysis/diet/paper/maha
+[dose/mechanism.pathway_plot] /work/sph-huangj/scripts/0f/0os.r.sh /work/sph-huangj/scripts/diet/dose/adapter.R
+DOSE mechanism/pathway_plot
+# A tibble: 15 x 4
+   Database_group        Term                             Count Adjusted.P.value
+   <chr>                 <chr>                            <int>            <dbl>
+ 1 KEGG_Human            Cytokine-cytokine receptor inte~    22         1.58e-14
+ 2 KEGG_Human            Viral protein interaction with ~     9         2.37e- 6
+ 3 KEGG_Human            Hematopoietic cell lineage           5         3.11e- 2
+ 4 Reactome              Immune System R-HSA-168256          41         1.93e- 8
+ 5 Reactome              Post-translational Protein Phos~     9         1.17e- 5
+ 6 Reactome              Regulation Of IGF Transport And~     9         2.82e- 5
+ 7 Reactome              Immunoregulatory Interactions B~     8         2.53e- 4
+ 8 Reactome              Neutrophil Degranulation R-HSA-~    13         2.07e- 3
+ 9 Reactome              Innate Immune System R-HSA-1682~    20         2.30e- 3
+10 GO_Biological_Process Positive Regulation Of MAPK Cas~    13         2.18e- 4
+11 GO_Biological_Process Negative Regulation Of Cell Pop~    14         2.18e- 4
+12 GO_Biological_Process Positive Regulation Of ERK1 And~    10         2.18e- 4
+13 GO_Biological_Process Negative Regulation Of T Cell A~     6         3.59e- 4
+14 GO_Biological_Process Defense Response To Bacterium (~    10         4.31e- 4
+15 GO_Biological_Process Negative Regulation Of T Cell P~     5         1.03e- 3
+[dose/mechanism.summary] /work/sph-huangj/scripts/0f/0os.r.sh /work/sph-huangj/scripts/diet/dose/adapter.R
+DOSE mechanism/summary
+Scale for size is already present.
+Adding another scale for size, which will replace the existing scale.
+{"index": 1, "total": 1, "path": "/work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/summary_figures/Fig_s4_mechanism_summary.png", "before_bytes": 1371493, "after_bytes": 506098, "method": "palette256", "before_sha256": "bce52a6635acfa36b3c71945d9233d6d4f8e7191dc3847b7723f4fdf250eac5e", "before_size": [4800, 4875], "after_size": [4800, 4875], "after_sha256": "43ed4d23803233262c9da16fcede1bad72217a8287f933db1756126d37b47ac7"}
+{"scanned": 1, "oversized": 1, "processed": 1, "errors": []}
+Saved 10 individual vector PDFs and overview PDF/PNG to: /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/summary_figures
+[paper/dose] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/diet/f/publication.py --output /work/sph-huangj/analysis/diet --study dose --scope all --rscript /work/sph-huangj/scripts/0f/0os.r.sh
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+Fig1: complete
+Fig2: complete
+Fig3: complete
+Fig4: complete
+Fig5: complete
+Saved figure status: /work/sph-huangj/analysis/diet/.cache/publication/tmp20xltl_x/paper/dose/_audit/composite_status.tsv
+/work/sph-huangj/analysis/diet/.cache/publication/tmp20xltl_x/paper/dose/DOSE.Supplementary.Tables.xlsx
+Published dose (all): /work/sph-huangj/analysis/diet/paper/dose
+[web/collect] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/diet/f/results.py collect --output /work/sph-huangj/analysis/diet
+collect: 341 aggregate records
+[web/render] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/diet/f/web.py --output /work/sph-huangj/analysis/diet
+/work/sph-huangj/analysis/diet/paper/diet.html
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u06b>
+Subject: Job 4470882: <diet.paper> in cluster <qmhpc> Done
+
+Job <diet.paper> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Fri Dec  4 09:03:59 2026
+Job was executed on host(s) <20*b07u06b>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Fri Dec  4 09:04:01 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/diet> was used as the working directory.
+Started at Fri Dec  4 09:04:01 2026
+Terminated at Fri Dec  4 09:06:33 2026
+Results reported at Fri Dec  4 09:06:33 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J diet.paper
+#BSUB -q 33
+#BSUB -n 20
+#BSUB -R "span[hosts=1] rusage[mem=80GB/host]"
+#BSUB -o /work/sph-huangj/analysis/diet/paper/logs/run/logs/diet.%J.out
+#BSUB -e /work/sph-huangj/analysis/diet/paper/logs/run/logs/diet.%J.err
+
+set -euo pipefail
+umask 077
+[[ -n "${LSB_JOBID:-}" ]] || { echo "Submit this .cmd with bsub; do not run on a login node." >&2; exit 2; }
+[[ ${LSB_DJOB_NUMPROC:-0} -ge 20 ]] || { echo "Insufficient allocated CPU slots" >&2; exit 2; }
+source /work/sph-huangj/scripts/0f/0os.sh
+# Dependencies: (none)
+# Scientific command: bash /work/sph-huangj/scripts/diet/diet.paper.sh paper,web --cores 20
+exec python3 /work/sph-huangj/scripts/0f/workflow_jobs.py worker --plan /work/sph-huangj/analysis/diet/paper/logs/run/plan.json --key diet
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   101.51 sec.
+    Max Memory :                                 569 MB
+    Average Memory :                             292.29 MB
+    Total Requested Memory :                     81920.00 MB
+    Delta Memory :                               81351.00 MB
+    Max Swap :                                   -
+    Max Processes :                              6
+    Max Threads :                                9
+    Run time :                                   150 sec.
+    Turnaround time :                            154 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/diet/paper/logs/run/logs/diet.4470882.err> for stderr output of this job.
+

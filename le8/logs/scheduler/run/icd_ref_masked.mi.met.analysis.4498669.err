@@ -1,0 +1,2 @@
+[LE8] glmnet build N=215614 cases=3903 p=306; tune N=43116; 100 lambdas, total pass budget=5000
+[LE8] glmnet solver_completed: jerr=0, passes=2072 in 44.6 s, selected 61/67 on tune_model; lambda=3.51833e-05

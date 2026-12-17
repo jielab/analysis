@@ -1,0 +1,53 @@
+[map] t2dm seed 104729
+[map] t2dm seed 130363
+[map] t2dm seed 155921
+[done] /work/sph-huangj/analysis/brics/controls/t2dm/reports/bdb5b542a465e5c6692d
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n26>
+Subject: Job 4521228: <brics.controls.t2dm> in cluster <qmhpc> Done
+
+Job <brics.controls.t2dm> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec 16 23:42:38 2026
+Job was executed on host(s) <20*r13n26>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec 16 23:42:39 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec 16 23:42:39 2026
+Terminated at Thu Dec 17 05:14:02 2026
+Results reported at Thu Dec 17 05:14:02 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+export WORKFLOW_CORES=20
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/controls/run.py worker /work/sph-huangj/analysis/brics/controls/jobs/run2/t2dm.json
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   31513.24 sec.
+    Max Memory :                                 32896 MB
+    Average Memory :                             3690.09 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   2 MB
+    Max Processes :                              7
+    Max Threads :                                26
+    Run time :                                   19880 sec.
+    Turnaround time :                            19884 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/controls/logs/run2/brics.controls.t2dm.4521228.err> for stderr output of this job.
+

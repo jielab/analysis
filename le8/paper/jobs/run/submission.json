@@ -1,0 +1,86 @@
+{
+  "jobs": {
+    "paper.cvd_afib": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "e1a7d088db70a3f034f9f5a69b0fa6c96fe23357c2af35c6fd1365a1d4a78ef4",
+      "dependency": "",
+      "finished_at": "2026-12-16T12:27:36.270378+00:00",
+      "job_id": "4520369",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4520369> is submitted to queue <33>.\n",
+      "submitted": "2026-12-16T12:27:36.204681+00:00",
+      "submitted_at": "2026-12-16T12:27:36.204681+00:00",
+      "timeout_seconds": 300.0
+    },
+    "paper.cvd_cad": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "06f61aea8242f1a163dd7d19012c38cdc0f6b1ef18e495a66c1a8b00ba3bb881",
+      "dependency": "",
+      "finished_at": "2026-12-16T12:27:36.126020+00:00",
+      "job_id": "4520367",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4520367> is submitted to queue <33>.\n",
+      "submitted": "2026-12-16T12:27:35.731973+00:00",
+      "submitted_at": "2026-12-16T12:27:35.731973+00:00",
+      "timeout_seconds": 300.0
+    },
+    "paper.cvd_hfail": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "077f7c2d53a017e697fac5f162e1809d95e60042a916cfd2e8a6ff981e515573",
+      "dependency": "",
+      "finished_at": "2026-12-16T12:27:36.347648+00:00",
+      "job_id": "4520370",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4520370> is submitted to queue <33>.\n",
+      "submitted": "2026-12-16T12:27:36.276453+00:00",
+      "submitted_at": "2026-12-16T12:27:36.276453+00:00",
+      "timeout_seconds": 300.0
+    },
+    "paper.cvd_pad": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "ce7bb9e76f49bf10b2644b0fb098f05fd38fa47dacdc66b78d7d552122fc3fda",
+      "dependency": "",
+      "finished_at": "2026-12-16T12:27:36.198826+00:00",
+      "job_id": "4520368",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4520368> is submitted to queue <33>.\n",
+      "submitted": "2026-12-16T12:27:36.131565+00:00",
+      "submitted_at": "2026-12-16T12:27:36.131565+00:00",
+      "timeout_seconds": 300.0
+    },
+    "paper.mi": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "a7c4476fad2e501117b8af43bf983aba2452862292d3f95e93bf87dc12552321",
+      "dependency": "",
+      "finished_at": "2026-12-16T12:27:36.613599+00:00",
+      "job_id": "4520371",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4520371> is submitted to queue <33>.\n",
+      "submitted": "2026-12-16T12:27:36.353159+00:00",
+      "submitted_at": "2026-12-16T12:27:36.353159+00:00",
+      "timeout_seconds": 300.0
+    }
+  },
+  "plan": "/work/sph-huangj/analysis/le8/paper/jobs/run/plan.json",
+  "plan_sha256": "2fbb1f394bf59e06b796b8ebaab631cbcc261e0721766d6fbd4205b1732003f2"
+}

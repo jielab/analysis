@@ -1,0 +1,48 @@
+[RUNNING] flt-paper-fig2
+[DONE] flt-paper-fig2
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u25a>
+Subject: Job 4520383: <flt-paper-fig2> in cluster <qmhpc> Done
+
+Job <flt-paper-fig2> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec 16 20:28:23 2026
+Job was executed on host(s) <b07u25a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec 16 20:32:22 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/flt> was used as the working directory.
+Started at Wed Dec 16 20:32:22 2026
+Terminated at Wed Dec 16 20:32:41 2026
+Results reported at Wed Dec 16 20:32:41 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+exec /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/flt/f/workflow.py worker /work/sph-huangj/analysis/flt/paper/jobs/run-2/plan.json flt-paper-fig2
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   6.44 sec.
+    Max Memory :                                 141 MB
+    Average Memory :                             104.25 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                6
+    Run time :                                   19 sec.
+    Turnaround time :                            258 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/flt/paper/logs/run-2/flt-paper-fig2.err> for stderr output of this job.
+

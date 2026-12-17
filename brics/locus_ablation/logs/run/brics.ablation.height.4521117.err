@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/brics/controls/locus_ablation.py", line 278, in <module>
+    main()
+  File "/work/sph-huangj/scripts/brics/controls/locus_ablation.py", line 261, in main
+    people, predictions, atlas, frozen = fit_scenarios(opts, root, t, cfg["runtime"])
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/scripts/brics/controls/locus_ablation.py", line 144, in fit_scenarios
+    fit_subset(cfg, trait, people, y, matrix, catalog, weights, mask, n_active, result)
+  File "/work/sph-huangj/scripts/brics/controls/locus_ablation.py", line 83, in fit_subset
+    regional, _ = fit_arm(cfg, trait, "regional", people, x, catalog.loc[mask].reset_index(drop=True),
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/scripts/brics/f/twin_refit.py", line 33, in fit_arm
+    model = fit_glmnet(x, transform, y, base, oof, train, tune, binary, out/name/"glmnet",
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/scripts/brics/f/block_models.py", line 124, in fit_glmnet
+    subprocess.run(command,check=True,stdout=log,stderr=subprocess.STDOUT,
+  File "/work/sph-huangj/.conda/envs/brics/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/.conda/envs/brics/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/work/sph-huangj/.conda/envs/brics/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+PermissionError: [Errno 13] Permission denied: '/work/sph-huangj/scripts/brics/f/rscript.sh'

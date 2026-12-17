@@ -1,0 +1,52 @@
+[scoring] chromosome processes=4; PLINK threads/process=2; PLINK memory/process=8192 MiB
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n12>
+Subject: Job 4465069: <brics.ldl.universal.prepare.auto> in cluster <qmhpc> Done
+
+Job <brics.ldl.universal.prepare.auto> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:14 2026
+Job was executed on host(s) <8*r13n12>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:56:38 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec  2 15:56:38 2026
+Terminated at Wed Dec  2 17:55:21 2026
+Results reported at Wed Dec  2 17:55:21 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=8
+export OMP_NUM_THREADS=8
+export MKL_NUM_THREADS=8
+export NUMEXPR_NUM_THREADS=8
+export WORKFLOW_CORES=8
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run ldl universal.prepare.auto
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   19454.00 sec.
+    Max Memory :                                 15386 MB
+    Average Memory :                             8721.66 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              13
+    Max Threads :                                50
+    Run time :                                   7119 sec.
+    Turnaround time :                            7267 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.ldl.universal.prepare.auto.4465069.err> for stderr output of this job.
+
