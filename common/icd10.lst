@@ -23,7 +23,6 @@ I42	cvd_cmyo
 I46	carrest
 I48	cvd_afib
 I50	cvd_hfail
-I63[0-6]|I638|I639	stroke_i_raw❌
 I6[0-4]	stroke
 I60	stroke_sh	Subarachnoid hemorrhage	#I6(1|2|5)
 I61	stroke_ih	Intracerebral hemorrhage
@@ -48,4 +47,5 @@ I2[1-2]	mi_clinical ❌
 I48	cvd_afib_clinical ❌
 I50|I110|I130|I132	cvd_hfail_clinical ❌
 I63	stroke_i_clinical ❌
+I63[0-6]|I638|I639	stroke_i_raw❌
 I73[8-9]	cvd_pad_clinical ❌
