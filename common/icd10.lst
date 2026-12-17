@@ -1,0 +1,45 @@
+E11	t2dm
+E1[0-4]	dm
+F0[0-3]|F051|F106|G30|G31|A810|I673	dementia
+F0[0-3]|G30	acd
+F00|G30	ad
+F3[2-3]	depress
+G4[0-1]	epilepsy
+G45|G46|I6[0-4]	stroke0
+I63[0-6]|I638|I639	stroke_i_raw❌
+I63	stroke_i
+I6[0-4]	stroke
+I67	stroke_o
+I42	cvd_cmyo
+I46	carrest
+I350|I352	cvd_aosten	Aortic valve stenosis #I060|I062|
+I711|I712	cvd_thaneu	Thoracic aneurysm
+I713|I714	cvd_abaneu	Abdominal aneurysm
+G45	stroke_tia	Transient Ischemic attack
+I61	stroke_ih	Intracerebral hemorrhage
+I60	stroke_sh	Subarachnoid hemorrhage	#I6(1|2|5)
+I802	cvd_dvt
+I26	cvd_pe	Pulmonary embolism	#|I8[0-2]|O882
+I10	primary_ahtn
+I1[0-5]	cvd_htn
+J44	copd
+J45	asthma
+M0[5-6]	ra
+M32	sle
+M32|L93	sle2
+N18[3-4]	ckdmh
+N185|N180|Z992|Z940|Z490|Z491	ckdex
+N18	ckd
+K758|K760	masld
+^(?!U85)U8	amr
+I20|I21|I22|I23|I24|I25	cvd_cad
+I2[0-5]	cvd_cad_clinical ❌
+I21|I22	mi
+I2[1-2]	mi_clinical ❌
+I48	cvd_afib
+I50	cvd_hfail
+I50|I110|I130|I132	cvd_hfail_clinical ❌
+I73	cvd_pad
+I73[8-9]	cvd_pad_clinical ❌
+I48	cvd_afib_clinical ❌
+I63	stroke_i_clinical ❌

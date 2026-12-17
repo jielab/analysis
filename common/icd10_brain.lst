@@ -1,0 +1,19 @@
+F0[0-3]|G30	acd	All-cause dementia
+F00|G30	ad	Alzheimer disease
+G20	pd	Parkinson disease
+G24	dystonia	Dystonia
+G45|G46|I60|I61|I63|I64	stroke_brain_screen	Legacy brain panel screen including G45 and G46
+I6[0-4]	stroke	Overall stroke (Qi definition, I60-I64)
+G35	ms	Multiple sclerosis
+G40|G41	epilepsy	Epilepsy
+G04|G05	encephalitis	Encephalitis
+F51|G47	sleep_disorder	Sleep disorders
+F31	bipolar	Bipolar disorder
+F20	schizophrenia	Schizophrenia
+F40|F41	anxiety	Anxiety disorders
+F32|F33	depression	Depression	# Major depressive disorder
+F50	eating_disorder	Eating disorders
+G43	migraine	Migraine
+I63	stroke_i	Ischemic stroke
+I61	stroke_ih	Intracerebral hemorrhage
+I60	stroke_sh	Subarachnoid hemorrhage	#I6(1|2|5)

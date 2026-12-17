@@ -1,0 +1,43 @@
+p20016	fluid_intelligence	i0	# Cognitive function | Sum of the number of correct answers given to the 13 fluid intelligence questions on computer | Continuous variable
+p20023	reaction_time	i0	# Cognitive function | The mean duration to first press of snap-button summed over rounds in which both cards matched | Continuous variable
+p399	pairs_matching	i0	# Cognitive function | Number of incorrect matches in round | Continuous variable
+p20018	prospective_memory	i0	# Cognitive function | Incorrect response on the first attempt the results of the prospective memory test | Continuous variable
+p4282	numeric_memory	i0	# Cognitive function | Longest number correctly recalled during the numeric memory test | Continuous variable
+p2090	mental_gp	i0	# General mental health | Have you ever seen a general practitioner (GP) for nerves anxiety tension or depression? | Binary variable
+p2100	mental_psychiatrist	i0	# General mental health | Have you ever seen a psychiatrist for nerves anxiety tension or depression? | Binary variable
+p4537	job_satisfy	i0	# Life satisfaction | In general, how satisfied are you with the work that you do? | Continuous variable
+p4548	health_satisfy	i0	# Life satisfaction | In general, how satisfied are you with your health? | Continuous variable
+p4559	family_satisfy	i0	# Life satisfaction | In general, how satisfied are you with your family relationships? | Continuous variable
+p4570	friend_satisfy	i0	# Life satisfaction | In general, how satisfied are you with your friendships? | Continuous variable
+p4581	finance_satisfy	i0	# Life satisfaction | In general, how satisfied are you with your financial situation? | Continuous variable
+p20458	happy_general	i0	# Subjective well-being | In general, how happy are you? | Continuous variable
+p20459	happy_health	i0	# Subjective well-being | In general, how happy are you with your health? | Continuous variable
+p20460	happy_life	i0	# Subjective well-being | To what extent do you feel your life to be meaningful? | Continuous variable
+p2050	depress_freq	i0	# PHQ_4 | Frequency of depressed mood in last 2 weeks | Continuous variable
+p2060	disinterest_freq	i0	# PHQ_4 | Frequency of unenthusiasm / disinterest in last 2 weeks | Continuous variable
+p2070	restless_freq	i0	# PHQ_4 | Frequency of tenseness / restlessness in last 2 weeks | Continuous variable
+p2080	tired_freq	i0	# PHQ_4 | Frequency of tiredness / lethargy in last 2 weeks | Continuous variable
+p20507	phq9_inadequacy	i0	# PHQ_9 | Recent feelings of inadequacy | Continuous variable
+p20508	phq9_concentration	i0	# PHQ_9 | Recent trouble concentrating on things | Continuous variable
+p20510	phq9_depression	i0	# PHQ_9 | Recent feelings of depression | Continuous variable
+p20511	phq9_appetite	i0	# PHQ_9 | Recent poor appetite or overeating | Continuous variable
+p20513	phq9_self_harm	i0	# PHQ_9 | Recent thoughts of suicide or self-harm | Continuous variable
+p20514	phq9_disinterest	i0	# PHQ_9 | Recent lack of interest or pleasure in doing things | Continuous variable
+p20517	phq9_sleep	i0	# PHQ_9 | Trouble falling or staying asleep, or sleeping too much | Continuous variable
+p20518	phq9_psychomotor	i0	# PHQ_9 | Recent changes in speed/amount of moving or speaking | Continuous variable
+p20519	phq9_tiredness	i0	# PHQ_9 | Recent feelings of tiredness or low energy | Continuous variable
+p20435	cidi_concentration	i0	# CIDI | Difficulty concentrating during worst depression | Continuous variable
+p20437	cidi_death_thoughts	i0	# CIDI | Thoughts of death during worst depression | Continuous variable
+p20441	cidi_disinterest	i0	# CIDI | Ever had prolonged loss of interest in normal activities | Continuous variable
+p20446	cidi_depression	i0	# CIDI | Ever had prolonged feelings of sadness or depression | Continuous variable
+p20449	cidi_tiredness	i0	# CIDI | Feelings of tiredness during worst episode of depression | Continuous variable
+p20450	cidi_worthlessness	i0	# CIDI | Feelings of worthlessness during worst period of depression | Continuous variable
+p20532	cidi_sleep	i0	# CIDI | Did your sleep change? | Continuous variable
+p20536	cidi_weight	i0	# CIDI | Weight change during worst episode of depression | Continuous variable
+p20505	gad7_irritability	i0	# GAD7 | Recent easy annoyance or irritability | Continuous variable
+p20506	gad7_anxiety	i0	# GAD7 | Recent feelings or nervousness or anxiety | Continuous variable
+p20509	gad7_uncontrolled_worry	i0	# GAD7 | Recent inability to stop or control worrying | Continuous variable
+p20512	gad7_foreboding	i0	# GAD7 | Recent feelings of foreboding | Continuous variable
+p20515	gad7_relaxing	i0	# GAD7 | Recent trouble relaxing | Continuous variable
+p20516	gad7_restlessness	i0	# GAD7 | Recent restlessness | Continuous variable
+p20520	gad7_excessive_worry	i0	# GAD7 | Recent worrying too much about different things | Continuous variable

@@ -1,0 +1,11 @@
+﻿outcome,layer,log,log_sha256,development,validation,prevalent_donors,regional_tasks_validated,regional_tasks_planned,failed_in_log
+cvd_cad,prot,icd_ref_masked.cvd_cad.prot.analysis.4498660.out,e6687b86b8506d93d347d7c6b7f01a8201774f636ee8be9c39afd36b1e75a154,,,,43,44,RBFOX3
+cvd_cad,met,icd_ref_masked.cvd_cad.met.analysis.4498661.out,672c7d639e8219e8d9f4e843e64528c4d661f2a4bcdc1b1635f575a0aa31f2d3,348444,87112,18439,45,45,
+mi,prot,icd_ref_masked.mi.prot.analysis.4498668.out,edffdc182ef264cdc56bf51c45979469551bf7bec619e63e9233e722ea617020,29983,7496,450,44,44,
+mi,met,icd_ref_masked.mi.met.analysis.4498669.out,7f09ef5d2acf85b644aa2a911b708e832e713a0748e03d4865184378834cdb5d,358223,89556,4887,44,44,
+cvd_pad,prot,icd_ref_masked.cvd_pad.prot.analysis.4498662.out,7724107d848d177afcda2fb384e2aae8691ff71538f6bd5dc22d45d88ed27b60,,,,46,47,RBFOX3
+cvd_pad,met,icd_ref_masked.cvd_pad.met.analysis.4498663.out,cac2d202b4446fd9bf2f5da476c517008304cb140da71188bfc3526b4c99386a,362811,90703,1657,44,44,
+cvd_hfail,prot,icd_ref_masked.cvd_hfail.prot.analysis.4498666.out,f76313b89b6722899ebd146c42a61d1a6d5bcf3d0ef903a25b5e917afd24f238,,,,46,47,RBFOX3
+cvd_hfail,met,icd_ref_masked.cvd_hfail.met.analysis.4498667.out,6f2a66a6bf5ee9de51ea079ef56c305870b4129bd87a29ef969938d4f19d6c15,364718,91180,2026,44,44,
+cvd_afib,prot,icd_ref_masked.cvd_afib.prot.analysis.4498664.out,678d783d8121bc3e10b93e7a0a74cbd875dfe8b20d61c122d4f153095991c58e,,,,45,46,RBFOX3
+cvd_afib,met,icd_ref_masked.cvd_afib.met.analysis.4498665.out,dbbdf236a61e9fed4316035a7858ba7d0aa0c4d8123ad248fd5d869cb390af86,361349,90338,5984,45,45,
