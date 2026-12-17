@@ -1,0 +1,16 @@
+{
+  "trait": "ldl",
+  "discovery": "cs.EUR",
+  "interval": null,
+  "bootstrap": 500,
+  "validation": "exploratory_previously_inspected_test",
+  "training": "TRAIN",
+  "penalty_selection": "TUNE",
+  "selection": "TRAIN score variance or a priori interval",
+  "coverage": "BED-covered sums in both arms",
+  "results": [
+    "blocks.tsv",
+    "performance.tsv",
+    "paired_contrasts.tsv"
+  ]
+}
