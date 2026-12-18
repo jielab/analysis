@@ -1,51 +1,44 @@
-E11	t2dm
-E1[0-4]	dm
-F0[0-3]|F051|F106|G30|G31|A810|I673	dementia
-F0[0-3]|G30	acd
-F00|G30	ad
-F20	scz
-F31	bipolar
-F3[2-3]	depress
-F4[0-1]	anxiety
-G4[0-1]	epilepsy
-G45	stroke_tia
-G45|G46|I6[0-4]	stroke0
-F50	eat
-F51|G47	sleep
-G43	migraine
-I1[0-5]	cvd_htn
-I10	primary_ahtn
-I20|I21|I22|I23|I24|I25	cvd_cad
-I21|I22	mi
-I26	cvd_pe	Pulmonary embolism	#|I8[0-2]|O882
-I350|I352	cvd_aosten	Aortic valve stenosis #I060|I062|
-I42	cvd_cmyo
-I46	carrest
-I48	cvd_afib
-I50	cvd_hfail
-I6[0-4]	stroke
-I60	stroke_sh	Subarachnoid hemorrhage	#I6(1|2|5)
-I61	stroke_ih	Intracerebral hemorrhage
-I63	stroke_i
-I67	stroke_o
-I711|I712	cvd_thaneu	Thoracic aneurysm
-I713|I714	cvd_abaneu	Abdominal aneurysm
-I73	cvd_pad
-I802	cvd_dvt
-J44	copd
-J45	asthma
-K758|K760	masld
-M0[5-6]	ra
-M32	sle
-M32|L93	sle2
-N18[3-4]	ckdmh
-N185|N180|Z992|Z940|Z490|Z491	ckdex
-N18	ckd
-^(?!U85)U8	amr
-I2[0-5]	cvd_cad_clinical ❌
-I2[1-2]	mi_clinical ❌
-I48	cvd_afib_clinical ❌
-I50|I110|I130|I132	cvd_hfail_clinical ❌
-I63	stroke_i_clinical ❌
-I63[0-6]|I638|I639	stroke_i_raw❌
-I73[8-9]	cvd_pad_clinical ❌
+E11	t2dm	Type 2 diabetes
+E1[0-4]	dm	Diabetes mellitus (E10-E14)
+F0[0-3]|F051|F106|G30|G31[018]|A810|I673	dementia	Dementia (expanded UK Biobank code set)
+F0[0-3]|G30	acd	Dementia (core F00-F03 or G30)
+F00|G30	ad	Alzheimer disease
+F20	scz	Schizophrenia
+F31	bipolar	Bipolar affective disorder
+F3[2-3]	mdd	Depressive episode or recurrent depressive disorder
+F4[0-1]	anxiety	Phobic and other anxiety disorders
+G4[0-1]	epilepsy	Epilepsy or status epilepticus
+G45	stroke_tia	Transient cerebral ischaemic attacks and related syndromes
+G45|G46|I6[0-4]	stroke0	Broad cerebrovascular screen including G45 and G46
+F50	eat	Eating disorders
+F51|G47	sleep	Nonorganic and other sleep disorders
+G43	migraine	Migraine
+I1[0-3]|I15	cvd_htn	Hypertensive diseases
+I10	primary_ahtn	Essential hypertension
+I20|I21|I22|I23|I24|I25	cvd_cad	Ischaemic heart disease (CAD proxy)
+I21|I22	mi	Acute or subsequent myocardial infarction
+I26	cvd_pe	Pulmonary embolism
+I350|I352	cvd_aosten	Nonrheumatic aortic valve stenosis with or without insufficiency
+I42	cvd_cmyo	Cardiomyopathy (I42)
+I46	carrest	Cardiac arrest
+I48	cvd_afib	Atrial fibrillation or flutter
+I50	cvd_hfail	Heart failure (I50)
+I6[0-4]	stroke	Broad stroke definition (I60-I64, including I62)
+I60	stroke_sh	Subarachnoid haemorrhage
+I61	stroke_ih	Intracerebral haemorrhage
+I63	stroke_i	Cerebral infarction (I63)
+I67	stroke_o	Other cerebrovascular diseases (I67)
+I711|I712	cvd_thaneu	Thoracic aortic aneurysm
+I713|I714	cvd_abaneu	Abdominal aortic aneurysm
+I73	cvd_pad	Other peripheral vascular diseases (I73, broad PAD proxy)
+I80[12]	cvd_dvt	Femoral or other lower-limb deep vein thrombophlebitis
+J44	copd	Other chronic obstructive pulmonary disease (J44)
+J45	asthma	Asthma (J45)
+K758|K760	masld	Fatty liver or specified inflammatory liver disease (MASLD proxy)
+M0[5-6]	ra	Rheumatoid arthritis (broad M05-M06 definition)
+M32	sle	Systemic lupus erythematosus
+M32|L93	sle2	Systemic or cutaneous lupus erythematosus
+N18[3-4]	ckdmh	Chronic kidney disease stages 3 and 4
+N185|N180|Z992|Z940|Z49[012]	ckdex	Kidney failure, dialysis care or kidney transplant status
+N18	ckd	Chronic kidney disease (N18)
+U8[0-4]|U8[89]	amr	Coded antimicrobial resistance (including legacy UK codes)

@@ -80,7 +80,7 @@ p20115	birth_country_nonUK	i0	# Country of Birth (non-UK origin)
 p20116	smoke_status	i0	
 p20117	alcohol_status	i0	
 p20119	job2	i0	# Current employment status - corrected
-p20126	depress	i0	
+p20126	mdd_20126	i0	# UKB combined bipolar and major depression status, retain original categories
 p20127	neuroticism	i0	
 p20160	smoke_ever	i0	
 p20161	smoke_pack	i0	
