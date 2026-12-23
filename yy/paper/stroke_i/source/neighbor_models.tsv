@@ -1,0 +1,25 @@
+analysis	reference	model	metric	reference_value	model_value	difference	lower	upper	test_known_N	test_cases	test_families	valid_bootstraps	layer
+held-out ten-year prediction	molecular model	neighbor_risk	AUC_IPCW	0.7519943421410434	0.6903183432149512	-0.06167599892609221	-0.07700165828291408	-0.04746778847306059	92231	962	76945	1000	met
+held-out ten-year prediction	molecular model	neighbor_risk	Brier_IPCW	0.009968370270697937	0.0100234983438462	5.512807314825806e-05	4.108740659210983e-05	6.970077363007438e-05	92231	962	76945	1000	met
+held-out ten-year prediction	molecular model	neighbor_risk	LogLoss_IPCW	0.0528740682119158	0.05485980838635102	0.001985740174435216	0.001473229423881747	0.002542877394282651	92231	962	76945	1000	met
+held-out ten-year prediction	molecular model	neighbor_risk	predicted_minus_observed_risk	0.0004234584001351796	-0.0002497900276659162	-0.0006732484278010958	-0.0007255594673495686	-0.0006202306898982247	92231	962	76945	1000	met
+held-out ten-year prediction	molecular model	blended_risk	AUC_IPCW	0.7519943421410434	0.7519943421410434	0.0	0.0	0.0	92231	962	76945	1000	met
+held-out ten-year prediction	molecular model	blended_risk	Brier_IPCW	0.009968370270697937	0.009968370270697937	0.0	0.0	0.0	92231	962	76945	1000	met
+held-out ten-year prediction	molecular model	blended_risk	LogLoss_IPCW	0.0528740682119158	0.0528740682119158	0.0	0.0	0.0	92231	962	76945	1000	met
+held-out ten-year prediction	molecular model	blended_risk	predicted_minus_observed_risk	0.0004234584001351796	0.0004234584001351796	0.0	0.0	0.0	92231	962	76945	1000	met
+held-out ten-year prediction	molecular model	neighbor_risk	AUC_IPCW	0.78357343195138	0.6731628737032692	-0.1104105582481107	-0.1581977931044441	-0.06534453947505593	7591	94	7431	1000	prot_met
+held-out ten-year prediction	molecular model	neighbor_risk	Brier_IPCW	0.01152289265745099	0.01170951438064491	0.000186621723193928	6.711616089534792e-05	0.0003314123473775138	7591	94	7431	1000	prot_met
+held-out ten-year prediction	molecular model	neighbor_risk	LogLoss_IPCW	0.0577944010252717	0.06220780710130582	0.004413406076034118	0.002402634127238945	0.006643087541464658	7591	94	7431	1000	prot_met
+held-out ten-year prediction	molecular model	neighbor_risk	predicted_minus_observed_risk	-0.0005357302129614292	-0.0001113515136240846	0.0004243786993373446	0.000178856472703372	0.0006601749105162718	7591	94	7431	1000	prot_met
+held-out ten-year prediction	molecular model	blended_risk	AUC_IPCW	0.78357343195138	0.78357343195138	0.0	0.0	0.0	7591	94	7431	1000	prot_met
+held-out ten-year prediction	molecular model	blended_risk	Brier_IPCW	0.01152289265745099	0.01152289265745099	0.0	0.0	0.0	7591	94	7431	1000	prot_met
+held-out ten-year prediction	molecular model	blended_risk	LogLoss_IPCW	0.0577944010252717	0.0577944010252717	0.0	0.0	0.0	7591	94	7431	1000	prot_met
+held-out ten-year prediction	molecular model	blended_risk	predicted_minus_observed_risk	-0.0005357302129614292	-0.0005357302129614292	0.0	0.0	0.0	7591	94	7431	1000	prot_met
+held-out ten-year prediction	molecular model	neighbor_risk	AUC_IPCW	0.7845220707914484	0.6656713508962294	-0.118850719895219	-0.1700482135195378	-0.07107550240437262	7671	96	7509	1000	prot
+held-out ten-year prediction	molecular model	neighbor_risk	Brier_IPCW	0.01167756074021206	0.01184823097317824	0.0001706702329661823	5.586509300409925e-05	0.0003129981411957706	7671	96	7509	1000	prot
+held-out ten-year prediction	molecular model	neighbor_risk	LogLoss_IPCW	0.0584597916360145	0.06299193163406072	0.004532139998046227	0.002442388852037278	0.006693882315243695	7671	96	7509	1000	prot
+held-out ten-year prediction	molecular model	neighbor_risk	predicted_minus_observed_risk	-0.0005729539893788611	-0.0004036653273510455	0.0001692886620278157	-7.721573498171636e-05	0.0004227221304378899	7671	96	7509	1000	prot
+held-out ten-year prediction	molecular model	blended_risk	AUC_IPCW	0.7845220707914484	0.7845220707914484	0.0	0.0	0.0	7671	96	7509	1000	prot
+held-out ten-year prediction	molecular model	blended_risk	Brier_IPCW	0.01167756074021206	0.01167756074021206	0.0	0.0	0.0	7671	96	7509	1000	prot
+held-out ten-year prediction	molecular model	blended_risk	LogLoss_IPCW	0.0584597916360145	0.0584597916360145	0.0	0.0	0.0	7671	96	7509	1000	prot
+held-out ten-year prediction	molecular model	blended_risk	predicted_minus_observed_risk	-0.0005729539893788611	-0.0005729539893788611	0.0	0.0	0.0	7671	96	7509	1000	prot

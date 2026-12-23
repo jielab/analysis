@@ -1,0 +1,59 @@
+[EXEC] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/cad_incident.py --analysis-root /work/sph-huangj/analysis/yy --ygb-phe /work/sph-huangj/phe/ygb --roster /work/sph-huangj/analysis/yy/tmp/freeze/c1_outer_roster_seed2026.tsv --r-bin /work/sph-huangj/scripts/0f/0os.sh --cores 20 --bootstrap 1000 --supp-template /work/sph-huangj/scripts/yy/f/assets/yy_Supp_before_S13.docx
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u06b>
+Subject: Job 4533140: <yy.incident.cad> in cluster <qmhpc> Exited
+
+Job <yy.incident.cad> was submitted from host <a04u28l> by user <sph-huangj> in cluster <qmhpc> at Sun Dec 20 18:32:13 2026
+Job was executed on host(s) <20*b07u06b>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sun Dec 20 18:32:23 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/yy> was used as the working directory.
+Started at Sun Dec 20 18:32:23 2026
+Terminated at Sun Dec 20 18:32:47 2026
+Results reported at Sun Dec 20 18:32:47 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J yy.incident.cad
+#BSUB -q 33
+#BSUB -n 20
+#BSUB -R "span[hosts=1]"
+#BSUB -o /work/sph-huangj/analysis/yy/paper/jobs/run/logs/incident.cad.%J.out
+#BSUB -e /work/sph-huangj/analysis/yy/paper/jobs/run/logs/incident.cad.%J.err
+set -euo pipefail
+umask 077
+[[ -n "${LSB_JOBID:-}" ]] || exit 2
+[[ ${LSB_DJOB_NUMPROC:-0} -ge 20 ]] || exit 2
+source /work/sph-huangj/scripts/0f/0os.sh
+# Dependencies: paper.inputs
+# Scientific command: /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/cad_incident.py --analysis-root /work/sph-huangj/analysis/yy --ygb-phe /work/sph-huangj/phe/ygb --roster /work/sph-huangj/analysis/yy/tmp/freeze/c1_outer_roster_seed2026.tsv --r-bin /work/sph-huangj/scripts/0f/0os.sh --cores 20 --bootstrap 1000 --supp-template /work/sph-huangj/scripts/yy/f/assets/yy_Supp_before_S13.docx
+exec /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/yy/f/yy_scheduler.py worker --plan /work/sph-huangj/analysis/yy/paper/jobs/run/plan.json --key incident.cad
+
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   1.96 sec.
+    Max Memory :                                 136 MB
+    Average Memory :                             97.33 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                6
+    Run time :                                   22 sec.
+    Turnaround time :                            34 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/yy/paper/jobs/run/logs/incident.cad.4533140.err> for stderr output of this job.
+

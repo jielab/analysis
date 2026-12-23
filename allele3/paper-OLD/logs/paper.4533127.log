@@ -1,0 +1,50 @@
+5 main figures + 10 supplementary figures, 1 main table + 10 supplementary tables. See Availability.tsv.
+Published /work/sph-huangj/analysis/allele3/paper/main
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u19a>
+Subject: Job 4533127: <allele3.paper> in cluster <qmhpc> Done
+
+Job <allele3.paper> was submitted from host <a04u28l> by user <sph-huangj> in cluster <qmhpc> at Sun Dec 20 18:31:08 2026
+Job was executed on host(s) <b07u19a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sun Dec 20 18:31:08 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/allele3> was used as the working directory.
+Started at Sun Dec 20 18:31:08 2026
+Terminated at Sun Dec 20 18:32:18 2026
+Results reported at Sun Dec 20 18:32:18 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- /work/sph-huangj/scripts/allele3
+export MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MPLCONFIGDIR=/work/sph-huangj/analysis/allele3/paper/tmp/matplotlib
+exec /work/sph-huangj/.conda/envs/allele3-evolution/bin/python /work/sph-huangj/scripts/allele3/f/paper_workflow.py run --analysis-root /work/sph-huangj/analysis/allele3 --out /work/sph-huangj/analysis/allele3/paper 
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   17.34 sec.
+    Max Memory :                                 117 MB
+    Average Memory :                             77.88 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                6
+    Run time :                                   70 sec.
+    Turnaround time :                            70 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/allele3/paper/logs/paper.4533127.err> for stderr output of this job.
+

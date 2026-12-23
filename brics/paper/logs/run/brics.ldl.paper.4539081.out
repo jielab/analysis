@@ -1,0 +1,55 @@
+[stage] ldl/paper
+[PRSformer] ldl incompatible_export | [Errno 2] No such file or directory: '/work/sph-huangj/analysis/brics/4.prsformer/tmp/ldl/data.tsv.gz'
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u19a>
+Subject: Job 4539081: <brics.ldl.paper> in cluster <qmhpc> Done
+
+Job <brics.ldl.paper> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Tue Dec 22 12:06:12 2026
+Job was executed on host(s) <8*b07u19a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Tue Dec 22 12:06:14 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Tue Dec 22 12:06:14 2026
+Terminated at Tue Dec 22 12:10:00 2026
+Results reported at Tue Dec 22 12:10:00 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+echo '[stage] ldl/paper'
+export WORKFLOW_CORES=8
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+export NUMEXPR_NUM_THREADS=1
+/work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/paper/jobs/run ldl paper
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   184.45 sec.
+    Max Memory :                                 2703 MB
+    Average Memory :                             1422.56 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                6
+    Run time :                                   225 sec.
+    Turnaround time :                            228 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/paper/logs/run/brics.ldl.paper.4539081.err> for stderr output of this job.
+

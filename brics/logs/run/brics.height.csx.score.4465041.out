@@ -1,0 +1,52 @@
+[scoring] chromosome processes=4; PLINK threads/process=2; PLINK memory/process=8192 MiB
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n12>
+Subject: Job 4465041: <brics.height.csx.score> in cluster <qmhpc> Done
+
+Job <brics.height.csx.score> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:00 2026
+Job was executed on host(s) <8*r13n12>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 18:55:56 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec  2 18:55:56 2026
+Terminated at Wed Dec  2 19:52:33 2026
+Results reported at Wed Dec  2 19:52:33 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=8
+export OMP_NUM_THREADS=8
+export MKL_NUM_THREADS=8
+export NUMEXPR_NUM_THREADS=8
+export WORKFLOW_CORES=8
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run height csx.score
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   9913.00 sec.
+    Max Memory :                                 15944 MB
+    Average Memory :                             12320.78 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              13
+    Max Threads :                                43
+    Run time :                                   3396 sec.
+    Turnaround time :                            14313 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.height.csx.score.4465041.err> for stderr output of this job.
+

@@ -1,0 +1,25 @@
+2026-12-04T01:04:06+00:00
+/work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/diet/f/publication.py --output /work/sph-huangj/analysis/diet --study maha --scope all --rscript /work/sph-huangj/scripts/0f/0os.r.sh
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[publication] wrote FigS1.score_distribution_concordance.png
+[publication] wrote Fig1.ygb.phewas.png
+[publication] wrote Fig2.ygb.precision.png
+[publication] wrote FigS3.ygb.prospective_sensitivity.png
+[publication] wrote FigS4.ygb.joint_risk.png
+[publication] wrote FigS8.ygb.construct_stress_tests.png
+[publication] wrote Fig3.nhanes.mortality.png
+[publication] wrote FigS9.nhanes.validation.png
+[publication] wrote FigS10.nhanes.construct_concordance.png
+[publication] wrote Fig4.chns.mortality.png
+[publication] wrote Exploratory_CHNS_construct_validation.png
+Scale for colour is already present.
+Adding another scale for colour, which will replace the existing scale.
+[publication] wrote Exploratory_CHNS_external_validation.png
+[publication] wrote FigS7.chns.high_event_sensitivity.png
+[publication] wrote FigS6.chns.mortality_sensitivity.png
+[publication] verified contiguous Fig numbering: 1-5
+[publication] verified contiguous FigS numbering: 1-10
+[publication] complete: /work/sph-huangj/analysis/diet/.cache/publication/tmpa488i6kr/paper/maha
+MAHA all final complete
+/work/sph-huangj/analysis/diet/.cache/publication/tmpa488i6kr/paper/maha/MAHA.Supplementary.Tables.xlsx
+Published maha (all): /work/sph-huangj/analysis/diet/paper/maha

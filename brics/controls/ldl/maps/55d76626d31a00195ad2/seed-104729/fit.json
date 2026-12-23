@@ -1,0 +1,24 @@
+{
+  "primary_weights_sha256": "49ba238b566e3fee71ac0b39e1d513cb6c28bd9242c78414ea1a7c0dbd5a2631",
+  "variant_assignment_sha256": "49e66c9747c360efba4193b0356edf68c93d78fee5018acbfc234a8a5c315ff9",
+  "seed": 104729,
+  "max_total_score_error": 5.87618960956604e-06,
+  "fit": {
+    "train_n": 141918,
+    "tune_n": 30657,
+    "fit": {
+      "implementation": "actual R glmnet",
+      "version": "5.0",
+      "family": "gaussian OOF residual",
+      "alpha": 0.5,
+      "lambda": 9.7181e-06,
+      "blend": 1,
+      "tune_loss": 0.6394,
+      "selection_metric": "MSE",
+      "train_n": 141918,
+      "tune_n": 30657,
+      "test_outcomes_used": false
+    }
+  },
+  "test_labels_used": false
+}

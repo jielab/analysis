@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "bsub",
+    "-J",
+    "flt-paper-edu",
+    "-q",
+    "38",
+    "-n",
+    "6",
+    "-R",
+    "span[hosts=1]",
+    "-oo",
+    "/work/sph-huangj/analysis/flt/paper/jobs/edu-tkyumjov/%J.out",
+    "-eo",
+    "/work/sph-huangj/analysis/flt/paper/jobs/edu-tkyumjov/%J.err"
+  ],
+  "command_sha256": "d445fb7f3bb04245ee5ae3b6ba65471cf5f83c4ee931c83dce4fa21baa0206ce",
+  "finished_at": "2026-12-23T08:49:52.004866+00:00",
+  "generation": "bc3a8b5597c346b2a5d485631eb6bc52",
+  "job_id": "4543132",
+  "returncode": 0,
+  "status": "submitted",
+  "stderr": "",
+  "stdout": "Job <4543132> is submitted to queue <38>.\n",
+  "submitted_at": "2026-12-23T08:49:51.908685+00:00",
+  "timeout_seconds": 300.0
+}

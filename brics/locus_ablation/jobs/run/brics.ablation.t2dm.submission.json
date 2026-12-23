@@ -1,0 +1,26 @@
+{
+  "status": "submitted",
+  "argv": [
+    "bsub",
+    "-J",
+    "brics.ablation.t2dm",
+    "-n",
+    "20",
+    "-R",
+    "span[hosts=1]",
+    "-oo",
+    "/work/sph-huangj/analysis/brics/locus_ablation/logs/run/brics.ablation.t2dm.%J.out",
+    "-eo",
+    "/work/sph-huangj/analysis/brics/locus_ablation/logs/run/brics.ablation.t2dm.%J.err",
+    "-q",
+    "33"
+  ],
+  "submitted_at": "2026-12-16T15:15:55.829522+00:00",
+  "job_id": "4521119",
+  "returncode": 0,
+  "stdout": "Job <4521119> is submitted to queue <33>.\n",
+  "stderr": "",
+  "timeout_seconds": 300.0,
+  "command_sha256": "d9031e97c26959c7b66f6bc24dddd2d3a24e46fadcf2f48418995b9205187199",
+  "finished_at": "2026-12-16T15:15:55.897225+00:00"
+}

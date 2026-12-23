@@ -1,0 +1,238 @@
+[BRICS ABM] START transformer: device=cpu, train=169,631, tune=36,730, epochs=30
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=32/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=8,896/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=17,952/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=27,072/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=36,032/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=45,024/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=53,952/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=62,976/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=72,000/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=80,992/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=90,080/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=99,072/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=108,160/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=117,216/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=126,496/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=135,680/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=144,768/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=153,728/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=162,784/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=1/30 train=169,631/169,631 device=cpu
+[BRICS ABM] transformer epoch=1 tune_loss=0.016793441
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=32/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=9,632/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=19,456/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=29,344/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=39,360/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=49,408/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=59,360/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=69,344/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=79,456/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=89,664/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=99,904/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=110,048/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=120,032/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=129,600/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=139,168/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=148,704/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=158,304/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=168,000/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=2/30 train=169,631/169,631 device=cpu
+[BRICS ABM] transformer epoch=2 tune_loss=0.016848568
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=32/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=9,632/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=19,264/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=28,800/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=38,336/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=48,224/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=58,080/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=67,840/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=77,632/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=87,360/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=96,992/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=106,624/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=116,320/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=125,952/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=135,456/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=145,024/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=154,496/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=163,712/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=3/30 train=169,631/169,631 device=cpu
+[BRICS ABM] transformer epoch=3 tune_loss=0.016763038
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=32/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=10,016/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=20,000/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=30,048/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=40,128/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=50,176/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=60,256/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=70,304/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=80,320/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=90,336/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=100,384/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=110,400/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=120,416/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=130,400/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=140,416/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=150,464/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=160,384/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=4/30 train=169,631/169,631 device=cpu
+[BRICS ABM] transformer epoch=4 tune_loss=0.016677082
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=32/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=9,824/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=19,456/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=29,248/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=39,040/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=48,736/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=58,560/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=68,384/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=77,792/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=87,232/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=96,992/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=106,656/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=115,936/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=125,216/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=134,560/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=143,424/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=152,384/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=161,408/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=5/30 train=169,631/169,631 device=cpu
+[BRICS ABM] transformer epoch=5 tune_loss=0.016697533
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=32/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=9,856/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=19,744/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=29,344/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=39,168/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=48,960/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=58,816/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=68,672/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=78,560/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=88,416/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=98,112/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=107,968/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=117,824/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=127,680/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=137,536/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=147,392/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=157,184/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=167,008/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=6/30 train=169,631/169,631 device=cpu
+[BRICS ABM] transformer epoch=6 tune_loss=0.016691949
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=32/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=9,888/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=19,744/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=29,664/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=39,648/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=49,664/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=59,648/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=69,568/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=79,520/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=89,472/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=99,424/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=109,408/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=119,424/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=129,440/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=139,392/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=149,344/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=159,264/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=169,216/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=7/30 train=169,631/169,631 device=cpu
+[BRICS ABM] transformer epoch=7 tune_loss=0.016687519
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=32/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=9,920/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=19,840/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=29,792/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=39,712/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=49,600/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=59,488/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=69,440/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=79,424/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=89,408/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=99,392/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=109,376/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=119,360/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=129,344/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=139,360/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=149,376/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=159,392/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=169,344/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=8/30 train=169,631/169,631 device=cpu
+[BRICS ABM] transformer epoch=8 tune_loss=0.016668555
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=32/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=9,920/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=19,840/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=29,696/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=39,584/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=49,472/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=59,360/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=69,248/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=79,200/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=89,056/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=98,944/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=108,832/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=118,688/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=128,320/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=137,888/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=147,456/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=157,088/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=166,976/169,631 device=cpu
+[BRICS ABM] PROGRESS transformer epoch=9/30 train=169,631/169,631 device=cpu
+[BRICS ABM] transformer epoch=9 tune_loss=0.016733425
+[BRICS ABM] PROGRESS predict transformer: 74,400/487,162
+[BRICS ABM] PROGRESS predict transformer: 148,608/487,162
+[BRICS ABM] PROGRESS predict transformer: 222,464/487,162
+[BRICS ABM] PROGRESS predict transformer: 296,704/487,162
+[BRICS ABM] PROGRESS predict transformer: 371,072/487,162
+[BRICS ABM] PROGRESS predict transformer: 446,304/487,162
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u25a>
+Subject: Job 4465087: <brics.t2dm.blocknet.disco> in cluster <qmhpc> Done
+
+Job <brics.t2dm.blocknet.disco> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:25 2026
+Job was executed on host(s) <8*b07u25a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 23:25:47 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec  2 23:25:47 2026
+Terminated at Thu Dec  3 02:17:06 2026
+Results reported at Thu Dec  3 02:17:06 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=8
+export OMP_NUM_THREADS=8
+export MKL_NUM_THREADS=8
+export NUMEXPR_NUM_THREADS=8
+export WORKFLOW_CORES=8
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run t2dm blocknet.disco
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   55191.16 sec.
+    Max Memory :                                 11398 MB
+    Average Memory :                             9567.53 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   4 MB
+    Max Processes :                              3
+    Max Threads :                                33
+    Run time :                                   10273 sec.
+    Turnaround time :                            37361 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.t2dm.blocknet.disco.4465087.err> for stderr output of this job.
+

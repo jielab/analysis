@@ -1,0 +1,34 @@
+figure	analysis	file_stem	status
+Fig2	AF and PHRED by modern rank	af_avi	available
+Fig3	Fixed dated panel by rank	epoch_rank	available
+Legacy	Adjusted matched time contrasts	age_models	available
+Fig5	ERV1 arm decomposition	erv1_arms	available
+Audit	turnover_displacement	turnover_displacement	available
+Audit	turnover_amplitude	turnover_amplitude	available
+Audit	turnover_modern	turnover_modern	available
+Audit	turnover_modern_blocks	turnover_modern_blocks	available
+Audit	turnover_flow	turnover_flow	available
+Audit	turnover_design	turnover_design	available
+Audit	turnover_pca	turnover_pca	available
+Audit	turnover_loci	turnover_loci	available
+Audit	turnover_summary	turnover_summary	available
+Audit	turnover_regions	turnover_regions	available
+Audit	turnover_exclusions	turnover_exclusions	available
+Audit	turnover_pc_balance	turnover_pc_balance	available
+Audit	same_site	same_site	available
+Audit	same_blocks	same_blocks	available
+Audit	age_capture_counts	age_capture_counts	available
+Audit	age_magnitude	age_magnitude	available
+Audit	rank_effects	rank_effects	available
+Audit	rank_blocks	rank_blocks	available
+Audit	rank_yield	rank_yield	available
+Audit	anchor_curve	anchor_curve	available
+Audit	balance_effects	balance_effects	available
+Audit	choice_transfer	choice_transfer	available
+Audit	age_capture	age_capture	available
+Audit	age_pairs	age_pairs	available
+Audit	age_sensitivity	age_sensitivity	available
+Audit	age_pair_blocks	age_pair_blocks	available
+Audit	rank_robustness	rank_robustness	available
+Audit	erv1_sensitivity	erv1_sensitivity	available
+Audit	signed_estimates	signed_estimates	unavailable or not estimable

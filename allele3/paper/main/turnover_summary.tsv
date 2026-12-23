@@ -1,0 +1,14 @@
+panel	eligible	margin_pp	n_switch	pct_switch	n_chromosomes	modern_testable	modern_same_sign	region_consistent	n_holm	n_follow_up	n_holm_family	median_swing_pp	status	reason
+primary	3838	0.0	147.0	3.83011985409	22.0	147.0	130.0	85.0	NA	NA	NA	4.0725666218	descriptive_only	NA
+primary	3838	2.0	30.0	0.78165711308	14.0	30.0	28.0	27.0	NA	NA	NA	9.51461014463	descriptive_only	NA
+primary	3838	5.0	5.0	0.130276185513	4.0	5.0	4.0	5.0	1.0	1.0	5392.0	18.8618293402	estimated	NA
+primary	3838	10.0	2.0	0.0521104742053	1.0	2.0	2.0	2.0	NA	NA	NA	39.1243354927	descriptive_only	NA
+same_order_global	4329	0.0	171.0	3.9501039501	22.0	171.0	140.0	90.0	NA	NA	NA	3.6404707947	descriptive_only	NA
+same_order_global	4329	2.0	31.0	0.716100716101	14.0	31.0	28.0	28.0	NA	NA	NA	9.21442762935	descriptive_only	NA
+same_order_global	4329	5.0	5.0	0.1155001155	4.0	5.0	4.0	5.0	NA	NA	NA	18.8618293402	descriptive_only	NA
+same_order_global	4329	10.0	2.0	0.0462000462	1.0	2.0	2.0	2.0	NA	NA	NA	39.1243354927	descriptive_only	NA
+all_HQ_K2	5223	0.0	204.0	3.90580126364	22.0	204.0	165.0	109.0	NA	NA	NA	3.88321252401	descriptive_only	NA
+all_HQ_K2	5223	2.0	41.0	0.784989469653	16.0	41.0	37.0	37.0	NA	NA	NA	10.249603993	descriptive_only	NA
+all_HQ_K2	5223	5.0	10.0	0.191460846257	6.0	10.0	9.0	10.0	NA	NA	NA	14.5437337142	descriptive_only	NA
+all_HQ_K2	5223	10.0	2.0	0.0382921692514	1.0	2.0	2.0	2.0	NA	NA	NA	39.1243354927	descriptive_only	NA
+primary_native_only	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	not_estimable	no supported sites

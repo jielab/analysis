@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="168mm" viewBox="0 0 1200 1120" font-family="Arial, Helvetica, sans-serif" font-variant-numeric="tabular-nums">
+<title>Temperature, mosquito life stages and dengue outcomes</title><desc>Published contrasts in Leiden parks and residential areas, and two outcomes in the Yogyakarta trial. Scales differ by panel.</desc>
+<rect x="0" y="0" width="1200" height="1120" fill="#ffffff"/>
+<text x="12" y="44" fill="#172e38" font-size="35" text-anchor="start" font-weight="700" >a</text>
+<text x="61" y="44" fill="#172e38" font-size="32" text-anchor="start" font-weight="700" >Air temperature in Leiden</text>
+<circle cx="674" cy="35" r="11" fill="#007263"/>
+<text x="696" y="44" fill="#007263" font-size="25" text-anchor="start" font-weight="700" >Parks</text>
+<rect x="808" y="24" width="21" height="21" fill="#394C7F"/>
+<text x="844" y="44" fill="#394C7F" font-size="25" text-anchor="start" font-weight="700" >Residential areas</text>
+<line x1="290" x2="290" y1="78" y2="238" stroke="#d0dbe0" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="290" y="272" fill="#435961" font-size="24" text-anchor="middle" font-weight="400" >16</text>
+<line x1="500" x2="500" y1="78" y2="238" stroke="#d0dbe0" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="500" y="272" fill="#435961" font-size="24" text-anchor="middle" font-weight="400" >18</text>
+<line x1="710" x2="710" y1="78" y2="238" stroke="#d0dbe0" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="710" y="272" fill="#435961" font-size="24" text-anchor="middle" font-weight="400" >20</text>
+<line x1="920" x2="920" y1="78" y2="238" stroke="#d0dbe0" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="920" y="272" fill="#435961" font-size="24" text-anchor="middle" font-weight="400" >22</text>
+<line x1="1130" x2="1130" y1="78" y2="238" stroke="#d0dbe0" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1130" y="272" fill="#435961" font-size="24" text-anchor="middle" font-weight="400" >24</text>
+<text x="61" y="123" fill="#172e38" font-size="27" text-anchor="start" font-weight="500" >Mean</text>
+<line x1="415.99999999999994" x2="531.5000000000001" y1="101" y2="129" stroke="#435961" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="415.99999999999994" cy="101" r="11" fill="#007263"/>
+<rect x="521.5000000000001" y="119" width="20" height="20" fill="#394C7F"/>
+<text x="394.99999999999994" y="109" fill="#007263" font-size="25" text-anchor="end" font-weight="700" >17.2</text>
+<text x="552.5000000000001" y="137" fill="#394C7F" font-size="25" text-anchor="start" font-weight="700" >18.3</text>
+<text x="61" y="213" fill="#172e38" font-size="27" text-anchor="start" font-weight="500" >Maximum</text>
+<line x1="1014.4999999999999" x2="1014.4999999999999" y1="191" y2="219" stroke="#435961" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="1014.4999999999999" cy="191" r="11" fill="#007263"/>
+<rect x="1004.4999999999999" y="209" width="20" height="20" fill="#394C7F"/>
+<text x="993.4999999999999" y="199" fill="#007263" font-size="25" text-anchor="end" font-weight="700" >22.9</text>
+<text x="1035.5" y="227" fill="#394C7F" font-size="25" text-anchor="start" font-weight="700" >22.9</text>
+<line x1="290" x2="1130" y1="239" y2="239" stroke="#435961" stroke-width="2" stroke-dasharray="none"/>
+<text x="710" y="306" fill="#172e38" font-size="25" text-anchor="middle" font-weight="400" >Air temperature (°C)</text>
+<line x1="12" x2="1188" y1="338" y2="338" stroke="#d0dbe0" stroke-width="2" stroke-dasharray="none"/>
+<text x="12" y="387" fill="#172e38" font-size="35" text-anchor="start" font-weight="700" >b</text>
+<text x="61" y="387" fill="#172e38" font-size="32" text-anchor="start" font-weight="700" >Where each mosquito life stage was recorded in Leiden</text>
+<text x="61" y="443" fill="#435961" font-size="24" text-anchor="start" font-weight="700" >Observation</text>
+<text x="542" y="443" fill="#435961" font-size="24" text-anchor="middle" font-weight="700" >Share of each row total</text>
+<text x="935" y="443" fill="#007263" font-size="24" text-anchor="end" font-weight="700" >Parks</text>
+<text x="1178" y="443" fill="#394C7F" font-size="24" text-anchor="end" font-weight="700" >Residential areas</text>
+<text x="61" y="507" fill="#172e38" font-size="26" text-anchor="start" font-weight="400" >Adult females</text>
+<rect x="290" y="480" width="329.0302141390437" height="36" fill="#007263"/>
+<rect x="619.0302141390437" y="480" width="178.96978586095628" height="36" fill="#394C7F"/>
+<line x1="619.0302141390437" x2="619.0302141390437" y1="480" y2="516" stroke="#ffffff" stroke-width="3" stroke-dasharray="none"/>
+<text x="454.51510706952183" y="506" fill="#ffffff" font-size="23" text-anchor="middle" font-weight="700" >64.8%</text>
+<text x="708.5151070695218" y="506" fill="#ffffff" font-size="23" text-anchor="middle" font-weight="700" >35.2%</text>
+<text x="935" y="507" fill="#007263" font-size="27" text-anchor="end" font-weight="700" >6,624</text>
+<text x="1178" y="507" fill="#394C7F" font-size="27" text-anchor="end" font-weight="700" >3,603</text>
+<text x="61" y="571" fill="#172e38" font-size="26" text-anchor="start" font-weight="400" >Egg rafts</text>
+<rect x="290" y="544" width="138.39915522703274" height="36" fill="#007263"/>
+<rect x="428.39915522703274" y="544" width="369.60084477296726" height="36" fill="#394C7F"/>
+<line x1="428.39915522703274" x2="428.39915522703274" y1="544" y2="580" stroke="#ffffff" stroke-width="3" stroke-dasharray="none"/>
+<text x="359.19957761351634" y="570" fill="#ffffff" font-size="23" text-anchor="middle" font-weight="700" >27.2%</text>
+<text x="613.1995776135163" y="570" fill="#ffffff" font-size="23" text-anchor="middle" font-weight="700" >72.8%</text>
+<text x="935" y="571" fill="#007263" font-size="27" text-anchor="end" font-weight="700" >774</text>
+<text x="1178" y="571" fill="#394C7F" font-size="27" text-anchor="end" font-weight="700" >2,067</text>
+<text x="61" y="635" fill="#172e38" font-size="26" text-anchor="start" font-weight="400" >Larvae</text>
+<rect x="290" y="608" width="0" height="36" fill="#007263"/>
+<rect x="290" y="608" width="508" height="36" fill="#394C7F"/>
+<text x="544" y="634" fill="#ffffff" font-size="23" text-anchor="middle" font-weight="700" >100%</text>
+<text x="935" y="635" fill="#007263" font-size="27" text-anchor="end" font-weight="700" >0</text>
+<text x="1178" y="635" fill="#394C7F" font-size="27" text-anchor="end" font-weight="700" >665</text>
+<line x1="290" x2="798" y1="671" y2="671" stroke="#435961" stroke-width="2" stroke-dasharray="none"/>
+<line x1="290" x2="290" y1="671" y2="678" stroke="#435961" stroke-width="2" stroke-dasharray="none"/>
+<text x="290" y="704" fill="#435961" font-size="23" text-anchor="middle" font-weight="400" >0%</text>
+<line x1="417" x2="417" y1="671" y2="678" stroke="#435961" stroke-width="2" stroke-dasharray="none"/>
+<text x="417" y="704" fill="#435961" font-size="23" text-anchor="middle" font-weight="400" >25%</text>
+<line x1="544" x2="544" y1="671" y2="678" stroke="#435961" stroke-width="2" stroke-dasharray="none"/>
+<text x="544" y="704" fill="#435961" font-size="23" text-anchor="middle" font-weight="400" >50%</text>
+<line x1="671" x2="671" y1="671" y2="678" stroke="#435961" stroke-width="2" stroke-dasharray="none"/>
+<text x="671" y="704" fill="#435961" font-size="23" text-anchor="middle" font-weight="400" >75%</text>
+<line x1="798" x2="798" y1="671" y2="678" stroke="#435961" stroke-width="2" stroke-dasharray="none"/>
+<text x="798" y="704" fill="#435961" font-size="23" text-anchor="middle" font-weight="400" >100%</text>
+<line x1="12" x2="1188" y1="732" y2="732" stroke="#d0dbe0" stroke-width="2" stroke-dasharray="none"/>
+<text x="12" y="784" fill="#172e38" font-size="35" text-anchor="start" font-weight="700" >c</text>
+<text x="61" y="784" fill="#172e38" font-size="32" text-anchor="start" font-weight="700" >Mosquito abundance and dengue in Yogyakarta</text>
+<text x="61" y="838" fill="#435961" font-size="24" text-anchor="start" font-weight="700" >Trial outcome</text>
+<text x="1168" y="838" fill="#435961" font-size="24" text-anchor="end" font-weight="700" >Ratio (95% CI)</text>
+<line x1="392" x2="392" y1="855" y2="1035" stroke="#d0dbe0" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="392" y="1066" fill="#435961" font-size="23" text-anchor="middle" font-weight="400" >0.1</text>
+<line x1="505" x2="505" y1="855" y2="1035" stroke="#d0dbe0" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="505" y="1066" fill="#435961" font-size="23" text-anchor="middle" font-weight="400" >0.2</text>
+<line x1="654.3778747222719" x2="654.3778747222719" y1="855" y2="1035" stroke="#d0dbe0" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="654.3778747222719" y="1066" fill="#435961" font-size="23" text-anchor="middle" font-weight="400" >0.5</text>
+<line x1="767.3778747222719" x2="767.3778747222719" y1="855" y2="1035" stroke="#172e38" stroke-width="2.4" stroke-dasharray="7,5"/>
+<text x="767.3778747222719" y="1066" fill="#435961" font-size="23" text-anchor="middle" font-weight="400" >1.0</text>
+<line x1="833.4786373037625" x2="833.4786373037625" y1="855" y2="1035" stroke="#d0dbe0" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="833.4786373037625" y="1066" fill="#435961" font-size="23" text-anchor="middle" font-weight="400" >1.5</text>
+<text x="61" y="892" fill="#172e38" font-size="26" text-anchor="start" font-weight="600" >Mosquito abundance</text>
+<text x="61" y="922" fill="#435961" font-size="24" text-anchor="start" font-weight="400" >Count ratio</text>
+<line x1="740.8833010612884" x2="792.9733385906528" y1="897" y2="897" stroke="#172e38" stroke-width="4" stroke-dasharray="none"/>
+<line x1="740.8833010612884" x2="740.8833010612884" y1="886" y2="908" stroke="#172e38" stroke-width="3" stroke-dasharray="none"/>
+<line x1="792.9733385906528" x2="792.9733385906528" y1="886" y2="908" stroke="#172e38" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="767.3778747222719" cy="897" r="11" fill="#172e38"/>
+<text x="1168" y="906" fill="#172e38" font-size="26" text-anchor="end" font-weight="700" >1.00 (0.85–1.17)</text>
+<text x="61" y="983" fill="#172e38" font-size="26" text-anchor="start" font-weight="600" >Symptomatic dengue</text>
+<text x="61" y="1013" fill="#435961" font-size="24" text-anchor="start" font-weight="400" >Odds ratio</text>
+<line x1="458.1007625814906" x2="596.2311061925093" y1="988" y2="988" stroke="#993F20" stroke-width="4" stroke-dasharray="none"/>
+<line x1="458.1007625814906" x2="458.1007625814906" y1="977" y2="999" stroke="#993F20" stroke-width="3" stroke-dasharray="none"/>
+<line x1="596.2311061925093" x2="596.2311061925093" y1="977" y2="999" stroke="#993F20" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="527.7846263121705" cy="988" r="11" fill="#993F20"/>
+<text x="1168" y="997" fill="#993F20" font-size="26" text-anchor="end" font-weight="700" >0.23 (0.15–0.35)</text>
+<line x1="392" x2="844" y1="1035" y2="1035" stroke="#435961" stroke-width="2" stroke-dasharray="none"/>
+<text x="620" y="1106" fill="#172e38" font-size="25" text-anchor="middle" font-weight="400" >Intervention relative to control (log scale)</text>
+</svg>

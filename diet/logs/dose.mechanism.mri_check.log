@@ -1,0 +1,19 @@
+2026-12-03T23:14:41+00:00
+/work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/diet/dose/mechanism.py
+{
+  "status": "PASS",
+  "models": 2600,
+  "exposures": 10,
+  "outcomes": 260,
+  "N_min": 43835,
+  "N_max": 46552,
+  "age_center_source": "baseline",
+  "BH_checks": "all four correction columns independently reproduced",
+  "missing_surface_parcels": [
+    "lh_temporalpole",
+    "rh_temporalpole"
+  ],
+  "tract_3d": "PASS: 27 atlas indices and hemispheres checked; displayed coefficients match current results",
+  "volume_3d": "PASS: 139 unique atlas mappings; 96 cortical fields projected; coefficients and FDR unchanged",
+  "publication_figure": "PASS: four labelled regions and WMH point/CI match original results; b/c brain widths match median a width"
+}

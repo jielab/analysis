@@ -1,0 +1,52 @@
+[PRSformer] height | incompatible_export | [Errno 2] No such file or directory: '/work/sph-huangj/analysis/brics/4.prsformer/tmp/height/data.tsv.gz' 
+ldl | incompatible_export | [Errno 2] No such file or directory: '/work/sph-huangj/analysis/brics/4.prsformer/tmp/ldl/data.tsv.gz' 
+t2dm | incompatible_export | [Errno 2] No such file or directory: '/work/sph-huangj/analysis/brics/4.prsformer/tmp/t2dm/data.tsv.gz'
+[BRICS] /work/sph-huangj/analysis/brics/paper/BRICS/brics_Aggregates.zip
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u02a>
+Subject: Job 4539083: <brics.publication> in cluster <qmhpc> Done
+
+Job <brics.publication> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Tue Dec 22 12:06:12 2026
+Job was executed on host(s) <4*b07u02a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Tue Dec 22 12:21:15 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Tue Dec 22 12:21:15 2026
+Terminated at Tue Dec 22 12:22:12 2026
+Results reported at Tue Dec 22 12:22:12 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/publication/build.py --root /work/sph-huangj/analysis/brics
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   38.89 sec.
+    Max Memory :                                 299 MB
+    Average Memory :                             172.00 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                7
+    Run time :                                   56 sec.
+    Turnaround time :                            960 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/paper/logs/run/brics.publication.4539083.err> for stderr output of this job.
+

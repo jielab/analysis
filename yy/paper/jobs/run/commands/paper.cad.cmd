@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+#BSUB -J yy.paper.cad
+#BSUB -q 33
+#BSUB -n 1
+#BSUB -R "span[hosts=1]"
+#BSUB -o /work/sph-huangj/analysis/yy/paper/jobs/run/logs/paper.cad.%J.out
+#BSUB -e /work/sph-huangj/analysis/yy/paper/jobs/run/logs/paper.cad.%J.err
+set -euo pipefail
+umask 077
+[[ -n "${LSB_JOBID:-}" ]] || exit 2
+[[ ${LSB_DJOB_NUMPROC:-0} -ge 1 ]] || exit 2
+source /work/sph-huangj/scripts/0f/0os.sh
+# Dependencies: ehj
+# Scientific command: /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/ehj_revision.py --final --analysis-root /work/sph-huangj/analysis/yy --cad-bwas-book /work/sph-huangj/analysis/yy/cvd_cad/bwas/CAD_BWAS.xlsx --expected-bwas-runs '{}'
+exec /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/yy/f/yy_scheduler.py worker --plan /work/sph-huangj/analysis/yy/paper/jobs/run/plan.json --key paper.cad

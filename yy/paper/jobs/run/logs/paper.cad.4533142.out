@@ -1,0 +1,60 @@
+[EXEC] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/ehj_revision.py --final --analysis-root /work/sph-huangj/analysis/yy --cad-bwas-book /work/sph-huangj/analysis/yy/cvd_cad/bwas/CAD_BWAS.xlsx --expected-bwas-runs '{}'
+CAD figures, graphical abstract and source workbook written to /work/sph-huangj/analysis/yy/paper/ehj/cad_final
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n24>
+Subject: Job 4533142: <yy.paper.cad> in cluster <qmhpc> Done
+
+Job <yy.paper.cad> was submitted from host <a04u28l> by user <sph-huangj> in cluster <qmhpc> at Sun Dec 20 18:32:13 2026
+Job was executed on host(s) <r13n24>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sun Dec 20 18:36:26 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/yy> was used as the working directory.
+Started at Sun Dec 20 18:36:26 2026
+Terminated at Sun Dec 20 18:37:52 2026
+Results reported at Sun Dec 20 18:37:52 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J yy.paper.cad
+#BSUB -q 33
+#BSUB -n 1
+#BSUB -R "span[hosts=1]"
+#BSUB -o /work/sph-huangj/analysis/yy/paper/jobs/run/logs/paper.cad.%J.out
+#BSUB -e /work/sph-huangj/analysis/yy/paper/jobs/run/logs/paper.cad.%J.err
+set -euo pipefail
+umask 077
+[[ -n "${LSB_JOBID:-}" ]] || exit 2
+[[ ${LSB_DJOB_NUMPROC:-0} -ge 1 ]] || exit 2
+source /work/sph-huangj/scripts/0f/0os.sh
+# Dependencies: ehj
+# Scientific command: /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/ehj_revision.py --final --analysis-root /work/sph-huangj/analysis/yy --cad-bwas-book /work/sph-huangj/analysis/yy/cvd_cad/bwas/CAD_BWAS.xlsx --expected-bwas-runs '{}'
+exec /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/yy/f/yy_scheduler.py worker --plan /work/sph-huangj/analysis/yy/paper/jobs/run/plan.json --key paper.cad
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   48.35 sec.
+    Max Memory :                                 583 MB
+    Average Memory :                             323.67 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                6
+    Run time :                                   85 sec.
+    Turnaround time :                            339 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/yy/paper/jobs/run/logs/paper.cad.4533142.err> for stderr output of this job.
+

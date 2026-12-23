@@ -1,0 +1,7 @@
+﻿outcome,layer,K,domains,positive,interval_above_zero,mean_hybrid_minus_NS,mean_joint_minus_NS,gain_retained,behavior_gain,health_factor_gain,largest_domain,mean_without_largest,note
+cvd_cad,met,50,8,8,7,0.026700209784207,0.029151232277843,0.9159204499393,0.0039945798880307,0.049405839680384,hba1c.pts,0.0092474657119586,"descriptive ratio of contrasts, no pooling of participants or independent replication"
+mi,met,50,8,8,8,0.041572942083307,0.044449685925889,0.93528089608152,0.01713137484662,0.066014509319994,hba1c.pts,0.024397226963846,"descriptive ratio of contrasts, no pooling of participants or independent replication"
+mi,prot,50,8,8,7,0.07473759931334,0.082055730451526,0.91081511190118,0.027608072780384,0.12186712584629,bmi.pts,0.052096910056294,"descriptive ratio of contrasts, no pooling of participants or independent replication"
+cvd_pad,met,50,8,8,8,0.031203749352855,0.035379203590559,0.88197998219445,0.009087544242118,0.053319954463592,hba1c.pts,0.013940627689298,"descriptive ratio of contrasts, no pooling of participants or independent replication"
+cvd_hfail,met,50,8,8,8,0.04353274367753,0.044765923801606,0.97245270466123,0.022857346313921,0.06420814104114,hba1c.pts,0.026604621952916,"descriptive ratio of contrasts, no pooling of participants or independent replication"
+cvd_afib,met,50,8,8,8,0.009054274108318,0.012029484749274,0.7526734766312,0.0067283720489899,0.011380176167646,bmi.pts,0.0068007409660166,"descriptive ratio of contrasts, no pooling of participants or independent replication"

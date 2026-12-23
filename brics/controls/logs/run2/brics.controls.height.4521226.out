@@ -1,0 +1,53 @@
+[map] height seed 104729
+[map] height seed 130363
+[map] height seed 155921
+[done] /work/sph-huangj/analysis/brics/controls/height/reports/7cfe893c9779d1aa6744
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b08u37a>
+Subject: Job 4521226: <brics.controls.height> in cluster <qmhpc> Done
+
+Job <brics.controls.height> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec 16 23:42:37 2026
+Job was executed on host(s) <20*b08u37a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec 16 23:42:38 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec 16 23:42:38 2026
+Terminated at Thu Dec 17 10:18:11 2026
+Results reported at Thu Dec 17 10:18:11 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+export WORKFLOW_CORES=20
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/controls/run.py worker /work/sph-huangj/analysis/brics/controls/jobs/run2/height.json
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   33606.03 sec.
+    Max Memory :                                 32639 MB
+    Average Memory :                             2804.98 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              7
+    Max Threads :                                26
+    Run time :                                   38130 sec.
+    Turnaround time :                            38134 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/controls/logs/run2/brics.controls.height.4521226.err> for stderr output of this job.
+

@@ -1,0 +1,5 @@
+arm	train_N	train_events	validation_N	validation_events	removed_vs_ICD	removed_REF_prevalent	removed_REF_unresolved	metabolic_or_random_exclusions	high_score_cut	risk_assay	status	layer
+ICD only	15043	1002	4392	271	0	0	0	0	0.7057924866676331	protein on paired assay cohort	estimated	prot_met
+REF screen	14822	884	4392	271	221	221	0	0	0.7057924866676331	protein on paired assay cohort	estimated	prot_met
+REF + metabolic screen	14818	880	4392	271	225	221	0	4	0.7057924866676331	protein on paired assay cohort	estimated	prot_met
+REF + random screen	14818	880	4392	271	225	221	0	4	0.7057924866676331	protein on paired assay cohort	estimated	prot_met

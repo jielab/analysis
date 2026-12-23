@@ -1,0 +1,66 @@
+[twins] 0/487,162 profiles, 169,631 TRAIN donors
+[twins] 32,768/487,162 profiles, 169,631 TRAIN donors
+[twins] 65,536/487,162 profiles, 169,631 TRAIN donors
+[twins] 98,304/487,162 profiles, 169,631 TRAIN donors
+[twins] 131,072/487,162 profiles, 169,631 TRAIN donors
+[twins] 163,840/487,162 profiles, 169,631 TRAIN donors
+[twins] 196,608/487,162 profiles, 169,631 TRAIN donors
+[twins] 229,376/487,162 profiles, 169,631 TRAIN donors
+[twins] 262,144/487,162 profiles, 169,631 TRAIN donors
+[twins] 294,912/487,162 profiles, 169,631 TRAIN donors
+[twins] 327,680/487,162 profiles, 169,631 TRAIN donors
+[twins] 360,448/487,162 profiles, 169,631 TRAIN donors
+[twins] 393,216/487,162 profiles, 169,631 TRAIN donors
+[twins] 425,984/487,162 profiles, 169,631 TRAIN donors
+[twins] 458,752/487,162 profiles, 169,631 TRAIN donors
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n41>
+Subject: Job 4465092: <brics.t2dm.twins> in cluster <qmhpc> Done
+
+Job <brics.t2dm.twins> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:27 2026
+Job was executed on host(s) <8*r13n41>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 17:20:46 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec  2 17:20:46 2026
+Terminated at Wed Dec  2 18:51:12 2026
+Results reported at Wed Dec  2 18:51:12 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=8
+export OMP_NUM_THREADS=8
+export MKL_NUM_THREADS=8
+export NUMEXPR_NUM_THREADS=8
+export WORKFLOW_CORES=8
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run t2dm twins
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   41538.75 sec.
+    Max Memory :                                 4073 MB
+    Average Memory :                             3877.41 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   1137 MB
+    Max Processes :                              3
+    Max Threads :                                19
+    Run time :                                   5423 sec.
+    Turnaround time :                            10605 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.t2dm.twins.4465092.err> for stderr output of this job.
+

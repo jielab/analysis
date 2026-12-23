@@ -1,0 +1,62 @@
+{
+  "Figure1": {
+    "title": "Concentration of regional polygenic score variance across 2,356 autosomal blocks.",
+    "legend": "a\u2013c, Each point shows the TRAIN variance of a regional score derived from the single European-discovery PRS-CS weights as a percentage of the sum of all regional score variances. Alternating colours distinguish chromosomes. The ordinate is linear around zero and logarithmic above 0.04%. d\u2013f, Blocks ranked by decreasing variance share for the same traits. Points identify the cumulative share of the first ten blocks. These shares describe the score distribution and do not estimate proportions of phenotype variance explained."
+  },
+  "Figure2": {
+    "title": "Paired performance differences on the full test roster.",
+    "legend": "a\u2013c, Points show differences in predictive R\u00b2 for height and LDL cholesterol and in AUROC for type 2 diabetes. Higher values favour the first method. The two upper rows compare regional versus global fitting using the same weight source within each row, either independent European-discovery PRS-CS weights (EUR) or the matched csx.auto META weights. The two lower rows compare the multichannel block stack with the project implementations of PRS-CSx and DiscoDivas. Horizontal lines show the reported 95% family-bootstrap intervals (1000 resamples). All estimates use the previously inspected TEST partition."
+  },
+  "FigureS6": {
+    "title": "Block-stack performance relative to multichannel comparators by projected genetic ancestry.",
+    "legend": "a\u2013c, Points and horizontal lines show paired differences and 95% family-bootstrap intervals (1000 resamples) for block stack minus each comparator. Test participants are grouped by their 1000 Genomes PCA assignment. EUR, European; AFR, African; SAS, South Asian; EAS, East Asian; OTH, other assignment. Strata lacking reportable intervals are omitted. Each panel has its own scale."
+  },
+  "FigureS7": {
+    "title": "Tests of neighbourhood trimming, matched prediction and individual loss forecasting.",
+    "legend": "a, Difference in full-test prediction loss between a model refitted after support-based trimming and a control refitted after random removal matched on role and ancestry. b, Difference between the calibrated matched-residual blend and its single-source regional anchor. c, Difference in mean squared error (MSE) for forecasting individual loss when neighbour count is added to the risk-only forecast. Negative values favour the first method in each panel. Points and the reported 95% family-bootstrap intervals are divided by the observed full-roster reference loss (a,b) or reference forecast MSE (c) and expressed as a percentage. The weight on matched predictions was estimated in calibration participants."
+  },
+  "FigureS1": {
+    "title": "Observed and predicted values by test score bin.",
+    "legend": "Panels a\u2013c show the mean observed outcome against the mean prediction on the full test roster. Bin boundaries were obtained in the calibration partition. The dashed diagonal denotes equality. Individual bins, their sample sizes and the original axis coordinates are retained in the figure source data."
+  },
+  "FigureS2": {
+    "title": "Sensitivity of regional concentration to the SNP-weight source.",
+    "legend": "a,b, Fraction of summed TRAIN regional score variances in the leading block or the leading ten blocks using the score sources labelled cs.EUR and csx.auto in the atlas. Ranks are determined separately for each trait and weight source."
+  },
+  "FigureS3": {
+    "title": "Donor support across projected genetic ancestry groups.",
+    "legend": "a, Median number of matching donors per TEST profile. The algorithm excludes donors in the query family. b, Percentage of TEST profiles below the fitted support cutoff in each ancestry group and trait. Coverage denominators include people with available profiles, including those without an evaluable phenotype."
+  },
+  "FigureS4": {
+    "title": "Contributions of fitted ensemble components.",
+    "legend": "a,b, Mixture weights for each component of the single-source and multichannel stacks. For each trait and stack the fitted weights sum to one. Labels identify the component models and do not measure the importance of individual LD blocks."
+  },
+  "FigureS5": {
+    "title": "Coverage of the autosomal block catalogue.",
+    "legend": "a, Fraction of scoring variants in the single-source map that were unassigned, by trait and chromosome. b, Number of catalogue blocks without an assigned scoring variant. Point positions are offset horizontally to distinguish traits with the same count."
+  },
+  "Figure3": {
+    "title": "Prediction gains after removing the highest-variance blocks.",
+    "legend": "a\u2013c, BRICS minus the matched global model for each set of blocks. We ranked blocks by training score variance, then removed the first block, removed the first ten or kept only those ten. Both arms used the same retained variants. d\u2013f, Reduction in mean squared error (MSE) or Brier score, calculated as global minus BRICS. Points and bars show estimates and 95% intervals from 500 paired family bootstrap draws. LDL cholesterol MSE is in (mmol/l)\u00b2. Positive values favour BRICS in all panels. Each comparison involved a separate refit."
+  },
+  "Figure4": {
+    "title": "Prediction after replacing the consensus boundaries.",
+    "legend": "a\u2013c, Gain over the same genome-wide sum using the consensus intervals or contiguous control maps. Within each chromosome, control maps permute the order of block sizes measured in scored variants. d\u2013f, Paired consensus-minus-control differences with two-sided 95% family-clustered intervals conditional on each fitted map. Map numbers follow ascending random seed. Positive differences favour consensus. g\u2013i, Among people in the upper tail of predictions under any control map, the percentage selected under every control map. These descriptive comparisons use the entire roster across all study partitions. Panels a\u2013f use evaluable test participants only."
+  },
+  "FigureS8": {
+    "title": "Regional score variance and the size of the fitted correction.",
+    "legend": "a\u2013c, Each point represents a block. Input share is the block variance divided by the sum of block variances. Correction share is the squared coefficient for a one-standard-deviation increase in a block score divided by the sum of such squares. Axes are linear to 0.01% and logarithmic thereafter. d\u2013f, The highest-variance LDL cholesterol block on chromosome 19 (44.54\u201344.94 Mb, GRCh38) and its flanking blocks, in physical order. The three panels show input share, signed change per training standard deviation and correction share. Neither share estimates causal contribution or change in test performance."
+  },
+  "Figure5": {
+    "title": "Matched regional gains by genetic reference group.",
+    "legend": "a\u2013c, Regional minus global prediction with European PRS-CS weights or meta-analysed PRS-CSx weights. Dots and diamonds indicate point estimates and bars show paired 95% family-bootstrap intervals. EUR, AFR, SAS and EAS indicate European, African, South Asian and East Asian reference groups. OTH includes other assignments. Groups with unavailable intervals are left unplotted. d,e, Predictive R\u00b2 gain decomposed into the change in squared correlation and the reductions in mean and scale penalties. ALL includes every assignment. The small OTH group is omitted from this decomposition plot."
+  },
+  "FigureS9": {
+    "title": "Discrimination of large prediction errors.",
+    "legend": "a, Area under the receiver operating characteristic curve for identifying squared error above the calibration 80th percentile. b, Change on adding log-transformed count to an error forecast using the prediction and participant characteristics. Bars show 95% family-clustered intervals. In diabetes the error endpoint differs from disease status."
+  },
+  "FigureS10": {
+    "title": "Prediction loss at three target coverage levels.",
+    "legend": "a\u2013c, Loss among selected participants divided by loss on the full test sample. The horizontal axis gives actual coverage on the roster under thresholds targeting 20%, 50% and 80% in calibration families. Loss is squared error for height and LDL cholesterol and Brier score for diabetes. Curves can overlap. Selection can alter the case fraction."
+  }
+}

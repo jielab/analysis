@@ -1,0 +1,202 @@
+{
+  "jobs": {
+    "each.cvd_afib": {
+      "argv": [
+        "bsub",
+        "-w",
+        "done(4533132)"
+      ],
+      "command_sha256": "6a6b215f840505f5af94dc2c7462e44c526d67c767d8c36131dc0005b57d4d56",
+      "dependency": "done(4533132)",
+      "finished_at": "2026-12-20T10:32:13.149213+00:00",
+      "job_id": "4533136",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4533136> is submitted to queue <33>.\n",
+      "submitted": "2026-12-20T10:32:13.111911+00:00",
+      "submitted_at": "2026-12-20T10:32:13.111911+00:00",
+      "timeout_seconds": 300.0
+    },
+    "each.cvd_cad": {
+      "argv": [
+        "bsub",
+        "-w",
+        "done(4533132)"
+      ],
+      "command_sha256": "a479da11502fb9b663b61f8ae785dd94edd6c417b3daaf0d6d8aa89514684d5c",
+      "dependency": "done(4533132)",
+      "finished_at": "2026-12-20T10:32:13.030413+00:00",
+      "job_id": "4533133",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4533133> is submitted to queue <33>.\n",
+      "submitted": "2026-12-20T10:32:12.990750+00:00",
+      "submitted_at": "2026-12-20T10:32:12.990750+00:00",
+      "timeout_seconds": 300.0
+    },
+    "each.cvd_hfail": {
+      "argv": [
+        "bsub",
+        "-w",
+        "done(4533132)"
+      ],
+      "command_sha256": "a1e49532a8bc26a4fe5904c291022edf033cc6e24e58d9c15903b06fb6b82b19",
+      "dependency": "done(4533132)",
+      "finished_at": "2026-12-20T10:32:13.188812+00:00",
+      "job_id": "4533137",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4533137> is submitted to queue <33>.\n",
+      "submitted": "2026-12-20T10:32:13.151142+00:00",
+      "submitted_at": "2026-12-20T10:32:13.151142+00:00",
+      "timeout_seconds": 300.0
+    },
+    "each.cvd_pad": {
+      "argv": [
+        "bsub",
+        "-w",
+        "done(4533132)"
+      ],
+      "command_sha256": "b1cea096a8d4be66f1a16d269ba92d6d134f349562dbe34b7203730f5f49223d",
+      "dependency": "done(4533132)",
+      "finished_at": "2026-12-20T10:32:13.110147+00:00",
+      "job_id": "4533135",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4533135> is submitted to queue <33>.\n",
+      "submitted": "2026-12-20T10:32:13.074827+00:00",
+      "submitted_at": "2026-12-20T10:32:13.074827+00:00",
+      "timeout_seconds": 300.0
+    },
+    "each.mi": {
+      "argv": [
+        "bsub",
+        "-w",
+        "done(4533132)"
+      ],
+      "command_sha256": "7439e56a092afe4e3140464449bcfe5a50f5364722bc037e2285819f9ef2d7ca",
+      "dependency": "done(4533132)",
+      "finished_at": "2026-12-20T10:32:13.228092+00:00",
+      "job_id": "4533138",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4533138> is submitted to queue <33>.\n",
+      "submitted": "2026-12-20T10:32:13.190431+00:00",
+      "submitted_at": "2026-12-20T10:32:13.190431+00:00",
+      "timeout_seconds": 300.0
+    },
+    "each.stroke_i": {
+      "argv": [
+        "bsub",
+        "-w",
+        "done(4533132)"
+      ],
+      "command_sha256": "800591ff798faeb7b7b09de15ce2693f734e19284ba78751e3c3b2e5d996f685",
+      "dependency": "done(4533132)",
+      "finished_at": "2026-12-20T10:32:13.072904+00:00",
+      "job_id": "4533134",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4533134> is submitted to queue <33>.\n",
+      "submitted": "2026-12-20T10:32:13.032475+00:00",
+      "submitted_at": "2026-12-20T10:32:13.032475+00:00",
+      "timeout_seconds": 300.0
+    },
+    "ehj": {
+      "argv": [
+        "bsub",
+        "-w",
+        "done(4533132) && done(4533133) && done(4533134) && done(4533135) && done(4533136) && done(4533137) && done(4533138) && done(4533139)"
+      ],
+      "command_sha256": "e54b6965ffd3e852037a1af322924ed3a8777bec0216144ce71ae27a9bfbaa06",
+      "dependency": "done(4533132) && done(4533133) && done(4533134) && done(4533135) && done(4533136) && done(4533137) && done(4533138) && done(4533139)",
+      "finished_at": "2026-12-20T10:32:13.351275+00:00",
+      "job_id": "4533141",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4533141> is submitted to queue <33>.\n",
+      "submitted": "2026-12-20T10:32:13.313317+00:00",
+      "submitted_at": "2026-12-20T10:32:13.313317+00:00",
+      "timeout_seconds": 300.0
+    },
+    "incident.cad": {
+      "argv": [
+        "bsub",
+        "-w",
+        "done(4533132)"
+      ],
+      "command_sha256": "3c2bcbcd40c62ebde9e4b0ffce0964ec65f263432b62a08c94cf4cc8a8df1b02",
+      "dependency": "done(4533132)",
+      "finished_at": "2026-12-20T10:32:13.311078+00:00",
+      "job_id": "4533140",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4533140> is submitted to queue <33>.\n",
+      "submitted": "2026-12-20T10:32:13.274364+00:00",
+      "submitted_at": "2026-12-20T10:32:13.274364+00:00",
+      "timeout_seconds": 300.0
+    },
+    "paper.bwas": {
+      "argv": [
+        "bsub",
+        "-w",
+        "done(4533132)"
+      ],
+      "command_sha256": "3ba896c62d56d4c77c365599bba7240461b64bc290241a467ba8194a439ccb86",
+      "dependency": "done(4533132)",
+      "finished_at": "2026-12-20T10:32:13.272058+00:00",
+      "job_id": "4533139",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4533139> is submitted to queue <33>.\n",
+      "submitted": "2026-12-20T10:32:13.231239+00:00",
+      "submitted_at": "2026-12-20T10:32:13.231239+00:00",
+      "timeout_seconds": 300.0
+    },
+    "paper.cad": {
+      "argv": [
+        "bsub",
+        "-w",
+        "done(4533141)"
+      ],
+      "command_sha256": "07343ad7ea4ba2449443debdb1ed845044bd2552f495a3cc4d004a36d153d9f0",
+      "dependency": "done(4533141)",
+      "finished_at": "2026-12-20T10:32:13.390964+00:00",
+      "job_id": "4533142",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4533142> is submitted to queue <33>.\n",
+      "submitted": "2026-12-20T10:32:13.353865+00:00",
+      "submitted_at": "2026-12-20T10:32:13.353865+00:00",
+      "timeout_seconds": 300.0
+    },
+    "paper.inputs": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "e0cf85d711fe951595534cd653af2265f39fa31bf28429473255c6f4e9db10e7",
+      "dependency": "",
+      "finished_at": "2026-12-20T10:32:12.988547+00:00",
+      "job_id": "4533132",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4533132> is submitted to queue <33>.\n",
+      "submitted": "2026-12-20T10:32:12.659692+00:00",
+      "submitted_at": "2026-12-20T10:32:12.659692+00:00",
+      "timeout_seconds": 300.0
+    }
+  },
+  "plan": "/work/sph-huangj/analysis/yy/paper/jobs/run/plan.json",
+  "plan_sha256": "c9f6e5481757425f719efa49f85adf68e3275e1446a3d212bb46ea5efc0dfbd8"
+}

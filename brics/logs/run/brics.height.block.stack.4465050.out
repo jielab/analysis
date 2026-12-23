@@ -1,0 +1,51 @@
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u25a>
+Subject: Job 4465050: <brics.height.block.stack> in cluster <qmhpc> Done
+
+Job <brics.height.block.stack> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:05 2026
+Job was executed on host(s) <b07u25a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Thu Dec  3 02:34:53 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Thu Dec  3 02:34:53 2026
+Terminated at Thu Dec  3 02:35:40 2026
+Results reported at Thu Dec  3 02:35:40 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+export NUMEXPR_NUM_THREADS=1
+export WORKFLOW_CORES=1
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run height block.stack
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   27.83 sec.
+    Max Memory :                                 1214 MB
+    Average Memory :                             668.88 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                5
+    Run time :                                   45 sec.
+    Turnaround time :                            38495 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.height.block.stack.4465050.err> for stderr output of this job.
+

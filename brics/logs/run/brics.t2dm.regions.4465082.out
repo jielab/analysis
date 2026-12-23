@@ -1,0 +1,52 @@
+[scoring] chromosome processes=4; PLINK threads/process=2; PLINK memory/process=8192 MiB
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u25a>
+Subject: Job 4465082: <brics.t2dm.regions> in cluster <qmhpc> Done
+
+Job <brics.t2dm.regions> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:21 2026
+Job was executed on host(s) <8*b07u25a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 19:28:28 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec  2 19:28:28 2026
+Terminated at Wed Dec  2 23:23:54 2026
+Results reported at Wed Dec  2 23:23:54 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=8
+export OMP_NUM_THREADS=8
+export MKL_NUM_THREADS=8
+export NUMEXPR_NUM_THREADS=8
+export WORKFLOW_CORES=8
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run t2dm regions
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   40619.00 sec.
+    Max Memory :                                 16538 MB
+    Average Memory :                             11812.72 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   673 MB
+    Max Processes :                              13
+    Max Threads :                                43
+    Run time :                                   14126 sec.
+    Turnaround time :                            26973 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.t2dm.regions.4465082.err> for stderr output of this job.
+

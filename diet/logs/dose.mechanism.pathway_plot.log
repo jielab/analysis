@@ -1,0 +1,21 @@
+2026-12-04T01:05:14+00:00
+/work/sph-huangj/scripts/0f/0os.r.sh /work/sph-huangj/scripts/diet/dose/adapter.R
+DOSE mechanism/pathway_plot
+# A tibble: 15 x 4
+   Database_group        Term                             Count Adjusted.P.value
+   <chr>                 <chr>                            <int>            <dbl>
+ 1 KEGG_Human            Cytokine-cytokine receptor inte~    22         1.58e-14
+ 2 KEGG_Human            Viral protein interaction with ~     9         2.37e- 6
+ 3 KEGG_Human            Hematopoietic cell lineage           5         3.11e- 2
+ 4 Reactome              Immune System R-HSA-168256          41         1.93e- 8
+ 5 Reactome              Post-translational Protein Phos~     9         1.17e- 5
+ 6 Reactome              Regulation Of IGF Transport And~     9         2.82e- 5
+ 7 Reactome              Immunoregulatory Interactions B~     8         2.53e- 4
+ 8 Reactome              Neutrophil Degranulation R-HSA-~    13         2.07e- 3
+ 9 Reactome              Innate Immune System R-HSA-1682~    20         2.30e- 3
+10 GO_Biological_Process Positive Regulation Of MAPK Cas~    13         2.18e- 4
+11 GO_Biological_Process Negative Regulation Of Cell Pop~    14         2.18e- 4
+12 GO_Biological_Process Positive Regulation Of ERK1 And~    10         2.18e- 4
+13 GO_Biological_Process Negative Regulation Of T Cell A~     6         3.59e- 4
+14 GO_Biological_Process Defense Response To Bacterium (~    10         4.31e- 4
+15 GO_Biological_Process Negative Regulation Of T Cell P~     5         1.03e- 3

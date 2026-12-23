@@ -1,0 +1,51 @@
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u25a>
+Subject: Job 4465047: <brics.height.block.glmnet.disco> in cluster <qmhpc> Done
+
+Job <brics.height.block.glmnet.disco> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 15:54:04 2026
+Job was executed on host(s) <3*b07u25a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec  2 23:57:07 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec  2 23:57:07 2026
+Terminated at Thu Dec  3 00:09:30 2026
+Results reported at Thu Dec  3 00:09:30 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=3
+export OMP_NUM_THREADS=3
+export MKL_NUM_THREADS=3
+export NUMEXPR_NUM_THREADS=3
+export WORKFLOW_CORES=3
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/jobs/run height block.glmnet.disco
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   549.39 sec.
+    Max Memory :                                 34423 MB
+    Average Memory :                             5302.30 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              7
+    Max Threads :                                13
+    Run time :                                   741 sec.
+    Turnaround time :                            29726 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/logs/run/brics.height.block.glmnet.disco.4465047.err> for stderr output of this job.
+

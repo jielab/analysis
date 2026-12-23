@@ -1,0 +1,48 @@
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b08u08a>
+Subject: Job 4521118: <brics.ablation.ldl> in cluster <qmhpc> Exited
+
+Job <brics.ablation.ldl> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec 16 23:15:55 2026
+Job was executed on host(s) <20*b08u08a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec 16 23:15:57 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Wed Dec 16 23:15:57 2026
+Terminated at Wed Dec 16 23:23:12 2026
+Results reported at Wed Dec 16 23:23:12 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+exec /work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/controls/locus_ablation.py run --traits ldl --config /work/sph-huangj/scripts/brics/config/brics.yml --analysis-root /work/sph-huangj/analysis/brics --submit local --cores 20 --bootstrap 500
+
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   57.24 sec.
+    Max Memory :                                 1186 MB
+    Average Memory :                             1091.02 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                5
+    Run time :                                   432 sec.
+    Turnaround time :                            437 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/locus_ablation/logs/run/brics.ablation.ldl.4521118.err> for stderr output of this job.
+

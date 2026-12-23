@@ -1,0 +1,59 @@
+[EXEC] /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/bwas_publication.py check '[{"book":"/work/sph-huangj/analysis/yy/cvd_cad/bwas/CAD_BWAS.xlsx","parents":["trait.cvd_cad"],"plan":"/work/sph-huangj/analysis/yy/jobs/run/plan.json","plan_sha256":"f78fbaca8f0c2137b5fe50607ea747e4715f33a949d379a50ec271aef3b7367a","trait":"cvd_cad"},{"book":"/work/sph-huangj/analysis/yy/stroke_i/bwas/stroke_i_BWAS.xlsx","parents":["trait.stroke_i"],"plan":"/work/sph-huangj/analysis/yy/jobs/run/plan.json","plan_sha256":"f78fbaca8f0c2137b5fe50607ea747e4715f33a949d379a50ec271aef3b7367a","trait":"stroke_i"},{"book":"/work/sph-huangj/analysis/yy/cvd_pad/bwas/cvd_pad_BWAS.xlsx","parents":["trait.cvd_pad"],"plan":"/work/sph-huangj/analysis/yy/jobs/run/plan.json","plan_sha256":"f78fbaca8f0c2137b5fe50607ea747e4715f33a949d379a50ec271aef3b7367a","trait":"cvd_pad"},{"book":"/work/sph-huangj/analysis/yy/cvd_afib/bwas/cvd_afib_BWAS.xlsx","parents":["trait.cvd_afib"],"plan":"/work/sph-huangj/analysis/yy/jobs/run/plan.json","plan_sha256":"f78fbaca8f0c2137b5fe50607ea747e4715f33a949d379a50ec271aef3b7367a","trait":"cvd_afib"},{"book":"/work/sph-huangj/analysis/yy/cvd_hfail/bwas/cvd_hfail_BWAS.xlsx","parents":["trait.cvd_hfail"],"plan":"/work/sph-huangj/analysis/yy/jobs/run/plan.json","plan_sha256":"f78fbaca8f0c2137b5fe50607ea747e4715f33a949d379a50ec271aef3b7367a","trait":"cvd_hfail"},{"book":"/work/sph-huangj/analysis/yy/mi/bwas/mi_BWAS.xlsx","parents":["trait.mi"],"plan":"/work/sph-huangj/analysis/yy/jobs/run/plan.json","plan_sha256":"f78fbaca8f0c2137b5fe50607ea747e4715f33a949d379a50ec271aef3b7367a","trait":"mi"}]'
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u19a>
+Subject: Job 4533132: <yy.paper.inputs> in cluster <qmhpc> Done
+
+Job <yy.paper.inputs> was submitted from host <a04u28l> by user <sph-huangj> in cluster <qmhpc> at Sun Dec 20 18:32:12 2026
+Job was executed on host(s) <b07u19a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Sun Dec 20 18:32:18 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/yy> was used as the working directory.
+Started at Sun Dec 20 18:32:18 2026
+Terminated at Sun Dec 20 18:32:25 2026
+Results reported at Sun Dec 20 18:32:25 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J yy.paper.inputs
+#BSUB -q 33
+#BSUB -n 1
+#BSUB -R "span[hosts=1]"
+#BSUB -o /work/sph-huangj/analysis/yy/paper/jobs/run/logs/paper.inputs.%J.out
+#BSUB -e /work/sph-huangj/analysis/yy/paper/jobs/run/logs/paper.inputs.%J.err
+set -euo pipefail
+umask 077
+[[ -n "${LSB_JOBID:-}" ]] || exit 2
+[[ ${LSB_DJOB_NUMPROC:-0} -ge 1 ]] || exit 2
+source /work/sph-huangj/scripts/0f/0os.sh
+# Dependencies: (none)
+# Scientific command: /work/sph-huangj/.conda/envs/le8/bin/python3 /work/sph-huangj/scripts/yy/f/bwas_publication.py check '[{"book":"/work/sph-huangj/analysis/yy/cvd_cad/bwas/CAD_BWAS.xlsx","parents":["trait.cvd_cad"],"plan":"/work/sph-huangj/analysis/yy/jobs/run/plan.json","plan_sha256":"f78fbaca8f0c2137b5fe50607ea747e4715f33a949d379a50ec271aef3b7367a","trait":"cvd_cad"},{"book":"/work/sph-huangj/analysis/yy/stroke_i/bwas/stroke_i_BWAS.xlsx","parents":["trait.stroke_i"],"plan":"/work/sph-huangj/analysis/yy/jobs/run/plan.json","plan_sha256":"f78fbaca8f0c2137b5fe50607ea747e4715f33a949d379a50ec271aef3b7367a","trait":"stroke_i"},{"book":"/work/sph-huangj/analysis/yy/cvd_pad/bwas/cvd_pad_BWAS.xlsx","parents":["trait.cvd_pad"],"plan":"/work/sph-huangj/analysis/yy/jobs/run/plan.json","plan_sha256":"f78fbaca8f0c2137b5fe50607ea747e4715f33a949d379a50ec271aef3b7367a","trait":"cvd_pad"},{"book":"/work/sph-huangj/analysis/yy/cvd_afib/bwas/cvd_afib_BWAS.xlsx","parents":["trait.cvd_afib"],"plan":"/work/sph-huangj/analysis/yy/jobs/run/plan.json","plan_sha256":"f78fbaca8f0c2137b5fe50607ea747e4715f33a949d379a50ec271aef3b7367a","trait":"cvd_afib"},{"book":"/work/sph-huangj/analysis/yy/cvd_hfail/bwas/cvd_hfail_BWAS.xlsx","parents":["trait.cvd_hfail"],"plan":"/work/sph-huangj/analysis/yy/jobs/run/plan.json","plan_sha256":"f78fbaca8f0c2137b5fe50607ea747e4715f33a949d379a50ec271aef3b7367a","trait":"cvd_hfail"},{"book":"/work/sph-huangj/analysis/yy/mi/bwas/mi_BWAS.xlsx","parents":["trait.mi"],"plan":"/work/sph-huangj/analysis/yy/jobs/run/plan.json","plan_sha256":"f78fbaca8f0c2137b5fe50607ea747e4715f33a949d379a50ec271aef3b7367a","trait":"mi"}]'
+exec /work/sph-huangj/.conda/envs/py311/bin/python3 /work/sph-huangj/scripts/yy/f/yy_scheduler.py worker --plan /work/sph-huangj/analysis/yy/paper/jobs/run/plan.json --key paper.inputs
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   0.26 sec.
+    Max Memory :                                 25 MB
+    Average Memory :                             13.00 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              2
+    Max Threads :                                3
+    Run time :                                   25 sec.
+    Turnaround time :                            13 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/yy/paper/jobs/run/logs/paper.inputs.4533132.err> for stderr output of this job.
+

@@ -1,0 +1,25 @@
+trait	history	N	median	q25	q75	treated	treatment_known
+cvd_cad	Prior target REF	118	0.5956871509552002	0.4465957209467888	0.7050389796495438	92	116
+cvd_cad	No prior target record, CAD REF positive	0				0	0
+cvd_cad	No prior target record, CAD REF negative	370	0.36912609636783594	0.2000138647854328	0.5463983118534088	119	368
+cvd_cad	No prior target record, CAD REF unresolved	0				0	0
+mi	Prior target REF	13	0.6567304730415344	0.583258330821991	0.7787105441093445	11	13
+mi	No prior target record, CAD REF positive	8	0.7970633804798126	0.7532376646995544	0.8365695029497147	7	8
+mi	No prior target record, CAD REF negative	102	0.20354018360376352	0.07862871699035161	0.4363591223955154	25	101
+mi	No prior target record, CAD REF unresolved	0				0	0
+cvd_afib	Prior target REF	40	0.5449977219104767	0.47356678545475	0.6241183131933212	15	40
+cvd_afib	No prior target record, CAD REF positive	40	0.5363639891147614	0.42239278554916376	0.6777973771095276	28	38
+cvd_afib	No prior target record, CAD REF negative	156	0.47813083231449127	0.37483397126197815	0.5544914603233337	48	155
+cvd_afib	No prior target record, CAD REF unresolved	0				0	0
+cvd_hfail	Prior target REF	5	0.5795254111289978	0.5172650218009949	0.5862712860107422	3	5
+cvd_hfail	No prior target record, CAD REF positive	35	0.5856325626373291	0.5166222751140594	0.6772638559341431	29	34
+cvd_hfail	No prior target record, CAD REF negative	42	0.37273974716663355	0.3167721629142761	0.45386917144060135	12	42
+cvd_hfail	No prior target record, CAD REF unresolved	0				0	0
+cvd_pad	Prior target REF	12	0.5142249763011932	0.3729611709713936	0.5886197686195374	8	12
+cvd_pad	No prior target record, CAD REF positive	14	0.5541029274463654	0.4924907833337783	0.6843645423650742	13	14
+cvd_pad	No prior target record, CAD REF negative	46	0.43904998898506165	0.37036315351724625	0.5560429096221924	14	45
+cvd_pad	No prior target record, CAD REF unresolved	0				0	0
+stroke_i	Prior target REF	1	0.6937841773033142	0.6937841773033142	0.6937841773033142	1	1
+stroke_i	No prior target record, CAD REF positive	10	0.5872672498226166	0.3013226576149463	0.6290846616029739	6	9
+stroke_i	No prior target record, CAD REF negative	41	0.3580544888973236	0.2852906882762909	0.59418785572052	16	41
+stroke_i	No prior target record, CAD REF unresolved	0				0	0

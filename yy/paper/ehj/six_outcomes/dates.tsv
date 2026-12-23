@@ -1,0 +1,7 @@
+trait	first_year	target_prior	CAD_prior	both_prior	CAD_only_prior	target_only_prior	neither_prior	either_REF_unresolved	first_year_CAD	same_ICD_day_CAD
+cvd_cad	2383	589	589	589	0	0	1794	0	2383	2383
+mi	573	55	115	55	60	0	458	0	490	461
+cvd_afib	1232	227	232	34	198	193	807	0	160	83
+cvd_hfail	426	27	187	20	167	7	232	0	121	65
+cvd_pad	352	84	91	19	72	65	196	0	45	27
+stroke_i	268	4	50	0	50	4	214	0	24	9

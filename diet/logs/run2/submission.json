@@ -1,0 +1,22 @@
+{
+  "jobs": {
+    "diet": {
+      "argv": [
+        "bsub"
+      ],
+      "command_sha256": "f2270a1a80876349d74b7b4488be79b7337c085243c2a676f33fb4f53375d0e3",
+      "dependency": "",
+      "finished_at": "2026-12-03T01:41:05.521920+00:00",
+      "job_id": "4468347",
+      "returncode": 0,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4468347> is submitted to queue <33>.\n",
+      "submitted": "2026-12-03T01:41:04.914572+00:00",
+      "submitted_at": "2026-12-03T01:41:04.914572+00:00",
+      "timeout_seconds": 300.0
+    }
+  },
+  "plan": "/work/sph-huangj/analysis/diet/logs/run2/plan.json",
+  "plan_sha256": "33857a891e060019fa711e2bad06533f59393bd22f0f49563884e1dfa82e5914"
+}

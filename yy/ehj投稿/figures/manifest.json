@@ -1,0 +1,52 @@
+{
+  "inputs": {
+    "CAD_figure_data.xlsx": "3ad9628fb9f382d9b270f65676c5145c02475f650279e7e3501690a373308923",
+    "CAD_incident_glmnet.xlsx": "769492d648277d67bd33dc58d5cf19aaaa0aadeead1d3a2327ae7f715c52cfe8",
+    "source_runs.tsv": "6489ad7572c021cb969500ecc73b56c7b9e1634bdd6d82f691ceee7ece9d6491",
+    "dx_counts.tsv": "0d745a0d02ee164a715bc1133875283d7fd8fa60e5a4b81f1395300c2acd463d"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "scipy": "1.17.0",
+    "Pillow": "13.0.0"
+  },
+  "files": {
+    "Figure1.pdf": "a144abe9ecd07600038dd7a9f0965a97a08a9e2388100433e6e13f45d8310b03",
+    "Figure1.png": "be619ae55efa3df2d795b06e60c8b31f4ed501e285488f69188ecb272759cd74",
+    "Figure2.pdf": "9b8725ba35fd25a2e212acd3b8f7fc8b49757aa2a1101157a9dc76c32102dc35",
+    "Figure2.png": "cf4a84c04c208837db99ddf559d0f7b01a3e09f3186890e3843fed1ab2dd578d",
+    "Figure2d_source.csv": "a73b38b5cd93301d8f5ea3e4b3f7d6e28585c4380fe81a34765f6407d92f723a",
+    "Figure3.pdf": "87bf34f38b854a909e31f961f6dfbf814b7d4210384c2a0f72c34dfc9931b7bc",
+    "Figure3.png": "7dadd1308143036b5434ab676363776bd0541bde296262e5118b78de3b866986",
+    "Figure4.jpg": "e88492b3d8d0804aa693f88aa2016eb1dab327f6196afd5ab76d7dd5ee36b38d",
+    "Figure4.pdf": "e75bf36d3681bdcfc0a8e45e14387c68cc6673c2077e6439d53f10e2d9dc6fc1",
+    "Figure4.png": "4fcea44a7e7ad9b6040b84bd7bf88f3a1385f0337926e3fb7c0eefe433d2cbec",
+    "Figure4_source.csv": "f95f6c0c8b899100803dcf10b81faf9b37929d0599208a953dbbe3c1691a3a5a",
+    "FigureS1.pdf": "b28c5d5e0c58504ec1dbd21e3b23a1d17f900204ae2cc3026483dec93a7f6ceb",
+    "FigureS1.png": "6c1bf5de438c2f701a9a6168ec0abf6a3d4199c4b66fb71f79a0446297231435",
+    "FigureS2.pdf": "c8589eb11b30bae60942203e964b950a34fd605178f54e080d53ca50a62d0434",
+    "FigureS2.png": "2d227e25d8f23c0282c8d05c4f28a2ded2faf66b8940a6bd43b1d5e3b2992e73",
+    "FigureS3.pdf": "f2206728f78049f65849052e749850811c9c00c0c35fe5ddbca21495df9f8cc0",
+    "FigureS3.png": "614cbdc5d6d045433c395bc34dc92ba1f9dc3c40de81dc23ce580a9a20ffd071",
+    "FigureS4.pdf": "6ae0667db28cb134484fe1803d5be23a3ef7693744839fb4765a1f05cb19c762",
+    "FigureS4.png": "1a8ddcafe3aa3710732b8267699dd178b86875fcad3d62c9d1fbaade936c6464",
+    "FigureS5.pdf": "317f3c8be9cb4283785117186b72081a9ee2a49cdc73e2dd52b98d9c3b58ef25",
+    "FigureS5.png": "cbaf2947629ce63d6422ff0c94a5586ae9fd90456037faca8470374810c1147c",
+    "FigureS5_source.csv": "2e3905ff923fa757bda41c9817b7b325fff5b6955d9ce80b50a5ea740fc6a9d4",
+    "FigureS6.pdf": "69af134a8582ca60b6b4bf54a1c817cf8230236caa1987ae0882ba050612fd9e",
+    "FigureS6.png": "7f0df0a997f4fa36cfd757058d0a82cd7e82c87b2bdccc9d5223fe20cd1dbdbb",
+    "FigureS7.pdf": "9f2385c7c322ecdadbac907e2a92728d7b8c193a279c1da19600de6d15be5442",
+    "FigureS7.png": "7e6baa83fa2c304ff2fa07b62b90a17a75d3537282f0238f077caf097d732b6d",
+    "graphic_abstract.pdf": "e8d2536e763ca4b7f1dbff308db27bf860b5565bd7c946e00183ad0244dde160",
+    "graphic_abstract.png": "715c9c5fd6c1886033474e1a6080efabb348c1ea593f830361aaa2d0f2888bf8",
+    "graphic_abstract.pptx": "7bdb70a1f00f9f394d750592046c061b38552b2950b2591bc1a9671b1d166ba5",
+    "graphic_abstract_inline.pdf": "664aa13622311af9654b12d180cd8c91af950a038b900e1d24926425aba2573f",
+    "graphic_abstract_inline.png": "005947834db3dd4e593bdeb4196dcd8a533a1580f36b42dcc53095f672f9cc85",
+    "graphic_abstract_inline.pptx": "5747c69d8126c55797e449ab049af1e6fdffe0bd707c46695dfa7f9f69789106",
+    "graphic_abstract_labels.json": "8bac766533d6aaa4324394075408192c02535295012dd4562d09c11345b99125"
+  },
+  "slide_xml": "a2475f68d122443acc77ad84cb4de1bb810b3677c1a8a588a09c994b93567dfa"
+}

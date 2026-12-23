@@ -1,0 +1,65 @@
+{
+  "action": "run",
+  "generation": "bc3a8b5597c346b2a5d485631eb6bc52",
+  "panel": "available",
+  "outcomes": [
+    "anxiety",
+    "bald0",
+    "bmi",
+    "edu",
+    "mdd"
+  ],
+  "receipt_sha256": "b71eb20d1338861c9212ea3a6861d1c1178ef9ecaa1a8f61cd8b6bd0976e3ea8",
+  "created_utc": "2026-12-23T08:56:39.993304+00:00",
+  "code": {
+    "paper/collect.py": "0a2d977d18ab09e5a226c35042cdaef54186c4ad9f6c12df0ee03519ec581a25",
+    "paper/component.R": "dedd39ed5ec28193f73b09cbbc573e57e6c43ef4c7d01b15aa4320e61ca9727c",
+    "paper/contrast_audit.py": "7985489f8ac1d8c3f99e87e79e25506a13865719b758e9439795a1a9f2e4b880",
+    "paper/export.py": "be47f3c0808818470a4f4b3d6de2bedf7d44d0791c33791f42f40be160a35f4a",
+    "paper/genetic.py": "8f41ca7adaee6838977f9addc3bd4d97f13b6c82ac0a5745efb2b5594eb91a8f",
+    "paper/graphic.py": "9ab960d80b991584a83bbd01cb8e04014716b6e24ac8c8990fc6897f1f8d086d",
+    "paper/highlights.py": "a497cd42dbc42e9ec6288ff0df0f2c3898b193b3c86270c5fb3d56e8f3179ee1",
+    "paper/ratings.R": "fe847c4b0085cb2bac571b255d9d847bdb7bb0f8311aba8b79e4d44f46ccf373",
+    "paper/run.py": "9caf18f9ba679f876094e536329b9d4641ae1ce6e2a153f4e962543ddc7a8131",
+    "paper/sensitivity.py": "d01f256d63979c4cbefb407cc11f2a2d2ebdd9c358cacd48f75ae7630605a823",
+    "paper/test_focus.py": "68c39c50cea92be581a8c2184a2f02236bfe71be648475abe917dcedc0c2acc9",
+    "flt.paper.sh": "9a07c9bca5aba00a071fe86b7dc68ad5913ae6101d70d95149fc0f3ca16d1734",
+    "flt.sh": "edf60436e3b7a4ae1af09b55e3c6b6c72ba97ab3e7c3d925d2a8569879a6ac1d"
+  },
+  "analysis_status": {
+    "gwas_adjustments": [],
+    "mvmr_used": false,
+    "joint": {
+      "education": "ok",
+      "component": "ok",
+      "items": "ok"
+    },
+    "exact_ratings": "not_requested"
+  },
+  "files": {
+    "FLT_Graphical_Abstract.pdf": {
+      "bytes": 47971,
+      "sha256": "caad4a681f376f27d951a36211db48c3324115e4a41d5ec2474c711581a51ea9"
+    },
+    "FLT_Graphical_Abstract.png": {
+      "bytes": 698604,
+      "sha256": "63eb6af0bd16a9865ad11c52f90b8168116d88b4ce97870a4bb3bdd0620c07d8"
+    },
+    "Source_Data.zip": {
+      "bytes": 109501,
+      "sha256": "83d0368fea043bb289608a4165dd6a5fd7afab15c75a4cfc148b77b1719d312f"
+    },
+    "Supplementary_Tables.xlsx": {
+      "bytes": 28294,
+      "sha256": "865ae620f53d1bb64d81dc55e65c54e8ab304f2ef879e493a8bee351d9f0daa8"
+    },
+    "Table1.xlsx": {
+      "bytes": 7449,
+      "sha256": "2c787a235f9c5682e3a00dbe672e97e6fed43b2b1098a5ff8f0a0680c5c6f656"
+    },
+    "flt_sweet_edu.tar.gz": {
+      "bytes": 85894,
+      "sha256": "052e8d0a66d54ea3f2bbcb4b122a1493b8b9c4c6d15c0bd496bc2f6410ae1e73"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "/work/sph-huangj/scripts/flux/f/flux.py", line 233, in <module>
+    sys.exit(main() or 0)
+             ^^^^^^
+  File "/work/sph-huangj/scripts/flux/f/flux.py", line 202, in main
+    return run_stages(cfg, args, local)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/scripts/flux/f/flux.py", line 225, in run_stages
+    execute(stage, cfg, args)
+  File "/work/sph-huangj/scripts/flux/f/flux.py", line 72, in execute
+    launch_train(cfg, args)
+  File "/work/sph-huangj/scripts/flux/f/flux.py", line 63, in launch_train
+    train_world(cfg, args.device, resume=resume, replace=args.replace)
+  File "/work/sph-huangj/scripts/flux/f/train.py", line 229, in train_world
+    batch = next(batches)
+             ^^^^^^^^^^^^^
+  File "/work/sph-huangj/.conda/envs/ai/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/.conda/envs/ai/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/scripts/flux/f/model.py", line 419, in forward
+    state, kl, bkl = self._observe(state, observation[:, k], present[:, k], sample,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/scripts/flux/f/local_model.py", line 89, in observe
+    cm, cl = self._normal(self.posterior_net(posterior_input))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/sph-huangj/scripts/flux/f/model.py", line 177, in _normal
+    return mean, log_std.clamp(-5.0, 2.0)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

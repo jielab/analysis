@@ -1,0 +1,12 @@
+{
+  "root": "/work/sph-huangj/analysis/brics",
+  "trait": "t2dm",
+  "cores": 20,
+  "plink_memory_mb": 8192,
+  "analysis": "all",
+  "seeds": [
+    104729,
+    130363,
+    155921
+  ]
+}

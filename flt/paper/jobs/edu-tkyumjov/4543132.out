@@ -1,0 +1,62 @@
+[GWAS] Marginal correlations. No covariate GWAS or MVMR estimates used.
+[ANALYSES] {"gwas_adjustments": [], "mvmr_used": false, "joint": {"education": "ok", "component": "ok", "items": "ok"}, "exact_ratings": "not_requested"}
+D33 verified against S and V. Rows: 24
+                                           estimate     lower     upper             p      p_holm_2     p_holm_26
+contrast                                                                                                         
+preference_minus_general_across_drinks     0.560558  0.409439  0.711677  3.584574e-13  7.169147e-13  5.376860e-12
+sweetened_minus_unsweetened_across_drinks  0.375503  0.266227  0.484780  1.638429e-11  1.638429e-11  2.293801e-10
+[D35] Two exploratory paired contrasts written to Source_Data.zip
+[COMPLETE] /work/sph-huangj/analysis/flt/paper/main
+  FLT_Graphical_Abstract.pdf 47971 bytes
+  FLT_Graphical_Abstract.png 698604 bytes
+  Source_Data.zip 109501 bytes
+  Supplementary_Tables.xlsx 28294 bytes
+  Table1.xlsx 7449 bytes
+  flt_sweet_edu.tar.gz 85894 bytes
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b04u31b>
+Subject: Job 4543132: <flt-paper-edu> in cluster <qmhpc> Done
+
+Job <flt-paper-edu> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Wed Dec 23 16:49:51 2026
+Job was executed on host(s) <6*b04u31b>, in queue <38>, as user <sph-huangj> in cluster <qmhpc> at Wed Dec 23 16:49:52 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/flt> was used as the working directory.
+Started at Wed Dec 23 16:49:52 2026
+Terminated at Wed Dec 23 16:56:44 2026
+Results reported at Wed Dec 23 16:56:44 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/bin/bash
+set -euo pipefail
+cd /work/sph-huangj/analysis/flt
+exec /work/sph-huangj/software/flt/resources/publication-python/bin/python /work/sph-huangj/scripts/flt/paper/run.py run --dir-output /work/sph-huangj/analysis/flt --worker bc3a8b5597c346b2a5d485631eb6bc52 --panel available --cores 6 --adjustments none --exact-ratings off --joint-gwas auto
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   28.00 sec.
+    Max Memory :                                 268 MB
+    Average Memory :                             150.42 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                9
+    Run time :                                   410 sec.
+    Turnaround time :                            413 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/flt/paper/jobs/edu-tkyumjov/4543132.err> for stderr output of this job.
+

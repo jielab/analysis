@@ -1,0 +1,11 @@
+﻿outcome,cohort_N,control,dx,followup_end,incident,invalid_followup,prevalent,ref_only,rule,trait,unavailable,layer,ref_only_undated
+cvd_cad,502353,433106,icd,2023-04-01,42635,417,20426,5769,ICD10_REF_mask_v1,cvd_cad,6186,prot,
+cvd_cad,502353,433106,icd,2023-04-01,42635,417,20426,5769,ICD10_REF_mask_v1,cvd_cad,6186,met,
+mi,502353,476065,icd,2023-04-01,13291,417,5364,7216,ICD10_REF_mask_v1,mi,7633,prot,
+mi,502353,476065,icd,2023-04-01,13291,417,5364,7216,ICD10_REF_mask_v1,mi,7633,met,
+cvd_pad,502353,486563,icd,2023-04-01,9137,417,1830,4402,ICD10_REF_mask_v1,cvd_pad,4823,prot,4
+cvd_pad,502353,486563,icd,2023-04-01,9137,417,1830,4402,ICD10_REF_mask_v1,cvd_pad,4823,met,4
+cvd_hfail,502353,479194,icd,2023-04-01,19076,417,2225,1441,ICD10_REF_mask_v1,cvd_hfail,1858,prot,
+cvd_hfail,502353,479194,icd,2023-04-01,19076,417,2225,1441,ICD10_REF_mask_v1,cvd_hfail,1858,met,
+cvd_afib,502353,457109,icd,2023-04-01,36771,417,6384,1672,ICD10_REF_mask_v1,cvd_afib,2089,prot,
+cvd_afib,502353,457109,icd,2023-04-01,36771,417,6384,1672,ICD10_REF_mask_v1,cvd_afib,2089,met,

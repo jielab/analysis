@@ -1,0 +1,13 @@
+{
+  "implementation": "actual R glmnet",
+  "version": "5.0",
+  "family": "binomial with OOF baseline offset",
+  "alpha": 1,
+  "lambda": 8.0121e-08,
+  "blend": 0.25,
+  "tune_loss": 0.0783,
+  "selection_metric": "logloss",
+  "train_n": 169631,
+  "tune_n": 36730,
+  "test_outcomes_used": false
+}

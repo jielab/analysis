@@ -1,0 +1,55 @@
+[stage] t2dm/paper
+[PRSformer] t2dm incompatible_export | [Errno 2] No such file or directory: '/work/sph-huangj/analysis/brics/4.prsformer/tmp/t2dm/data.tsv.gz'
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u19a>
+Subject: Job 4539082: <brics.t2dm.paper> in cluster <qmhpc> Done
+
+Job <brics.t2dm.paper> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Tue Dec 22 12:06:12 2026
+Job was executed on host(s) <8*b07u19a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Tue Dec 22 12:06:15 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Tue Dec 22 12:06:15 2026
+Terminated at Tue Dec 22 12:21:18 2026
+Results reported at Tue Dec 22 12:21:18 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+echo '[stage] t2dm/paper'
+export WORKFLOW_CORES=8
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+export NUMEXPR_NUM_THREADS=1
+/work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/paper/jobs/run t2dm paper
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   858.32 sec.
+    Max Memory :                                 2704 MB
+    Average Memory :                             1357.39 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                6
+    Run time :                                   901 sec.
+    Turnaround time :                            906 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/paper/logs/run/brics.t2dm.paper.4539082.err> for stderr output of this job.
+
