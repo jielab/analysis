@@ -1,34 +1,32 @@
 PLINK v2.0.0-b.1.4 64-bit (7 Nov 2026)
 Options in effect:
-  --fa /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/chrom.fa
   --indiv-sort none
   --make-pgen
   --memory 61440
-  --out /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/data
-  --pfile /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/import
-  --ref-from-fa force
+  --out /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/data
+  --pfile /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/import
+  --ref-allele force /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/hap.refs 2 1
   --threads 20
 
-Hostname: r13n06
+Hostname: be1u34a
 Working directory: /work/sph-huangj/scripts/ygb
-Start time: Sun Dec 20 17:14:40 2026
+Start time: Thu Dec 24 10:25:12 2026
 
-Random number seed: 1797758080
-192846 MiB RAM detected, ~119693 available; reserving 61440 MiB for main
+Random number seed: 1798079112
+1031510 MiB RAM detected, ~810519 available; reserving 61440 MiB for main
 workspace.
 Using up to 20 threads (change this with --threads).
 487409 samples (264224 females, 222938 males, 247 ambiguous; 487409 founders)
-loaded from /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/import.psam.
+loaded from /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/import.psam.
 10911 variants loaded from
-/work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/import.pvar.
+/work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/import.pvar.
 Note: No phenotype data present.
---ref-from-fa force: 9331 variants changed, 1510 validated.
---fa: Length scraped for 1 contig.
-Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/data.psam ...
+--ref-allele: 9398 sets of allele codes permuted.
+Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/data.psam ...
 done.
-Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/data.pvar ...
+Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/data.pvar ...
 done.
-Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/data.pgen ...
+Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/data.pgen ...
 done.
 
-End time: Sun Dec 20 17:14:51 2026
+End time: Thu Dec 24 10:25:24 2026

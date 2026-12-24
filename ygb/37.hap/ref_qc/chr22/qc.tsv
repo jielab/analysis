@@ -1,10 +1,12 @@
 metric	count
 AMBIGUOUS_INDEL	70
+TYP_TIEBREAK	70
+TYP_TIE_CHANGED	67
 VERIFIED	10841
 embedded_bgen_ids	1
 indel	78
 multiallelic	0
-ref_changed	9331
+ref_changed	9398
 review	70
 samples	487409
 variants	10911

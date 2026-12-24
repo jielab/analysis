@@ -1,0 +1,151 @@
+GRCh37 bgen => /work/sph-huangj/data/gen/ygb/37/hap using /work/sph-huangj/data/gen/1hgp/37/fasta/GRCH37.fasta.gz: 2 files
+PLINK v2.0.0-b.1.4 64-bit (7 Nov 2026)              cog-genomics.org/plink/2.0/
+(C) 2005-2026 S Purcell, C Chang, B Demaille      GNU General Public License v3
+Logging to /work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/import.log.
+Options in effect:
+  --bgen /work/sph-huangj/data/gen/ygb/37/hap.bgen🈲/chr21.bgen ref-first
+  --memory 61440
+  --out /work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/import
+  --oxford-single-chr 21
+  --sample /work/sph-huangj/data/gen/ygb/37/hap.bgen🈲/chr21.sample
+  --threads 20
+
+Start time: Thu Dec 24 10:24:49 2026
+1031510 MiB RAM detected, ~813497 available; reserving 61440 MiB for main
+workspace.
+Using up to 20 threads (change this with --threads).
+--bgen: 9793 variants declared in header, format v1.2.
+487409 samples imported from .sample file to
+/work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/import.psam .
+--bgen: 1k variants scanned.--bgen: 2k variants scanned.--bgen: 3k variants scanned.--bgen: 4k variants scanned.--bgen: 5k variants scanned.--bgen: 6k variants scanned.--bgen: 7k variants scanned.--bgen: 8k variants scanned.--bgen: 9k variants scanned.--bgen: 1k variants converted.    --bgen: 2k variants converted.    --bgen: 3k variants converted.    --bgen: 4k variants converted.    --bgen: 6k variants converted.--bgen: 7k variants converted.--bgen: 8k variants converted.--bgen: 9k variants converted.--bgen: 9793 variants remaining;
+/work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/import.pgen +
+/work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/import.pvar written.
+End time: Thu Dec 24 10:24:55 2026
+PLINK v2.0.0-b.1.4 64-bit (7 Nov 2026)              cog-genomics.org/plink/2.0/
+(C) 2005-2026 S Purcell, C Chang, B Demaille      GNU General Public License v3
+Logging to /work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/data.log.
+Options in effect:
+  --indiv-sort none
+  --make-pgen
+  --memory 61440
+  --out /work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/data
+  --pfile /work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/import
+  --ref-allele force /work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/hap.refs 2 1
+  --threads 20
+
+Start time: Thu Dec 24 10:24:55 2026
+1031510 MiB RAM detected, ~813806 available; reserving 61440 MiB for main
+workspace.
+Using up to 20 threads (change this with --threads).
+487409 samples (264224 females, 222938 males, 247 ambiguous; 487409 founders)
+loaded from /work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/import.psam.
+9793 variants loaded from
+/work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/import.pvar.
+Note: No phenotype data present.
+--ref-allele: 8344 sets of allele codes permuted.
+Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/data.psam ...
+done.
+Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/data.pvar ...
+0%1%2%3%4%5%6%7%8%9%10%11%12%13%14%15%16%17%18%19%20%21%22%23%24%25%26%27%28%29%30%31%32%33%34%35%36%37%38%39%40%41%42%43%44%45%46%47%48%49%50%51%52%53%54%55%56%57%58%59%60%61%62%63%64%65%66%67%68%69%70%71%72%73%74%75%76%77%78%79%80%81%82%83%84%85%86%87%88%89%90%91%92%93%94%95%96%97%98%99%done.
+Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr21.avxsm93w/data.pgen ...
+0%done.
+End time: Thu Dec 24 10:25:04 2026
+chr21 {'variants': 9793, 'ref_changed': 8344, 'multiallelic': 0, 'indel': 34, 'VERIFIED': 9766, 'AMBIGUOUS_INDEL': 27, 'review': 27, 'TYP_TIEBREAK': 27, 'TYP_TIE_CHANGED': 24, 'embedded_bgen_ids': 0, 'samples': 487409}
+WARNING: chr21 retains 27 sites needing review. See ref_qc.
+PLINK v2.0.0-b.1.4 64-bit (7 Nov 2026)              cog-genomics.org/plink/2.0/
+(C) 2005-2026 S Purcell, C Chang, B Demaille      GNU General Public License v3
+Logging to /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/import.log.
+Options in effect:
+  --bgen /work/sph-huangj/data/gen/ygb/37/hap.bgen🈲/chr22.bgen ref-first
+  --memory 61440
+  --out /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/import
+  --oxford-single-chr 22
+  --sample /work/sph-huangj/data/gen/ygb/37/hap.bgen🈲/chr22.sample
+  --threads 20
+
+Start time: Thu Dec 24 10:25:05 2026
+1031510 MiB RAM detected, ~813853 available; reserving 61440 MiB for main
+workspace.
+Using up to 20 threads (change this with --threads).
+--bgen: 10911 variants declared in header, format v1.2.
+487409 samples imported from .sample file to
+/work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/import.psam .
+--bgen: 1k variants scanned.--bgen: 2k variants scanned.--bgen: 3k variants scanned.--bgen: 4k variants scanned.--bgen: 5k variants scanned.--bgen: 6k variants scanned.--bgen: 7k variants scanned.--bgen: 8k variants scanned.--bgen: 9k variants scanned.--bgen: 10k variants scanned.--bgen: 1k variants converted.    --bgen: 2k variants converted.    --bgen: 3k variants converted.    --bgen: 4k variants converted.    --bgen: 6k variants converted.--bgen: 7k variants converted.--bgen: 8k variants converted.--bgen: 9k variants converted.--bgen: 10911 variants remaining;
+/work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/import.pgen +
+/work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/import.pvar written.
+End time: Thu Dec 24 10:25:12 2026
+PLINK v2.0.0-b.1.4 64-bit (7 Nov 2026)              cog-genomics.org/plink/2.0/
+(C) 2005-2026 S Purcell, C Chang, B Demaille      GNU General Public License v3
+Logging to /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/data.log.
+Options in effect:
+  --indiv-sort none
+  --make-pgen
+  --memory 61440
+  --out /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/data
+  --pfile /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/import
+  --ref-allele force /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/hap.refs 2 1
+  --threads 20
+
+Start time: Thu Dec 24 10:25:12 2026
+1031510 MiB RAM detected, ~810519 available; reserving 61440 MiB for main
+workspace.
+Using up to 20 threads (change this with --threads).
+487409 samples (264224 females, 222938 males, 247 ambiguous; 487409 founders)
+loaded from /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/import.psam.
+10911 variants loaded from
+/work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/import.pvar.
+Note: No phenotype data present.
+--ref-allele: 9398 sets of allele codes permuted.
+Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/data.psam ...
+done.
+Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/data.pvar ...
+0%1%2%3%4%5%6%7%8%9%10%11%12%13%14%15%16%17%18%19%20%21%22%23%24%25%26%27%28%29%30%31%32%33%34%35%36%37%38%39%40%41%42%43%44%45%46%47%48%49%50%51%52%53%54%55%56%57%58%59%60%61%62%63%64%65%66%67%68%69%70%71%72%73%74%75%76%77%78%79%80%81%82%83%84%85%86%87%88%89%90%91%92%93%94%95%96%97%98%99%done.
+Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr22.g9kn2bio/data.pgen ...
+0%done.
+End time: Thu Dec 24 10:25:24 2026
+chr22 {'variants': 10911, 'ref_changed': 9398, 'multiallelic': 0, 'indel': 78, 'VERIFIED': 10841, 'AMBIGUOUS_INDEL': 70, 'review': 70, 'TYP_TIEBREAK': 70, 'TYP_TIE_CHANGED': 67, 'embedded_bgen_ids': 1, 'samples': 487409}
+WARNING: chr22 retains 70 sites needing review. See ref_qc.
+Review before using these files: /work/sph-huangj/data/gen/ygb/37/hap/ref_qc/summary.tsv
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@be1u34a>
+Subject: Job 4545574: <ygb.gen.ref-allele.hap> in cluster <qmhpc> Done
+
+Job <ygb.gen.ref-allele.hap> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Thu Dec 24 10:22:50 2026
+Job was executed on host(s) <24*be1u34a>, in queue <1t88c>, as user <sph-huangj> in cluster <qmhpc> at Thu Dec 24 10:24:47 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/ygb> was used as the working directory.
+Started at Thu Dec 24 10:24:47 2026
+Terminated at Thu Dec 24 10:25:27 2026
+Results reported at Thu Dec 24 10:25:27 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+/work/sph-huangj/analysis/ygb/gen/ref-allele/hap/logs/run/4545574.1t88c.cmd
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   109.15 sec.
+    Max Memory :                                 5521 MB
+    Average Memory :                             2082.38 MB
+    Total Requested Memory :                     81920.00 MB
+    Delta Memory :                               76399.00 MB
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                24
+    Run time :                                   38 sec.
+    Turnaround time :                            157 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/ygb/gen/ref-allele/hap/logs/run/worker.err> for stderr output of this job.
+
