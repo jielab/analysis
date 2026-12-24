@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "bsub",
+    "-q",
+    "38",
+    "-n",
+    "32",
+    "-W",
+    "168:00",
+    "-R",
+    "span[hosts=1] rusage[mem=224GB/host]",
+    "-J",
+    "phase.ygb[1-26]%2",
+    "-o",
+    "/work/sph-huangj/analysis/ygb/gen/phase/logs/%J.%I.out",
+    "-e",
+    "/work/sph-huangj/analysis/ygb/gen/phase/logs/%J.%I.err"
+  ],
+  "command_sha256": "19ecaf85737a0aac0342176c49204aa4a08c5a1c7eb9e7149b3eb24916c3b094",
+  "finished_at": "2026-12-20T09:09:13.597731+00:00",
+  "index": 4,
+  "job_id": "4532800",
+  "returncode": 0,
+  "status": "submitted",
+  "stderr": "",
+  "stdout": "Job <4532800> is submitted to queue <38>.\n",
+  "submitted_at": "2026-12-20T09:09:13.433313+00:00",
+  "timeout_seconds": 300.0
+}

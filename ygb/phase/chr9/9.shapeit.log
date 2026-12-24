@@ -1,0 +1,159 @@
+
+[SHAPEIT5] phase_common (jointly phase multiple common markers)
+  * Author        : Olivier DELANEAU, University of Lausanne
+  * Contact       : olivier.delaneau@gmail.com
+  * Version       : 5.1.2 / commit = 5.1.2 / release = 2026-11-19
+  * Run date      : 20/12/2026 - 17:27:41
+
+WARNING: Using multi-threading prevents reproducing a run by specifying --seed
+
+Files:
+  * Input         : [/work/sph-huangj/analysis/ygb/gen/phase/chr9/9.input.bcf]
+  * Genetic Map   : [/work/sph-huangj/software/phase/maps/chr9.b38.gmap.gz]
+  * Output        : [/work/sph-huangj/analysis/ygb/gen/phase/chr9/9.phased.bcf]
+  * Output format : [vcf]
+  * Output LOG    : [/work/sph-huangj/analysis/ygb/gen/phase/chr9/9.shapeit.log]
+
+Parameters:
+  * Seed    : 15052011
+  * Threads : 32 threads
+  * MCMC    : 15 iterations [5b + 1p + 1b + 1p + 1b + 1p + 5m]
+  * PBWT    : [window = 4cM / depth = auto / modulo = auto / mac = 5 / missing = 0.1]
+  * HMM     : [window = 4cM / Ne = 15000 / Recombination rates given by genetic map]
+
+Reading genotype data:
+  * VCF/BCF scanning done (14.49s)
+      + Variants [#sites=31287 / region=chr9]
+      + Samples [#target=488130 / #reference=0]
+  * VCF/BCF parsing done (387.96s)
+      + Genotypes [0/0=73.318%, 0/1=16.868%, 1/1=9.372%, ./.=0.442%, 0|1=0.000%]
+
+Setting up genetic map:
+  * GMAP parsing [n=157860] (0.07s)
+  * cM interpolation [s=11442 / i=19845] (0.01s)
+  * Region length [138194523 bp / 166.4 cM]
+  * HMM parameters [Ne=15000 / Error=0.0001 / #rare=2150]
+
+Initializing data structures:
+  * Impute monomorphic [n=0] (0.00s)
+  * HAP update (50.01s)
+  * H2V transpose (22.41s)
+  * PBWT parameters auto setting : [modulo = 0.102 / depth = 3]
+  * PBWT initialization [#eval=31064 / #select=1584 / #chunk=27] (3.27s)
+  * PBWT phasing sweep (257.25s)
+  * Build genotype graphs [seg=858873225] (8.05s)
+
+Burn-in iteration [1/5]
+  * PBWT selection (25.33s)
+  * HMM computations [K=192.4+/-82.1 / W=5.99Mb / US=0 / UP=0] (655.00s)
+  * IBD2 tracks [#inds=19411 / #tracks=32460 / #merged = 130432]
+  * HAP update (57.37s)
+  * H2V transpose (28.73s)
+
+Burn-in iteration [2/5]
+  * PBWT selection (31.51s)
+  * HMM computations [K=156.5+/-78.5 / W=6.00Mb / US=0 / UP=0] (523.13s)
+  * IBD2 tracks [#inds=20628 / #tracks=35218 / #merged = 4789]
+  * HAP update (56.73s)
+  * H2V transpose (30.67s)
+
+Burn-in iteration [3/5]
+  * PBWT selection (33.08s)
+  * HMM computations [K=108.7+/-65.6 / W=5.99Mb / US=0 / UP=0] (367.39s)
+  * IBD2 tracks [#inds=21081 / #tracks=36165 / #merged = 1961]
+  * HAP update (56.11s)
+  * H2V transpose (30.24s)
+
+Burn-in iteration [4/5]
+  * PBWT selection (32.56s)
+  * HMM computations [K=87.0+/-56.0 / W=5.99Mb / US=0 / UP=0] (313.74s)
+  * IBD2 tracks [#inds=21268 / #tracks=36614 / #merged = 1089]
+  * HAP update (51.97s)
+  * H2V transpose (23.28s)
+
+Burn-in iteration [5/5]
+  * PBWT selection (26.79s)
+  * HMM computations [K=80.6+/-51.5 / W=5.99Mb / US=0 / UP=0] (299.76s)
+  * IBD2 tracks [#inds=21379 / #tracks=36892 / #merged = 564]
+  * HAP update (52.99s)
+  * H2V transpose (22.36s)
+
+Pruning iteration [1/1]
+  * PBWT selection (24.71s)
+  * HMM computations [K=78.4+/-49.5 / W=5.99Mb / US=0 / UP=0] (395.45s)
+  * IBD2 tracks [#inds=21476 / #tracks=37132 / #merged = 333]
+  * HAP update (51.98s)
+  * H2V transpose (22.80s)
+  * Trimming [pc=43.40%]
+
+Burn-in iteration [1/1]
+  * PBWT selection (25.54s)
+  * HMM computations [K=77.3+/-48.1 / W=5.96Mb / US=0 / UP=0] (262.16s)
+  * IBD2 tracks [#inds=21549 / #tracks=37301 / #merged = 211]
+  * HAP update (57.30s)
+  * H2V transpose (26.40s)
+
+Pruning iteration [1/1]
+  * PBWT selection (29.08s)
+  * HMM computations [K=76.6+/-47.1 / W=5.96Mb / US=0 / UP=0] (312.65s)
+  * IBD2 tracks [#inds=21600 / #tracks=37418 / #merged = 148]
+  * HAP update (58.44s)
+  * H2V transpose (29.93s)
+  * Trimming [pc=68.01%]
+
+Burn-in iteration [1/1]
+  * PBWT selection (30.87s)
+  * HMM computations [K=75.1+/-45.8 / W=5.90Mb / US=0 / UP=3] (226.11s)
+  * IBD2 tracks [#inds=21651 / #tracks=37526 / #merged = 110]
+  * HAP update (57.54s)
+  * H2V transpose (28.69s)
+
+Pruning iteration [1/1]
+  * PBWT selection (30.19s)
+  * HMM computations [K=74.8+/-45.4 / W=5.90Mb / US=0 / UP=5] (284.19s)
+  * IBD2 tracks [#inds=21698 / #tracks=37620 / #merged = 87]
+  * HAP update (51.87s)
+  * H2V transpose (22.67s)
+  * Trimming [pc=80.79%]
+
+Main iteration [1/5]
+  * PBWT selection (27.02s)
+  * HMM computations [K=73.6+/-44.5 / W=5.80Mb / US=0 / UP=29] (246.76s)
+  * IBD2 tracks [#inds=21747 / #tracks=37719 / #merged = 78]
+  * HAP update (52.86s)
+  * H2V transpose (23.41s)
+
+Main iteration [2/5]
+  * PBWT selection (25.08s)
+  * HMM computations [K=73.4+/-44.2 / W=5.80Mb / US=0 / UP=26] (238.53s)
+  * IBD2 tracks [#inds=21775 / #tracks=37791 / #merged = 52]
+  * HAP update (57.44s)
+  * H2V transpose (28.74s)
+
+Main iteration [3/5]
+  * PBWT selection (29.40s)
+  * HMM computations [K=73.2+/-44.1 / W=5.80Mb / US=0 / UP=42] (220.27s)
+  * IBD2 tracks [#inds=21819 / #tracks=37881 / #merged = 56]
+  * HAP update (58.43s)
+  * H2V transpose (30.83s)
+
+Main iteration [4/5]
+  * PBWT selection (29.33s)
+  * HMM computations [K=73.6+/-44.2 / W=5.80Mb / US=0 / UP=19] (220.00s)
+  * IBD2 tracks [#inds=21855 / #tracks=37952 / #merged = 35]
+  * HAP update (57.50s)
+  * H2V transpose (31.88s)
+
+Main iteration [5/5]
+  * PBWT selection (29.39s)
+  * HMM computations [K=73.2+/-44.0 / W=5.80Mb / US=0 / UP=32] (223.04s)
+  * IBD2 tracks [#inds=21877 / #tracks=38009 / #merged = 34]
+  * HAP update (52.46s)
+  * H2V transpose (28.61s)
+
+Finalization:
+  * HAP solving (112.23s)
+  * HAP update (55.31s)
+  * H2V transpose (22.03s)
+  * VCF/BCF writing [N=488130 / L=31287] (675.69s)
+  * Total running time = 8069 seconds

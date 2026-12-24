@@ -1,0 +1,243 @@
+Sample QC {'redacted': 247, 'source_rows': 488377, 'before_sample_qc': 488130, 'pilot_rows_skipped': 0, 'excluded_low_call': 0, 'masked_placeholders': 247, 'output_rows': 488377, 'eligible': 488130, 'eligible_males': 223411}
+Final samples {'redacted': 247, 'source_rows': 488377, 'before_sample_qc': 488130, 'pilot_rows_skipped': 0, 'excluded_low_call': 0, 'masked_placeholders': 247, 'output_rows': 488377, 'eligible': 488130, 'eligible_males': 223411} Marker QC {'kept_16': 26459, 'high_missing': 2472, 'low_mac': 29, 'input_variants': 28960}
+/work/sph-huangj/software/phase/shapeit/bin/SHAPEIT5_phase_common --input /work/sph-huangj/analysis/ygb/gen/phase/chr16/16.input.bcf --region chr16 --map /work/sph-huangj/software/phase/maps/chr16.b38.gmap.gz --thread 32 --seed 15052011 --output /work/sph-huangj/analysis/ygb/gen/phase/chr16/16.phased.bcf --log /work/sph-huangj/analysis/ygb/gen/phase/chr16/16.shapeit.log
+
+[SHAPEIT5] phase_common (jointly phase multiple common markers)
+  * Author        : Olivier DELANEAU, University of Lausanne
+  * Contact       : olivier.delaneau@gmail.com
+  * Version       : 5.1.2 / commit = 5.1.2 / release = 2026-11-19
+  * Run date      : 20/12/2026 - 17:27:47
+
+[33mWARNING: [0mUsing multi-threading prevents reproducing a run by specifying --seed
+
+Files:
+  * Input         : [/work/sph-huangj/analysis/ygb/gen/phase/chr16/16.input.bcf]
+  * Genetic Map   : [/work/sph-huangj/software/phase/maps/chr16.b38.gmap.gz]
+  * Output        : [/work/sph-huangj/analysis/ygb/gen/phase/chr16/16.phased.bcf]
+  * Output format : [vcf]
+  * Output LOG    : [/work/sph-huangj/analysis/ygb/gen/phase/chr16/16.shapeit.log]
+
+Parameters:
+  * Seed    : 15052011
+  * Threads : 32 threads
+  * MCMC    : 15 iterations [5b + 1p + 1b + 1p + 1b + 1p + 5m]
+  * PBWT    : [window = 4cM / depth = auto / modulo = auto / mac = 5 / missing = 0.1]
+  * HMM     : [window = 4cM / Ne = 15000 / Recombination rates given by genetic map]
+
+Reading genotype data:
+  * VCF/BCF scanning done (13.17s)
+      + Variants [#sites=26459 / region=chr16]
+      + Samples [#target=488130 / #reference=0]
+  * VCF/BCF parsing done (404.12s)
+      + Genotypes [0/0=74.137%, 0/1=16.447%, 1/1=8.991%, ./.=0.425%, 0|1=0.000%]
+
+Setting up genetic map:
+  * GMAP parsing [n=92994] (0.06s)
+  * cM interpolation [s=7702 / i=18757] (0.01s)
+  * Region length [90068059 bp / 134.0 cM]
+  * HMM parameters [Ne=15000 / Error=0.0001 / #rare=2781]
+
+Initializing data structures:
+  * Impute monomorphic [n=0] (0.00s)
+  * HAP update (55.23s)
+  * H2V transpose (12.66s)
+  * PBWT parameters auto setting : [modulo = 0.102 / depth = 3]
+  * PBWT initialization [#eval=26204 / #select=1287 / #chunk=22] (2.68s)
+  * PBWT phasing sweep (168.55s)
+  * Build genotype graphs [seg=708244975] (7.14s)
+
+Burn-in iteration [1/5]
+  * PBWT selection (23.35s)
+
+[33mWARNING: [0mNo PBWT states found [s487398 / w=9] / Using 101 random states
+  * HMM computations [K=193.0+/-83.2 / W=4.84Mb / US=0 / UP=0] (582.71s)
+  * IBD2 tracks [#inds=17857 / #tracks=27145 / #merged = 103154]
+  * HAP update (57.90s)
+  * H2V transpose (13.29s)
+
+Burn-in iteration [2/5]
+  * PBWT selection (22.57s)
+  * HMM computations [K=156.9+/-79.2 / W=4.84Mb / US=0 / UP=0] (472.48s)
+  * IBD2 tracks [#inds=19051 / #tracks=29335 / #merged = 4022]
+  * HAP update (57.51s)
+  * H2V transpose (12.69s)
+
+Burn-in iteration [3/5]
+  * PBWT selection (23.62s)
+  * HMM computations [K=109.5+/-66.0 / W=4.84Mb / US=0 / UP=0] (339.34s)
+  * IBD2 tracks [#inds=19463 / #tracks=30053 / #merged = 1671]
+  * HAP update (57.52s)
+  * H2V transpose (12.37s)
+
+Burn-in iteration [4/5]
+  * PBWT selection (22.75s)
+  * HMM computations [K=87.1+/-56.2 / W=4.84Mb / US=0 / UP=0] (277.37s)
+  * IBD2 tracks [#inds=19640 / #tracks=30382 / #merged = 935]
+  * HAP update (57.22s)
+  * H2V transpose (12.57s)
+
+Burn-in iteration [5/5]
+  * PBWT selection (23.68s)
+  * HMM computations [K=80.7+/-51.9 / W=4.84Mb / US=0 / UP=0] (259.62s)
+  * IBD2 tracks [#inds=19758 / #tracks=30581 / #merged = 550]
+  * HAP update (56.94s)
+  * H2V transpose (12.71s)
+
+Pruning iteration [1/1]
+  * PBWT selection (23.48s)
+  * HMM computations [K=78.8+/-49.8 / W=4.84Mb / US=0 / UP=0] (355.76s)
+  * IBD2 tracks [#inds=19842 / #tracks=30739 / #merged = 284]
+  * HAP update (57.54s)
+  * H2V transpose (13.17s)
+  * Trimming [pc=43.41%]
+
+Burn-in iteration [1/1]
+  * PBWT selection (23.09s)
+  * HMM computations [K=77.7+/-48.5 / W=4.80Mb / US=0 / UP=0] (232.51s)
+  * IBD2 tracks [#inds=19915 / #tracks=30880 / #merged = 210]
+  * HAP update (58.12s)
+  * H2V transpose (13.64s)
+
+Pruning iteration [1/1]
+  * PBWT selection (22.36s)
+  * HMM computations [K=76.6+/-47.5 / W=4.80Mb / US=0 / UP=0] (292.91s)
+  * IBD2 tracks [#inds=19975 / #tracks=30987 / #merged = 125]
+  * HAP update (56.99s)
+  * H2V transpose (12.92s)
+  * Trimming [pc=68.02%]
+
+Burn-in iteration [1/1]
+  * PBWT selection (23.15s)
+  * HMM computations [K=75.7+/-46.6 / W=4.74Mb / US=0 / UP=27] (218.37s)
+  * IBD2 tracks [#inds=20029 / #tracks=31087 / #merged = 81]
+  * HAP update (57.55s)
+  * H2V transpose (13.26s)
+
+Pruning iteration [1/1]
+  * PBWT selection (23.77s)
+  * HMM computations [K=75.0+/-45.8 / W=4.74Mb / US=0 / UP=12] (251.58s)
+  * IBD2 tracks [#inds=20072 / #tracks=31160 / #merged = 72]
+  * HAP update (57.65s)
+  * H2V transpose (13.28s)
+  * Trimming [pc=80.80%]
+
+Main iteration [1/5]
+  * PBWT selection (23.31s)
+  * HMM computations [K=73.7+/-44.8 / W=4.64Mb / US=0 / UP=39] (213.23s)
+  * IBD2 tracks [#inds=20111 / #tracks=31236 / #merged = 47]
+  * HAP update (57.19s)
+  * H2V transpose (13.00s)
+
+Main iteration [2/5]
+  * PBWT selection (22.14s)
+  * HMM computations [K=73.4+/-44.5 / W=4.64Mb / US=0 / UP=63] (213.51s)
+  * IBD2 tracks [#inds=20150 / #tracks=31294 / #merged = 47]
+  * HAP update (56.83s)
+  * H2V transpose (13.04s)
+
+Main iteration [3/5]
+  * PBWT selection (21.89s)
+  * HMM computations [K=73.2+/-44.1 / W=4.64Mb / US=0 / UP=56] (211.28s)
+  * IBD2 tracks [#inds=20182 / #tracks=31347 / #merged = 48]
+  * HAP update (57.15s)
+  * H2V transpose (12.92s)
+
+Main iteration [4/5]
+  * PBWT selection (22.24s)
+  * HMM computations [K=73.8+/-44.6 / W=4.64Mb / US=0 / UP=42] (213.74s)
+  * IBD2 tracks [#inds=20218 / #tracks=31408 / #merged = 27]
+  * HAP update (57.03s)
+  * H2V transpose (13.12s)
+
+Main iteration [5/5]
+  * PBWT selection (22.24s)
+  * HMM computations [K=73.5+/-44.5 / W=4.64Mb / US=0 / UP=55] (212.85s)
+  * IBD2 tracks [#inds=20245 / #tracks=31454 / #merged = 18]
+  * HAP update (56.55s)
+  * H2V transpose (13.01s)
+
+Finalization:
+  * HAP solving (111.14s)
+  * HAP update (55.80s)
+  * H2V transpose (12.69s)
+  * VCF/BCF writing [N=488130 / L=26459] (686.80s)
+  * Total running time = 7279 seconds
+chr16 complete: 26459 markers -> /work/sph-huangj/data/gen/ygb/38/hap.PHASE
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@c03u26a>
+Subject: Job 4532800[16]: <phase.ygb[1-26]%26> in cluster <qmhpc> Done
+
+Job <phase.ygb[1-26]%26> was submitted from host <a04u28l> by user <sph-huangj> in cluster <qmhpc> at Sun Dec 20 17:09:13 2026
+Job was executed on host(s) <32*c03u26a>, in queue <1t81c>, as user <sph-huangj> in cluster <qmhpc> at Sun Dec 20 17:21:57 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/ygb> was used as the working directory.
+Started at Sun Dec 20 17:21:57 2026
+Terminated at Sun Dec 20 19:41:09 2026
+Results reported at Sun Dec 20 19:41:09 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+unset PYTHONPATH PYTHONHOME
+export PYTHONNOUSERSITE=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
+case "${LSB_JOBINDEX:?}" in
+  1) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr1/plan.json ;;
+  2) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr2/plan.json ;;
+  3) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr3/plan.json ;;
+  4) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr4/plan.json ;;
+  5) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr5/plan.json ;;
+  6) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr6/plan.json ;;
+  7) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr7/plan.json ;;
+  8) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr8/plan.json ;;
+  9) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr9/plan.json ;;
+  10) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr10/plan.json ;;
+  11) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr11/plan.json ;;
+  12) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr12/plan.json ;;
+  13) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr13/plan.json ;;
+  14) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr14/plan.json ;;
+  15) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr15/plan.json ;;
+  16) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr16/plan.json ;;
+  17) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr17/plan.json ;;
+  18) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr18/plan.json ;;
+  19) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr19/plan.json ;;
+  20) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr20/plan.json ;;
+  21) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr21/plan.json ;;
+  22) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr22/plan.json ;;
+  23) plan=/work/sph-huangj/analysis/ygb/gen/phase/chrX/plan.json ;;
+  24) plan=/work/sph-huangj/analysis/ygb/gen/phase/chrXY/plan.json ;;
+  25) plan=/work/sph-huangj/analysis/ygb/gen/phase/chrY/plan.json ;;
+  26) plan=/work/sph-huangj/analysis/ygb/gen/phase/chrMT/plan.json ;;
+  *) exit 2 ;;
+esac
+exec /work/sph-huangj/software/phase/py/bin/python -Bu /work/sph-huangj/scripts/ygb/f/phase.py worker "$plan" 0
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   147065.62 sec.
+    Max Memory :                                 46446 MB
+    Average Memory :                             35212.04 MB
+    Total Requested Memory :                     229376.00 MB
+    Delta Memory :                               182930.00 MB
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                38
+    Run time :                                   8348 sec.
+    Turnaround time :                            9116 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/ygb/gen/phase/logs/4532800.16.err> for stderr output of this job.
+

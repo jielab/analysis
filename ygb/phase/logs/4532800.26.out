@@ -1,0 +1,81 @@
+Sample QC {'redacted': 247, 'source_rows': 488377, 'before_sample_qc': 488130, 'pilot_rows_skipped': 0, 'excluded_low_call': 0, 'masked_placeholders': 247, 'output_rows': 488377, 'eligible': 488130, 'eligible_males': 223411}
+Final samples {'redacted': 247, 'source_rows': 488377, 'before_sample_qc': 488130, 'pilot_rows_skipped': 0, 'excluded_low_call': 0, 'masked_placeholders': 247, 'output_rows': 488377, 'eligible': 488130, 'eligible_males': 223411} Marker QC {'kept_MT': 265, 'input_variants': 265}
+chrMT complete: 265 markers -> /work/sph-huangj/data/gen/ygb/38/hap.PHASE
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@a01u21s>
+Subject: Job 4532800[26]: <phase.ygb[1-26]%26> in cluster <qmhpc> Done
+
+Job <phase.ygb[1-26]%26> was submitted from host <a04u28l> by user <sph-huangj> in cluster <qmhpc> at Sun Dec 20 17:09:13 2026
+Job was executed on host(s) <32*a01u21s>, in queue <v3-6t>, as user <sph-huangj> in cluster <qmhpc> at Sun Dec 20 17:22:15 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/ygb> was used as the working directory.
+Started at Sun Dec 20 17:22:15 2026
+Terminated at Sun Dec 20 17:22:30 2026
+Results reported at Sun Dec 20 17:22:30 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+unset PYTHONPATH PYTHONHOME
+export PYTHONNOUSERSITE=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
+case "${LSB_JOBINDEX:?}" in
+  1) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr1/plan.json ;;
+  2) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr2/plan.json ;;
+  3) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr3/plan.json ;;
+  4) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr4/plan.json ;;
+  5) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr5/plan.json ;;
+  6) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr6/plan.json ;;
+  7) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr7/plan.json ;;
+  8) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr8/plan.json ;;
+  9) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr9/plan.json ;;
+  10) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr10/plan.json ;;
+  11) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr11/plan.json ;;
+  12) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr12/plan.json ;;
+  13) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr13/plan.json ;;
+  14) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr14/plan.json ;;
+  15) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr15/plan.json ;;
+  16) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr16/plan.json ;;
+  17) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr17/plan.json ;;
+  18) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr18/plan.json ;;
+  19) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr19/plan.json ;;
+  20) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr20/plan.json ;;
+  21) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr21/plan.json ;;
+  22) plan=/work/sph-huangj/analysis/ygb/gen/phase/chr22/plan.json ;;
+  23) plan=/work/sph-huangj/analysis/ygb/gen/phase/chrX/plan.json ;;
+  24) plan=/work/sph-huangj/analysis/ygb/gen/phase/chrXY/plan.json ;;
+  25) plan=/work/sph-huangj/analysis/ygb/gen/phase/chrY/plan.json ;;
+  26) plan=/work/sph-huangj/analysis/ygb/gen/phase/chrMT/plan.json ;;
+  *) exit 2 ;;
+esac
+exec /work/sph-huangj/software/phase/py/bin/python -Bu /work/sph-huangj/scripts/ygb/f/phase.py worker "$plan" 0
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   11.26 sec.
+    Max Memory :                                 91 MB
+    Average Memory :                             74.25 MB
+    Total Requested Memory :                     229376.00 MB
+    Delta Memory :                               229285.00 MB
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                4
+    Run time :                                   13 sec.
+    Turnaround time :                            797 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/ygb/gen/phase/logs/4532800.26.err> for stderr output of this job.
+

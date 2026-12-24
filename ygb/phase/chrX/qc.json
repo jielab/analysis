@@ -1,0 +1,30 @@
+{
+  "allele_order_sha256": "4deaa061f772fed30435ab8821b2c607ac378e6eacc904a11561b6b7c623b975",
+  "chrom": "X",
+  "markers_and_calls": {
+    "called_checked": 8518414975,
+    "filled_missing_or_invalid": 38992055,
+    "hardcall_mismatches": 0,
+    "high_missing": 1237,
+    "input_variants": 18825,
+    "invalid_male_het_masked": 0,
+    "kept_X": 17531,
+    "low_mac": 57,
+    "output_samples": 488377,
+    "output_variants": 17531,
+    "phased_hets": 858107025,
+    "unphased_hets": 0
+  },
+  "method": "SHAPEIT5 5.1.2 phase_common",
+  "samples": {
+    "before_sample_qc": 488130,
+    "eligible": 488130,
+    "eligible_males": 223411,
+    "excluded_low_call": 0,
+    "masked_placeholders": 247,
+    "output_rows": 488377,
+    "pilot_rows_skipped": 0,
+    "redacted": 247,
+    "source_rows": 488377
+  }
+}
