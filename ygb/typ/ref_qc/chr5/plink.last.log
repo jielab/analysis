@@ -1,0 +1,31 @@
+PLINK v2.0.0-b.1.4 64-bit (7 Nov 2026)
+Options in effect:
+  --indiv-sort none
+  --make-pgen
+  --memory 61440
+  --out /work/sph-huangj/data/gen/ygb/37/typ/.chr5.t1pns8pj/data
+  --pgen /work/sph-huangj/data/gen/ygb/37/typ.bed🈲/chr5.bed
+  --psam /work/sph-huangj/data/gen/ygb/37/typ.bed🈲/chr5.fam
+  --pvar /work/sph-huangj/data/gen/ygb/37/typ/.chr5.t1pns8pj/row.bim
+  --ref-allele force /work/sph-huangj/data/gen/ygb/37/typ/.chr5.t1pns8pj/ref.tsv 2 1
+  --threads 20
+
+Hostname: b08u13b
+Working directory: /work/sph-huangj/scripts/ygb
+Start time: Sun Dec 20 16:57:30 2026
+
+Random number seed: 1797757050
+191814 MiB RAM detected, ~132534 available; reserving 61440 MiB for main
+workspace.
+Using up to 20 threads (change this with --threads).
+488377 samples (264719 females, 223411 males, 247 ambiguous; 488377 founders)
+loaded from /work/sph-huangj/data/gen/ygb/37/typ.bed🈲/chr5.fam.
+46314 variants loaded from
+/work/sph-huangj/data/gen/ygb/37/typ/.chr5.t1pns8pj/row.bim.
+1 categorical phenotype loaded (488377 values).
+--ref-allele: 46314 sets of allele codes permuted.
+Writing /work/sph-huangj/data/gen/ygb/37/typ/.chr5.t1pns8pj/data.psam ... done.
+Writing /work/sph-huangj/data/gen/ygb/37/typ/.chr5.t1pns8pj/data.pvar ... done.
+Writing /work/sph-huangj/data/gen/ygb/37/typ/.chr5.t1pns8pj/data.pgen ... done.
+
+End time: Sun Dec 20 16:57:44 2026
