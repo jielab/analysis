@@ -1,0 +1,34 @@
+PLINK v2.0.0-b.1.4 64-bit (7 Nov 2026)
+Options in effect:
+  --fa /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/chrom.fa
+  --indiv-sort none
+  --make-pgen
+  --memory 61440
+  --out /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/data
+  --pfile /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/import
+  --ref-from-fa force
+  --threads 20
+
+Hostname: r13n06
+Working directory: /work/sph-huangj/scripts/ygb
+Start time: Sun Dec 20 17:14:40 2026
+
+Random number seed: 1797758080
+192846 MiB RAM detected, ~119693 available; reserving 61440 MiB for main
+workspace.
+Using up to 20 threads (change this with --threads).
+487409 samples (264224 females, 222938 males, 247 ambiguous; 487409 founders)
+loaded from /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/import.psam.
+10911 variants loaded from
+/work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/import.pvar.
+Note: No phenotype data present.
+--ref-from-fa force: 9331 variants changed, 1510 validated.
+--fa: Length scraped for 1 contig.
+Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/data.psam ...
+done.
+Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/data.pvar ...
+done.
+Writing /work/sph-huangj/data/gen/ygb/37/hap/.chr22.w5kg3byn/data.pgen ...
+done.
+
+End time: Sun Dec 20 17:14:51 2026
