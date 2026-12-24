@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "allow_swap": false,
+    "chrom": "21",
+    "code": {
+      "chromosome_selection.py": "648b3566719aea88b31362fef7e80a354d38ae7b289e9b69b038b52035a5516c",
+      "concordance.py": "0659db65f9897d94f7a26ae48805dc2b44fd1b59bb4f154dd448cf32c934de4e"
+    },
+    "files": {
+      "/work/sph-huangj/data/gen/ygb/38/hap.LIFT/chr21.pgen": [
+        728827983,
+        1798083610225814191,
+        1342249318
+      ],
+      "/work/sph-huangj/data/gen/ygb/38/hap.LIFT/chr21.psam": [
+        6823276,
+        1798083610746493009,
+        1342249317
+      ],
+      "/work/sph-huangj/data/gen/ygb/38/hap.LIFT/chr21.pvar": [
+        261117,
+        1798083610825842000,
+        1342249321
+      ],
+      "/work/sph-huangj/data/gen/ygb/38/hap/chr21.pgen": [
+        742063546,
+        1797761772216130401,
+        1707404480
+      ],
+      "/work/sph-huangj/data/gen/ygb/38/hap/chr21.psam": [
+        12367681,
+        1797761541858066136,
+        1710738832
+      ],
+      "/work/sph-huangj/data/gen/ygb/38/hap/chr21.pvar": [
+        278547,
+        1797761772111237000,
+        1709404928
+      ]
+    },
+    "mode": "phase"
+  },
+  "outputs": {
+    "maf.tsv": [
+      943,
+      1798084543300512100,
+      2073240046
+    ],
+    "qc.json": [
+      4437,
+      1798084543301296000,
+      2073373193
+    ],
+    "samples.tsv.gz": [
+      12630315,
+      1798084543299093060,
+      2073373189
+    ],
+    "summary.tsv": [
+      1134,
+      1798084543300225491,
+      2073240061
+    ],
+    "variants.tsv.gz": [
+      538826,
+      1798084538169422942,
+      2073373188
+    ]
+  }
+}

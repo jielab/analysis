@@ -1,0 +1,58 @@
+{
+  "method": "ygb-independent-grch38-v1",
+  "inputs": "02033f60e63a316432e2bad49159ffe9d265d04ab67e133bd769f0b177515685",
+  "aligned": [
+    [
+      "/work/sph-huangj/data/gen/ygb/37/hap/ref_qc/chr21/complete.json",
+      2384,
+      1798079105410104668,
+      2135907590
+    ]
+  ],
+  "outputs": [
+    [
+      "/work/sph-huangj/data/gen/ygb/38/hap.LIFT/chr21.pgen",
+      728827983,
+      1798083610225814191,
+      1342249318
+    ],
+    [
+      "/work/sph-huangj/data/gen/ygb/38/hap.LIFT/chr21.psam",
+      6823276,
+      1798083610746493009,
+      1342249317
+    ],
+    [
+      "/work/sph-huangj/data/gen/ygb/38/hap.LIFT/chr21.pvar",
+      261117,
+      1798083610825842000,
+      1342249321
+    ]
+  ],
+  "reports": [
+    [
+      "/work/sph-huangj/analysis/ygb/gen/liftOver/hap.LIFT/state/chr21/qc.tsv",
+      272,
+      1798083610827618832,
+      1342249323
+    ],
+    [
+      "/work/sph-huangj/analysis/ygb/gen/liftOver/hap.LIFT/state/chr21/rejected.tsv.gz",
+      114,
+      1798083598743068614,
+      1340648770
+    ],
+    [
+      "/work/sph-huangj/analysis/ygb/gen/liftOver/hap.LIFT/state/chr21/mapping.tsv.gz",
+      189753,
+      1798083610825535066,
+      1342249322
+    ],
+    [
+      "/work/sph-huangj/analysis/ygb/gen/liftOver/hap.LIFT/state/chr21/plink.log",
+      1560,
+      1798083610234075631,
+      1342249319
+    ]
+  ]
+}

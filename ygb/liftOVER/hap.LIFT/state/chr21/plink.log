@@ -1,0 +1,39 @@
+PLINK v2.0.0-b.1.4 64-bit (7 Nov 2026)
+Options in effect:
+  --indiv-sort none
+  --make-pgen pvar-cols=xheader,maybequal,maybefilter,maybeinfo
+  --memory 61440
+  --out /work/sph-huangj/data/gen/ygb/38/hap.LIFT/.chr21.build-qa1xniw5/data
+  --pgen /work/sph-huangj/data/gen/ygb/37/hap/chr21.pgen
+  --psam /work/sph-huangj/data/gen/ygb/37/hap/chr21.psam
+  --pvar /work/sph-huangj/analysis/ygb/gen/liftOver/hap.LIFT/state/chr21/tmpx8qcsbh8/projected.pvar
+  --ref-allele force /work/sph-huangj/analysis/ygb/gen/liftOver/hap.LIFT/state/chr21/tmpx8qcsbh8/refs 2 1
+  --sort-vars ascii
+  --threads 20
+
+Hostname: be1u32a
+Working directory: /work/sph-huangj/scripts/ygb
+Start time: Thu Dec 24 11:39:59 2026
+
+Random number seed: 1798083599
+1031512 MiB RAM detected, ~683443 available; reserving 61440 MiB for main
+workspace.
+Using up to 20 threads (change this with --threads).
+487409 samples (264224 females, 222938 males, 247 ambiguous; 487409 founders)
+loaded from /work/sph-huangj/data/gen/ygb/37/hap/chr21.psam.
+9793 variants in
+/work/sph-huangj/analysis/ygb/gen/liftOver/hap.LIFT/state/chr21/tmpx8qcsbh8/projected.pvar;
+1 excluded by negative bp coordinates, 9792 remaining.
+Note: No phenotype data present.
+--ref-allele: 7 sets of allele codes permuted.
+Writing
+/work/sph-huangj/data/gen/ygb/38/hap.LIFT/.chr21.build-qa1xniw5/data.pvar ...
+done.
+Writing
+/work/sph-huangj/data/gen/ygb/38/hap.LIFT/.chr21.build-qa1xniw5/data.psam ...
+done.
+Writing
+/work/sph-huangj/data/gen/ygb/38/hap.LIFT/.chr21.build-qa1xniw5/data.pgen ...
+done.
+
+End time: Thu Dec 24 11:40:10 2026
