@@ -1,16 +1,10 @@
 E11	t2dm	Type 2 diabetes
-E1[0-4]	dm	Diabetes mellitus (E10-E14)
-F0[0-3]|F051|F106|G30|G31[018]|A810|I673	dementia	Dementia (expanded UK Biobank code set)
-F0[0-3]|G30	acd	Dementia (core F00-F03 or G30)
+F0[0-3]|F051|F106|G30|G31[018]|A810|I673	dementia
 F00|G30	ad	Alzheimer disease
-F20	scz	Schizophrenia
-F31	bipolar	Bipolar affective disorder
-F3[2-3]	mdd	Depressive episode or recurrent depressive disorder
-F4[0-1]	anxiety	Phobic and other anxiety disorders
-G4[0-1]	epilepsy	Epilepsy or status epilepticus
+F3[2-3]	mdd	
+F4[0-1]	anxiety
 G45	stroke_tia	Transient cerebral ischaemic attacks and related syndromes
 G45|G46|I6[0-4]	stroke0	Broad cerebrovascular screen including G45 and G46
-F50	eat	Eating disorders
 F51|G47	sleep	Nonorganic and other sleep disorders
 G43	migraine	Migraine
 I1[0-3]|I15	cvd_htn	Hypertensive diseases
@@ -36,9 +30,5 @@ J44	copd	Other chronic obstructive pulmonary disease (J44)
 J45	asthma	Asthma (J45)
 K758|K760	masld	Fatty liver or specified inflammatory liver disease (MASLD proxy)
 M0[5-6]	ra	Rheumatoid arthritis (broad M05-M06 definition)
-M32	sle	Systemic lupus erythematosus
-M32|L93	sle2	Systemic or cutaneous lupus erythematosus
-N18[3-4]	ckdmh	Chronic kidney disease stages 3 and 4
-N185|N180|Z992|Z940|Z49[012]	ckdex	Kidney failure, dialysis care or kidney transplant status
-N18	ckd	Chronic kidney disease (N18)
-U8[0-4]|U8[89]	amr	Coded antimicrobial resistance (including legacy UK codes)
+M32|L93	sle	Systemic or cutaneous lupus erythematosus
+U8[0-4]|U8[89]	amr
