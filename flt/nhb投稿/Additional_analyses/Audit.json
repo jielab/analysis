@@ -1,0 +1,18 @@
+{
+  "source": "Source_Data_NonCog.zip",
+  "genetic_tests": 9,
+  "additional_genetic_comparisons": 1,
+  "common_snps": 1137730,
+  "max_se_discrepancy": 1.2634338020234281e-13,
+  "behaviour_models": 56,
+  "new_paired_tests": 4,
+  "tested_snps": 12,
+  "missing_info": 12,
+  "lead_traits": 8,
+  "unique_leads": 7,
+  "snp_tests": 120,
+  "snp_holm_family": 130,
+  "snp_holm_significant": 39,
+  "two_df_tests": 2,
+  "individual_data_refit": false
+}

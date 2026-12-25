@@ -1,0 +1,8 @@
+Hospital ever-recorded PheWAS from the local UKB participant snapshot, fields 41270/41280.
+The full raw participant export was compared with both ICD10/date text extracts and every derived RDS array position; no diagnosis-based row restriction.
+Analysis population: 502353; raw snapshot: 501936; raw empty-diagnosis rows retained: 53285.
+417 analysis IDs absent from the raw snapshot remain unknown rather than controls.
+TRUE means inclusion in this verified hospital-record snapshot under the complete participant-extract assumption, not proof of lifelong healthcare coverage.
+Zero means no mapped record of that phenotype in this source snapshot, subject to phenotype-specific exclusions and sex risk sets; mapping quality is audited separately.
+No individual or regional follow-up endpoints are asserted. Incident/Cox follow-up requires a separate validated source/version-specific contract.
+Source versions, hashes and extraction checks are stored in the roster extraction_evidence attribute and phewas_roster_evidence.rds.

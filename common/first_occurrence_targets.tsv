@@ -1,0 +1,7 @@
+trait	icd10	date_fields
+cvd_cad	I20,I21,I22,I23,I24,I25	p131296,p131298,p131300,p131302,p131304,p131306
+mi	I21,I22	p131298,p131300
+stroke_i	I63	p131366
+cvd_afib	I48	p131350
+cvd_hfail	I50	p131354
+cvd_pad	I73	p131386
