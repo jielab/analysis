@@ -1,0 +1,11 @@
+drink,instance,sweetener_field,date_field,credibility_flag_field,status,energy_positive,noncredible_flags,invalid_dates,confirmed_drinking_days,sugar_report_without_gate_yes,unknown_gate_value,unrecognized_amount,missing_amount,varied_amount
+coffee,0,True,True,True,read,32170,0,0,22771,0,0,0,18465,44
+coffee,1,True,True,True,read,69283,0,0,50182,0,0,0,41328,127
+coffee,2,True,True,True,read,59640,0,0,42932,0,0,0,35563,98
+coffee,3,True,True,True,read,75458,0,0,55159,0,0,0,45451,144
+coffee,4,True,True,True,read,74484,0,0,54164,0,0,0,44836,132
+tea,0,True,True,True,read,32170,0,0,25945,0,0,0,22668,36
+tea,1,True,True,True,read,69283,0,0,56027,0,0,0,49768,98
+tea,2,True,True,True,read,59640,0,0,47506,0,0,0,42296,66
+tea,3,True,True,True,read,75458,0,0,60951,0,0,0,54266,87
+tea,4,True,True,True,read,74484,0,0,60145,0,0,0,53726,88

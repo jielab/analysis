@@ -1,0 +1,22 @@
+{
+  "aggregate": "verified",
+  "gwas_adjustments": [],
+  "six": "ok",
+  "behaviour": "ok",
+  "variants": {
+    "status": "ok",
+    "tests": 120,
+    "sample": "22006=1_and_22021=0",
+    "n": 276434,
+    "missing_leads": [],
+    "odor": "ok",
+    "info_missing": 12
+  },
+  "incomplete_behaviour_predictors": [],
+  "complete": true,
+  "odor_genotypes": [
+    "ok",
+    "ok"
+  ],
+  "mode": "individual"
+}

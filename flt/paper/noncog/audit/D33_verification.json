@@ -1,0 +1,28 @@
+{
+  "source_sha256": "83d0368fea043bb289608a4165dd6a5fd7afab15c75a4cfc148b77b1719d312f",
+  "D33_sha256": "b10d2c39a3131ad004aab373550047bbff261c5cd44b2e40b305258301056402",
+  "status": {
+    "gwas_adjustments": [],
+    "mvmr_used": false,
+    "joint": {
+      "education": "ok",
+      "component": "ok",
+      "items": "ok"
+    },
+    "exact_ratings": "not_requested"
+  },
+  "D33_rows_verified": 24,
+  "D33_workbook_verified": true,
+  "largest_absolute_difference": {
+    "estimate": 2.220446049250313e-16,
+    "se": 2.7568225480223418e-14,
+    "lower": 5.399847236020605e-14,
+    "upper": 5.4012350148013866e-14
+  },
+  "largest_relative_P_difference": 7.756879583098453e-10,
+  "D36": "ok",
+  "additional_paired_comparisons": [
+    "preference_minus_general_across_drinks",
+    "sweetened_minus_unsweetened_across_drinks"
+  ]
+}
