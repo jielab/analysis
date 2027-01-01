@@ -1,0 +1,15 @@
+﻿Trait,Eligible blocks,Global,BRiCS,Gain (95% CI),Retained
+Height,All blocks,0.687,0.702,0.015 (0.015 to 0.016),100.0%
+Height,Top ten only,0.687,0.690,0.003 (0.003 to 0.004),21.5%
+Height,All except top ten,0.687,0.700,0.013 (0.013 to 0.014),86.7%
+LDL-C,All blocks,0.149,0.159,0.010 (0.009 to 0.011),100.0%
+LDL-C,Top ten only,0.149,0.150,0.002 (0.001 to 0.002),17.0%
+LDL-C,All except top ten,0.149,0.157,0.008 (0.008 to 0.009),84.0%
+T2D,All blocks,0.810,0.816,0.006 (0.004 to 0.007),100.0%
+T2D,Top ten only,0.810,0.813,0.002 (0.002 to 0.003),44.3%
+T2D,All except top ten,0.810,0.814,0.004 (0.003 to 0.006),73.2%
+LDL-C,Three blocks only,0.149,0.151,0.002 (0.002 to 0.002),20.8%
+LDL-C,Flanks only,0.149,0.151,0.002 (0.002 to 0.002),20.8%
+LDL-C,All except centre,0.149,0.159,0.010 (0.009 to 0.011),99.8%
+LDL-C,All except flanks,0.149,0.157,0.008 (0.007 to 0.009),81.2%
+LDL-C,All except triplet,0.149,0.157,0.008 (0.007 to 0.009),81.5%

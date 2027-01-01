@@ -1,0 +1,58 @@
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b04u26b>
+Subject: Job 4486674: <metag.paper> in cluster <qmhpc> Exited
+
+Job <metag.paper> was submitted from host <a04u31l> by user <sph-huangj> in cluster <qmhpc> at Tue Dec  8 19:40:38 2026
+Job was executed on host(s) <32*b04u26b>, in queue <38>, as user <sph-huangj> in cluster <qmhpc> at Tue Dec  8 19:41:28 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/metag> was used as the working directory.
+Started at Tue Dec  8 19:41:28 2026
+Terminated at Fri Dec 11 09:04:03 2026
+Results reported at Fri Dec 11 09:04:03 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J "metag.paper"
+#BSUB -q 38
+#BSUB -n 32
+#BSUB -R "span[hosts=1] rusage[mem=160GB/host]"
+#BSUB -o /work/sph-huangj/analysis/metag/paper/logs/run2/paper.out
+#BSUB -e /work/sph-huangj/analysis/metag/paper/logs/run2/paper.err
+
+set -euo pipefail
+export submit="${submit:-hpc}" WORKFLOW_WORKER=1
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 BLIS_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+cd -- /work/sph-huangj/scripts/metag
+exec /work/sph-huangj/software/venvs/metag-20261115/bin/python -B /work/sph-huangj/scripts/metag/f/rank_paper.py --worker /work/sph-huangj/analysis/metag/paper/jobs/run2/request.json
+
+------------------------------------------------------------
+
+TERM_OWNER: job killed by owner.
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   2750.00 sec.
+    Max Memory :                                 1712 MB
+    Average Memory :                             1581.87 MB
+    Total Requested Memory :                     163840.00 MB
+    Delta Memory :                               162128.00 MB
+    Max Swap :                                   386 MB
+    Max Processes :                              4
+    Max Threads :                                14
+    Run time :                                   220955 sec.
+    Turnaround time :                            221005 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/metag/paper/logs/run2/paper.err> for stderr output of this job.
+

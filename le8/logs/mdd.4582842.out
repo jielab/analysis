@@ -1,0 +1,47 @@
+proxy_seek mdd (105725, 364) nested family folds 5 3
+Landmarks mdd outside_auto_CVD {}
+{'Y': 'mdd', 'kind': 'incident', 'role': 'specificity', 'n': 285756, 'horizon': 10.0, 'pgs_format': 'csx', 'provenance': 'unknown', 'pgs_overlap_unresolved': True, 'status': 'risk_complete', 'tail': 'complete', 'biom': 'ok', 'interaction_tests': 'screened', 'met': 'ok_without_YSP', 'flux_status': 'outside_auto_CVD', 'number_models': 4}
+Saved /work/sph-huangj/analysis/le8/main/mdd
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b04u23a>
+Subject: Job 4582842: <le8.mdd> in cluster <qmhpc> Done
+
+Job <le8.mdd> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Fri Jan  1 20:22:05 2027
+Job was executed on host(s) <24*b04u23a>, in queue <38>, as user <sph-huangj> in cluster <qmhpc> at Fri Jan  1 20:22:08 2027
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/le8> was used as the working directory.
+Started at Fri Jan  1 20:22:08 2027
+Terminated at Fri Jan  1 20:28:22 2027
+Results reported at Fri Jan  1 20:28:22 2027
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+bash /work/sph-huangj/scripts/le8/le8.sh run --_worker mdd
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   1616.59 sec.
+    Max Memory :                                 8141 MB
+    Average Memory :                             1906.44 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                64
+    Run time :                                   372 sec.
+    Turnaround time :                            377 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/le8/logs/mdd.4582842.err> for stderr output of this job.
+

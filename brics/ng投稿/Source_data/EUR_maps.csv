@@ -1,0 +1,13 @@
+﻿trait,partition,replicate,consensus,value,difference,low,high
+height,Contiguous,mean_of_map_losses,0.702,0.703,0.0,0.0,0.001
+height,Dispersed,mean_of_map_losses,0.702,0.701,-0.001,-0.001,-0.001
+height,Three-map average,ensemble,0.702,0.704,0.002,0.002,0.002
+height,Four-map average,ensemble,0.702,0.704,0.002,0.002,0.002
+ldl,Contiguous,mean_of_map_losses,0.159,0.158,-0.001,-0.001,0.0
+ldl,Dispersed,mean_of_map_losses,0.159,0.163,0.005,0.004,0.006
+ldl,Three-map average,ensemble,0.159,0.159,0.001,0.0,0.001
+ldl,Four-map average,ensemble,0.159,0.16,0.001,0.001,0.002
+t2dm,Contiguous,mean_of_map_aucs,0.816,0.816,0.0,-0.001,0.001
+t2dm,Dispersed,mean_of_map_aucs,0.816,0.814,-0.001,-0.003,0.0
+t2dm,Three-map average,ensemble,0.816,0.818,0.002,0.001,0.003
+t2dm,Four-map average,ensemble,0.816,0.818,0.002,0.001,0.003

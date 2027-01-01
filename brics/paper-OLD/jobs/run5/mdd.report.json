@@ -1,0 +1,24 @@
+{
+  "trait": "mdd",
+  "status": "complete",
+  "discovery_panels": "EUR",
+  "disco_status": "not applicable",
+  "disco_reason": "",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/mdd/performance.tsv",
+      "size": 33222,
+      "mtime_ns": 1798484912244135000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/mdd/contrasts.tsv",
+      "size": 22854,
+      "mtime_ns": 1798484912247825000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/mdd/index.tsv",
+      "size": 253,
+      "mtime_ns": 1798484912252623768
+    }
+  ]
+}

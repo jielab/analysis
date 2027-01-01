@@ -1,0 +1,3 @@
+model	split	horizon_years	endpoints	recorded_auroc	recorded_auroc_endpoints	recorded_ap	recorded_ap_endpoints	ipcw_auroc	ipcw_auroc_endpoints	ipcw_brier	ipcw_brier_endpoints	harrell_c_index	harrell_c_index_endpoints
+flux	test	5.0	1541	0.8325634563737313	1305	0.03436384747405753	1305	0.8556948392668552	1305	0.010217483843115409	1321	0.8324107134533031	1314
+flux	test	10.0	1541	0.8126355196145509	1310	0.03646525466029369	1310	0.878079376991035	1310		0	0.8324107134533031	1314

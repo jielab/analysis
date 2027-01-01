@@ -1,0 +1,10 @@
+A/B/C/D correspond to reference Figures 1C/1D/1E/2A.
+All numeric annotations come from existing primary metabolite result files.
+A: actual LASSO parameters; B: selected coefficients, not causal importance.
+C: M2 signature Cox models, without additional DOSE adjustment.
+D: M2 Cox product mediation; b adjusts for DOSE; c' is direct, c is total.
+M2: age, sex, ethnicity, education, TDI, energy, smoking, physical activity, BMI,
+family history of stroke, hypertension and type 2 diabetes; no separate alcohol adjustment.
+PH_P is NA in source outputs; proportional hazards remains unverified.
+The alpha optimum is at the tested lower boundary; OOF screening was not nested.
+Reference: https://link.springer.com/article/10.1186/s12937-026-01352-4

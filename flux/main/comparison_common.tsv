@@ -1,0 +1,41 @@
+horizon_years	metric	model	common_endpoints	mean
+5.0	recorded_auroc	flux	1305	0.8325634563737313
+5.0	recorded_auroc	histgb	1305	0.7730572920653593
+5.0	recorded_auroc	lightgbm	1305	0.7737556839462182
+5.0	recorded_auroc	logistic	1305	0.5744155211126382
+5.0	recorded_ap	flux	1305	0.03436384747405749
+5.0	recorded_ap	histgb	1305	0.02800164880211986
+5.0	recorded_ap	lightgbm	1305	0.028139463066052774
+5.0	recorded_ap	logistic	1305	0.02166651813354254
+5.0	ipcw_auroc	flux	1305	0.8556948392668552
+5.0	ipcw_auroc	histgb	1305	0.7978325298117525
+5.0	ipcw_auroc	lightgbm	1305	0.7983896480539551
+5.0	ipcw_auroc	logistic	1305	0.5762022080899517
+5.0	ipcw_brier	flux	1321	0.010217483843115365
+5.0	ipcw_brier	histgb	1321	0.0035714426284220095
+5.0	ipcw_brier	lightgbm	1321	0.0035711654714231725
+5.0	ipcw_brier	logistic	1321	0.003734091669893026
+5.0	harrell_c_index	flux	1314	0.8324107134533031
+5.0	harrell_c_index	histgb	1314	0.7755298421179653
+5.0	harrell_c_index	lightgbm	1314	0.7765603292692437
+5.0	harrell_c_index	logistic	1314	0.5727718163125525
+10.0	recorded_auroc	flux	1310	0.8126355196145509
+10.0	recorded_auroc	histgb	1310	0.756860057969827
+10.0	recorded_auroc	lightgbm	1310	0.757968421540155
+10.0	recorded_auroc	logistic	1310	0.5702724390757291
+10.0	recorded_ap	flux	1310	0.03646525466029364
+10.0	recorded_ap	histgb	1310	0.03069074612242037
+10.0	recorded_ap	lightgbm	1310	0.030749456378121296
+10.0	recorded_ap	logistic	1310	0.023470954393264114
+10.0	ipcw_auroc	flux	1310	0.878079376991035
+10.0	ipcw_auroc	histgb	1310	0.8162240733000516
+10.0	ipcw_auroc	lightgbm	1310	0.8171385638538694
+10.0	ipcw_auroc	logistic	1310	0.5963027719337328
+10.0	ipcw_brier	flux	0	
+10.0	ipcw_brier	histgb	0	
+10.0	ipcw_brier	lightgbm	0	
+10.0	ipcw_brier	logistic	0	
+10.0	harrell_c_index	flux	1314	0.8324107134533031
+10.0	harrell_c_index	histgb	1314	0.7755298421179653
+10.0	harrell_c_index	lightgbm	1314	0.7765603292692437
+10.0	harrell_c_index	logistic	1314	0.5727718163125525

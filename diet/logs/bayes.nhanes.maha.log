@@ -1,0 +1,42 @@
+2026-12-03T03:38:48+00:00
+/work/sph-huangj/scripts/0f/0os.r.sh /work/sph-huangj/scripts/diet/maha/run.R nhanes bayes
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# Figure 4: NHANES mortality validation and precision checks
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# A tibble: 5 x 33
+  Source  Outcome Diet  N_total N_event     beta     se    HR LCI95 UCI95      P
+  <chr>   <chr>   <chr>   <dbl>   <dbl>    <dbl>  <dbl> <dbl> <dbl> <dbl>  <dbl>
+1 NHANES~ All-ca~ MAHA    27478    2900 -0.0231  0.0292 0.977 0.923 1.03  0.429 
+2 NHANES~ All-ca~ MAHA~   27478    2900 -0.0659  0.0282 0.936 0.886 0.989 0.0194
+3 NHANES~ All-ca~ MAHA~   27478    2900 -0.00961 0.0334 0.990 0.928 1.06  0.774 
+4 NHANES~ All-ca~ MAHA~   27478    2900 -0.0280  0.0286 0.972 0.919 1.03  0.329 
+5 NHANES~ All-ca~ MAHA~   27478    2900 -0.0193  0.0290 0.981 0.927 1.04  0.506 
+# i 22 more variables: margin_hr <dbl>, CI90_low_HR <dbl>, CI90_high_HR <dbl>,
+#   TOST_p <dbl>, equivalent <lgl>, Equivalence_5pct <chr>, MDE_logHR <dbl>,
+#   MDE_HR_lower <dbl>, MDE_HR_upper <dbl>, powered_for_margin <lgl>,
+#   prior_95_hr <dbl>, BF01 <dbl>, BF10 <dbl>, BF_interpretation <chr>,
+#   Dataset <chr>, HR_95CI <chr>, HR_90CI <chr>, TOST_P_label <chr>,
+#   BF01_label <chr>, MDE80_HR_label <chr>, Powered_5pct <chr>,
+#   BF_summary <chr>
+# A tibble: 3 x 18
+  Outcome             Comparison   N_total N_event HR_maha_mutual HR_trad_mutual
+  <chr>               <chr>          <int>   <int>          <dbl>          <dbl>
+1 All-cause mortality MAHA vs DASH   27478    2900           1.05          0.897
+2 All-cause mortality MAHA vs MIND   27478    2900           1.03          0.895
+3 All-cause mortality MAHA vs MEDI   27478    2900           1.04          0.864
+# i 12 more variables: P_maha_given_trad <dbl>, P_trad_given_maha <dbl>,
+#   logHR_difference_maha_minus_trad <dbl>, HR_ratio_maha_vs_trad <dbl>,
+#   SE_difference <dbl>, P_equal_coefficients <dbl>, Dataset <chr>,
+#   Comp2 <fct>, LCI_ratio <dbl>, UCI_ratio <dbl>, Ratio_95CI <chr>,
+#   P_equal_label <chr>
+Warning messages:
+1: Removed 1 row containing missing values or values outside the scale range
+(`geom_segment()`). 
+2: Removed 1 row containing missing values or values outside the scale range
+(`geom_segment()`). 
+3: Removed 1 row containing missing values or values outside the scale range
+(`geom_point()`). 
+4: Removed 1 row containing missing values or values outside the scale range
+(`geom_segment()`). 
+MAHA nhanes bayes complete

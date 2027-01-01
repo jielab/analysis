@@ -1,0 +1,14 @@
+design,group,weight,early,middle,recent,pc1,pc2,distance_to_modern
+primary,C|capture_label,0.263255240444,427,638,1922,NA,NA,NA
+primary,C|shotgun_label,0.0782983970407,127,145,696,NA,NA,NA
+primary,E|capture_label,0.209001233046,339,619,376,NA,NA,NA
+primary,E|shotgun_label,0.0388409371147,109,169,63,NA,NA,NA
+primary,N|capture_label,0.0351418002466,57,491,355,NA,NA,NA
+primary,N|shotgun_label,0.078914919852,128,137,498,NA,NA,NA
+primary,SE|capture_label,0.135635018496,220,715,1914,NA,NA,NA
+primary,SE|shotgun_label,0.037607891492,61,114,110,NA,NA,NA
+primary,SW|capture_label,0.096794081381,157,1875,954,NA,NA,NA
+primary,SW|shotgun_label,0.0265104808878,43,97,141,NA,NA,NA
+primary,PC_centroid_early,NA,NA,NA,NA,0.0319223520642,-0.0291854494236,0.05418157583
+primary,PC_centroid_middle,NA,NA,NA,NA,-0.0138163029295,0.0192303989945,0.0128186572882
+primary,PC_centroid_recent,NA,NA,NA,NA,-0.0088766416932,0.0198204001633,0.011737963357

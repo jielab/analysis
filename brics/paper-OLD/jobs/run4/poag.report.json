@@ -1,0 +1,24 @@
+{
+  "trait": "poag",
+  "status": "complete",
+  "discovery_panels": "EUR,AFR,EAS",
+  "disco_status": "unavailable",
+  "disco_reason": "Fewer than two usable fine-tuning cohorts; inspect anchor_table()",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/poag/performance.tsv",
+      "size": 18661,
+      "mtime_ns": 1798471746567452000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/poag/contrasts.tsv",
+      "size": 9729,
+      "mtime_ns": 1798471746570199000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/poag/index.tsv",
+      "size": 107,
+      "mtime_ns": 1798471746572973925
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+trait	status	reason	discovery_panels	disco_status	disco_reason
+asthma	complete		EUR,AFR,EAS,SAS,AMR	complete	
+bip	complete		EUR,AFR,EAS	unavailable	Fewer than two usable fine-tuning cohorts; inspect anchor_table()
+ca_breast	complete		EUR,AFR,EAS	complete	
+cd	complete		EUR,EAS	unavailable	Fewer than two usable fine-tuning cohorts; inspect anchor_table()
+cvd_afib	complete		EUR,EAS	complete	
+cvd_cad	complete		EUR,AFR,HIS	complete	
+ldl	complete		EUR,AFR,EAS,SAS,HIS	complete	
+stroke_i	complete		EUR,AFR,EAS,SAS,HIS	unavailable	Fewer than two usable fine-tuning cohorts; inspect anchor_table()
+t2dm	complete		EUR,AFR,EAS,SAS,HIS	complete	
+poag	complete		EUR,AFR,EAS	unavailable	Fewer than two usable fine-tuning cohorts; inspect anchor_table()
+ad	complete		EUR	not applicable	
+ca_prostate	complete		EUR,AFR,EAS,AMR	unavailable	Fewer than two usable fine-tuning cohorts; inspect anchor_table()
+dementia	complete		EUR	not applicable	
+edu	complete		EUR	not applicable	
+gout	complete		EUR,EAS	unavailable	Fewer than two usable fine-tuning cohorts; inspect anchor_table()
+mdd	complete		EUR	not applicable	
+ra	complete		EUR,EAS	complete	
+uc	complete		EUR,EAS	complete	
+height	complete		EUR,AFR,EAS,SAS,HIS	complete	

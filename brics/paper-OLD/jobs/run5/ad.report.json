@@ -1,0 +1,24 @@
+{
+  "trait": "ad",
+  "status": "complete",
+  "discovery_panels": "EUR",
+  "disco_status": "not applicable",
+  "disco_reason": "",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/ad/performance.tsv",
+      "size": 26992,
+      "mtime_ns": 1798477164605898000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/ad/contrasts.tsv",
+      "size": 18786,
+      "mtime_ns": 1798477164609381000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/ad/index.tsv",
+      "size": 253,
+      "mtime_ns": 1798477164664216673
+    }
+  ]
+}

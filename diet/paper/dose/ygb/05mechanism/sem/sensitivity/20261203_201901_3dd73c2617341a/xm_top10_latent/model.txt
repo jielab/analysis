@@ -1,0 +1,10 @@
+Metabolites =~ Met004 + Met005 + Met014 + Met017 + Met027 + Met028 + Met029 + Met030 + Met031 + Met036
+Inflammation =~ Inf001 + Inf002 + Inf003 + Inf004 + Inf005 + Inf006 + Inf007
+Metabolites ~ a*DOSE + Cov001 + Cov002 + Cov003 + Cov004 + Cov005 + Cov006 + Cov007 + Cov008 + Cov009 + Cov010 + Cov011 + Cov012 + Cov013 + Cov014 + Cov015 + Cov016 + Cov017 + Cov018 + Cov019 + Cov020 + Cov021 + Cov022
+Inflammation ~ d*Metabolites + e*DOSE + Cov001 + Cov002 + Cov003 + Cov004 + Cov005 + Cov006 + Cov007 + Cov008 + Cov009 + Cov010 + Cov011 + Cov012 + Cov013 + Cov014 + Cov015 + Cov016 + Cov017 + Cov018 + Cov019 + Cov020 + Cov021 + Cov022
+IS ~ cprime*DOSE + b_met*Metabolites + b_inf*Inflammation + Cov001 + Cov002 + Cov003 + Cov004 + Cov005 + Cov006 + Cov007 + Cov008 + Cov009 + Cov010 + Cov011 + Cov012 + Cov013 + Cov014 + Cov015 + Cov016 + Cov017 + Cov018 + Cov019 + Cov020 + Cov021 + Cov022
+ind_met := a*b_met
+ind_inf := e*b_inf
+ind_serial := a*d*b_inf
+total_indirect := a*b_met + e*b_inf + a*d*b_inf
+total_effect := cprime + a*b_met + e*b_inf + a*d*b_inf

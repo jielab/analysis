@@ -1,0 +1,248 @@
+<meta charset="utf-8"><h1>HealthFlux held-out YGB evaluation</h1><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>split</th>
+      <th>prepared</th>
+      <th>usable_for_world</th>
+      <th>exactly_two_clinical_days</th>
+      <th>at_least_three_clinical_days</th>
+      <th>eligible_landmarks</th>
+      <th>excluded</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>test</td>
+      <td>74968</td>
+      <td>74963</td>
+      <td>8009</td>
+      <td>50449</td>
+      <td>58458</td>
+      <td>16510</td>
+    </tr>
+    <tr>
+      <td>train</td>
+      <td>351777</td>
+      <td>351749</td>
+      <td>38069</td>
+      <td>236433</td>
+      <td>274502</td>
+      <td>77275</td>
+    </tr>
+    <tr>
+      <td>validation</td>
+      <td>75191</td>
+      <td>75182</td>
+      <td>8292</td>
+      <td>50399</td>
+      <td>58691</td>
+      <td>16500</td>
+    </tr>
+  </tbody>
+</table><p>16,471,088 events, 1541 candidate endpoints, 1305 evaluable five-year endpoints.</p><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>horizon_years</th>
+      <th>metric</th>
+      <th>model</th>
+      <th>common_endpoints</th>
+      <th>mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>5.0000</td>
+      <td>recorded_auroc</td>
+      <td>flux</td>
+      <td>1305</td>
+      <td>0.8326</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>recorded_auroc</td>
+      <td>histgb</td>
+      <td>1305</td>
+      <td>0.7731</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>recorded_auroc</td>
+      <td>lightgbm</td>
+      <td>1305</td>
+      <td>0.7738</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>recorded_auroc</td>
+      <td>logistic</td>
+      <td>1305</td>
+      <td>0.5744</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>recorded_ap</td>
+      <td>flux</td>
+      <td>1305</td>
+      <td>0.0344</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>recorded_ap</td>
+      <td>histgb</td>
+      <td>1305</td>
+      <td>0.0280</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>recorded_ap</td>
+      <td>lightgbm</td>
+      <td>1305</td>
+      <td>0.0281</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>recorded_ap</td>
+      <td>logistic</td>
+      <td>1305</td>
+      <td>0.0217</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>ipcw_auroc</td>
+      <td>flux</td>
+      <td>1305</td>
+      <td>0.8557</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>ipcw_auroc</td>
+      <td>histgb</td>
+      <td>1305</td>
+      <td>0.7978</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>ipcw_auroc</td>
+      <td>lightgbm</td>
+      <td>1305</td>
+      <td>0.7984</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>ipcw_auroc</td>
+      <td>logistic</td>
+      <td>1305</td>
+      <td>0.5762</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>ipcw_brier</td>
+      <td>flux</td>
+      <td>1321</td>
+      <td>0.0102</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>ipcw_brier</td>
+      <td>histgb</td>
+      <td>1321</td>
+      <td>0.0036</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>ipcw_brier</td>
+      <td>lightgbm</td>
+      <td>1321</td>
+      <td>0.0036</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>ipcw_brier</td>
+      <td>logistic</td>
+      <td>1321</td>
+      <td>0.0037</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>harrell_c_index</td>
+      <td>flux</td>
+      <td>1314</td>
+      <td>0.8324</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>harrell_c_index</td>
+      <td>histgb</td>
+      <td>1314</td>
+      <td>0.7755</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>harrell_c_index</td>
+      <td>lightgbm</td>
+      <td>1314</td>
+      <td>0.7766</td>
+    </tr>
+    <tr>
+      <td>5.0000</td>
+      <td>harrell_c_index</td>
+      <td>logistic</td>
+      <td>1314</td>
+      <td>0.5728</td>
+    </tr>
+  </tbody>
+</table><p><a href="../paper/main/index.html">Publication figures and tables</a></p><pre>{
+  &quot;synthetic&quot;: false,
+  &quot;panel&quot;: &quot;training vocabulary&quot;,
+  &quot;events&quot;: 16471088,
+  &quot;features&quot;: 5389,
+  &quot;context&quot;: 41,
+  &quot;endpoints&quot;: 1541,
+  &quot;event_source&quot;: &quot;hospital_episode_records&quot;,
+  &quot;features_by_modality&quot;: {
+    &quot;bbc&quot;: 62,
+    &quot;clinical&quot;: 11,
+    &quot;img&quot;: 2143,
+    &quot;met&quot;: 251,
+    &quot;prot&quot;: 2922
+  },
+  &quot;admin_end&quot;: &quot;2023-04-01&quot;,
+  &quot;landmark&quot;: &quot;midpoint&quot;,
+  &quot;minimum_clinical_days&quot;: 2,
+  &quot;warnings&quot;: [
+    &quot;bbc: restricted raw fields to 69 standalone YGB IDs from /work/sph-huangj/phe/ygb/common/bbc.lst; 2 metadata/derived-expression rows ignored&quot;,
+    &quot;Undated protein rows explicitly assigned to baseline collection date by data.prot_date=baseline&quot;,
+    &quot;met: restricted raw fields to 251 standalone YGB IDs from /work/sph-huangj/phe/ygb/common/met.lst; 65 metadata/derived-expression rows ignored&quot;
+  ],
+  &quot;metrics&quot;: [
+    &quot;flux.metrics.tsv&quot;,
+    &quot;histgb.metrics.tsv&quot;,
+    &quot;lightgbm.metrics.tsv&quot;,
+    &quot;logistic.metrics.tsv&quot;,
+    &quot;rollout.10y.metrics.tsv&quot;,
+    &quot;rollout.11y.metrics.tsv&quot;,
+    &quot;rollout.12y.metrics.tsv&quot;,
+    &quot;rollout.13y.metrics.tsv&quot;,
+    &quot;rollout.14y.metrics.tsv&quot;,
+    &quot;rollout.15y.metrics.tsv&quot;,
+    &quot;rollout.16y.metrics.tsv&quot;,
+    &quot;rollout.17y.metrics.tsv&quot;,
+    &quot;rollout.18y.metrics.tsv&quot;,
+    &quot;rollout.19y.metrics.tsv&quot;,
+    &quot;rollout.1y.metrics.tsv&quot;,
+    &quot;rollout.20y.metrics.tsv&quot;,
+    &quot;rollout.2y.metrics.tsv&quot;,
+    &quot;rollout.3y.metrics.tsv&quot;,
+    &quot;rollout.4y.metrics.tsv&quot;,
+    &quot;rollout.5y.metrics.tsv&quot;,
+    &quot;rollout.6y.metrics.tsv&quot;,
+    &quot;rollout.7y.metrics.tsv&quot;,
+    &quot;rollout.8y.metrics.tsv&quot;,
+    &quot;rollout.9y.metrics.tsv&quot;
+  ],
+  &quot;risk_key&quot;: &quot;de646d7de71b5034e4296031d81f0c805e67f47dda0906809e92c8c02334060e&quot;,
+  &quot;readout_sha256&quot;: &quot;7f59f7e1bd4a222e6512fc4954611509d96fcf56124a1c1f2330c047c69c0383&quot;,
+  &quot;blackout&quot;: true,
+  &quot;rollout&quot;: true,
+  &quot;missing_baselines&quot;: []
+}</pre>

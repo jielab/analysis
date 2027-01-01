@@ -1,0 +1,12 @@
+Metric	Current estimate or count	Source	Source sheet
+YGB significant phecodes, MAHA	287	paper/maha/Fig1.ygb.phewas.out.xlsx	plotted_tests
+YGB significant phecodes, DASH	416	paper/maha/Fig1.ygb.phewas.out.xlsx	plotted_tests
+YGB jointly tested phecodes	1572	paper/maha/Fig1.ygb.phewas.out.xlsx	plotted_tests
+YGB participants	128562.0	main/maha/ygb/Fig2.prospective.out.xlsx	Fig2_main_assoc
+YGB mortality events	7974.0	main/maha/ygb/Fig2.prospective.out.xlsx	Fig2_main_assoc
+NHANES participants	27478.0	paper/maha/Fig3.nhanes.mortality.out.xlsx	associations
+NHANES mortality events	2900.0	paper/maha/Fig3.nhanes.mortality.out.xlsx	associations
+CHNS fixed wave participants	7387.0	paper/maha/Fig4.chns.mortality.out.xlsx	primary_results
+CHNS fixed wave mortality events	219.0	paper/maha/Fig4.chns.mortality.out.xlsx	primary_results
+CHNS high-event participants	8981.0	paper/maha/Fig4.chns.mortality.out.xlsx	high_event_results
+CHNS high-event mortality events	781.0	paper/maha/Fig4.chns.mortality.out.xlsx	high_event_results

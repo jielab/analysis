@@ -1,0 +1,24 @@
+{
+  "trait": "height",
+  "status": "complete",
+  "discovery_panels": "EUR,AFR,EAS,SAS,HIS",
+  "disco_status": "complete",
+  "disco_reason": "",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/height/performance.tsv",
+      "size": 27910,
+      "mtime_ns": 1798503718814310000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/height/contrasts.tsv",
+      "size": 16542,
+      "mtime_ns": 1798503718816627000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/height/index.tsv",
+      "size": 107,
+      "mtime_ns": 1798503718819058630
+    }
+  ]
+}

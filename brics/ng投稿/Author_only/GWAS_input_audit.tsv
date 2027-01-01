@@ -1,0 +1,23 @@
+trait	discovery_label	QC_lookup	File	GRCh	SNP_total	N_autosome_min	N_autosome_max	study_accession	release	n_used_in_posterior	target_overlap
+uc	EUR	uc.EUR	uc.EUR.gz	38	9238065	45975.0	45975.0				unverified
+uc	EAS	uc.EAS	uc.EAS.gz	38	13487188	22318.0	22318.0				unverified
+cd	EUR	cd.EUR	cd.EUR.gz	38	9220838	40266.0	40266.0				unverified
+cd	EAS	cd.EAS	cd.EAS.gz	38	13490552	22828.0	22828.0				unverified
+asthma	EUR	asthma.EUR	asthma.EUR.gz	38	27860126	26133.0	1376071.0				unverified
+asthma	AFR	asthma.AFR	asthma.AFR.gz	38	20271706	2444.0	32658.0				unverified
+asthma	EAS	asthma.EAS	asthma.EAS.gz	38	12219130	4989.0	341204.0				unverified
+asthma	SAS	asthma.SAS	asthma.SAS.gz	38	8957449	9158.0	31106.0				unverified
+asthma	AMR	asthma.AMR	asthma.AMR.gz	38	11421559	3236.0	18173.0				unverified
+ra	EUR	ra.EUR	ra.EUR.gz	38	11939883	97173.0	97173.0				unverified
+ra	EAS	ra.EAS	ra.EAS.gz	38	10919928	173633.0	173633.0				unverified
+ldl	EUR	ldl.EUR	ldl.EUR.gz	38	42904835	596.0	1231289.0				unverified
+ldl	AFR	ldl.AFR	ldl.AFR.gz	38	30295381	1344.0	94624.0				unverified
+ldl	EAS	ldl.EAS	ldl.EAS.gz	38	13822426	933.0	82587.0				unverified
+ldl	SAS	ldl.SAS	ldl.SAS.gz	38	15220831	1298.0	40473.0				unverified
+ldl	HIS	ldl.HIS	ldl.HIS.gz	38	23951349	386.0	46040.0				unverified
+height	EUR	height.EUR	height.EUR.gz	38	1371982	344.0	1177601.0				unverified
+height	AFR	height.AFR	height.AFR.gz	38	1372673	570.0	168193.0				unverified
+height	EAS	height.EAS	height.EAS.gz	38	1299276	150.0	361369.0				unverified
+height	SAS	height.SAS	height.SAS.gz	38	1279789	482.0	49032.0				unverified
+height	HIS	height.HIS	height.HIS.gz	38	1371497	336.0	58709.0				unverified
+edu	EUR	edu	edu.gz	38	10980678	765283.0	765283.0				unverified

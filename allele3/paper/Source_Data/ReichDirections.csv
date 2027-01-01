@@ -1,0 +1,7 @@
+rsid,scope,older_BP,newer_BP,n_old,n_new,older_pct,newer_pct,article_approx_old_pct,article_approx_new_pct,observed_change_pp,article_approx_change_pp,direction,effect_difference_pp,equivalence_test
+rs3891176,ancient_only,4000,500,1271,2460,0.668764752164,15.8333333333,0,20,15.1645685812,20,concordant,-4.83543141883,not_performed
+rs3891176,modern_proxy,4000,0,1271,503,0.668764752164,20.1789264414,0,20,19.5101616892,20,concordant,-0.489838310812,not_performed
+rs8176746,ancient_only,6000,500,609,2460,0,7.13414634146,0,10,7.13414634146,10,concordant,-2.86585365854,not_performed
+rs8176746,modern_proxy,6000,0,609,503,0,8.44930417495,0,10,8.44930417495,10,concordant,-1.55069582505,not_performed
+rs11803731,ancient_only,7000,500,565,2460,45.1327433628,23.0284552846,50,20,-22.1042880783,-30,concordant,7.89571192172,not_performed
+rs11803731,modern_proxy,7000,0,565,503,45.1327433628,22.7634194831,50,20,-22.3693238797,-30,concordant,7.63067612027,not_performed

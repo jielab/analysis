@@ -1,0 +1,24 @@
+{
+  "trait": "edu",
+  "status": "complete",
+  "discovery_panels": "EUR",
+  "disco_status": "not applicable",
+  "disco_reason": "",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/edu/performance.tsv",
+      "size": 24428,
+      "mtime_ns": 1798479769986655000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/edu/contrasts.tsv",
+      "size": 15662,
+      "mtime_ns": 1798479769988974000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/edu/index.tsv",
+      "size": 253,
+      "mtime_ns": 1798479769992478156
+    }
+  ]
+}

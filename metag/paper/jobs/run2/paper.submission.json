@@ -1,0 +1,24 @@
+{
+  "attempts": [
+    {
+      "argv": [
+        "bsub",
+        "-J",
+        "metag.paper"
+      ],
+      "command_path": "/work/sph-huangj/analysis/metag/paper/jobs/run2/paper.cmd",
+      "command_sha256": "475b5283c3bc18f9fcc76b6d1e6a2448845f1a379ffe2ba26bf0942c2a6d43b4",
+      "dependency": null,
+      "finished_at": "2026-12-08T11:40:38.548123+00:00",
+      "job_id": 4486674,
+      "receipt_path": "/work/sph-huangj/analysis/metag/paper/jobs/run2/paper.submission.json",
+      "returncode": 0,
+      "schema": 1,
+      "status": "submitted",
+      "stderr": "",
+      "stdout": "Job <4486674> is submitted to queue <38>.\n",
+      "submitted_at": "2026-12-08T11:40:38.486218+00:00",
+      "timeout_seconds": 30.0
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "trait": "cvd_cad",
+  "status": "complete",
+  "discovery_panels": "EUR,AFR,HIS",
+  "disco_status": "complete",
+  "disco_reason": "",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/cvd_cad/performance.tsv",
+      "size": 37145,
+      "mtime_ns": 1798465835145087000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/cvd_cad/contrasts.tsv",
+      "size": 23608,
+      "mtime_ns": 1798465835148080000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/cvd_cad/index.tsv",
+      "size": 107,
+      "mtime_ns": 1798465835151653823
+    }
+  ]
+}

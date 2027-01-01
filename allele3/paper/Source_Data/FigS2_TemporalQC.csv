@@ -1,0 +1,3 @@
+design,status,n_strata,regions,max_abs_pairwise_PC_SMD,largest_weight,optimizer_ok,n_oldest,n_early,n_middle,n_recent,ess_oldest,ess_early,ess_middle,ess_recent
+PC_10k,balance_failed,4,3,1.34691152237,0.367385091997,True,24,518,1135,98,8.11316959518,20.6133188844,20.1642310895,4.50321039357
+PC_8k,balance_failed,10,5,0.162187442327,0.263255240444,True,NA,1668,5000,1776,NA,8.54468146748,802.441680595,8.72397161791

@@ -1,0 +1,24 @@
+{
+  "trait": "cd",
+  "status": "complete",
+  "discovery_panels": "EUR,EAS",
+  "disco_status": "unavailable",
+  "disco_reason": "Fewer than two usable fine-tuning cohorts; inspect anchor_table()",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/cd/performance.tsv",
+      "size": 19416,
+      "mtime_ns": 1798465668492677000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/cd/contrasts.tsv",
+      "size": 9249,
+      "mtime_ns": 1798465668495323000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/cd/index.tsv",
+      "size": 107,
+      "mtime_ns": 1798465668497751924
+    }
+  ]
+}

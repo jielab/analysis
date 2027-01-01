@@ -1,0 +1,190 @@
+{
+  "project": "le8",
+  "unit": "uc",
+  "options": {
+    "command": "run",
+    "Y": [
+      "ad",
+      "asthma",
+      "bip",
+      "ca_breast",
+      "ca_prostate",
+      "cd",
+      "cvd_afib",
+      "cvd_cad",
+      "dementia",
+      "edu",
+      "gout",
+      "height",
+      "mdd",
+      "poag",
+      "ra",
+      "stroke_i",
+      "t2dm",
+      "uc"
+    ],
+    "analysis_root": "/work/sph-huangj/analysis/le8",
+    "submit": "auto",
+    "queue": "38",
+    "cores": 24,
+    "plan_only": false,
+    "_worker": "uc",
+    "tables_only": false,
+    "history": "linked",
+    "death": "competing",
+    "lag": 0.0,
+    "check_only": false,
+    "cojo_root": "/work/sph-huangj/data/gwas/prot/common",
+    "protein_scores": null,
+    "protein_source": "off",
+    "pathways": "/work/sph-huangj/scripts/le8/ref/ReactomePathways.gmt.gz",
+    "data": "/work/sph-huangj/phe/ygb",
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "screen": 120,
+    "max_markers": 20,
+    "seek": "on",
+    "groups": null,
+    "genes": [
+      "ad",
+      "asthma",
+      "bip",
+      "ca_breast",
+      "ca_prostate",
+      "cd",
+      "cvd_afib",
+      "cvd_cad",
+      "dementia",
+      "edu",
+      "gout",
+      "height",
+      "mdd",
+      "poag",
+      "ra",
+      "stroke_i",
+      "t2dm",
+      "uc"
+    ],
+    "pgs_format": "csx",
+    "pgs_dir": "/work/sph-huangj/data/gwas/main/common",
+    "pgs_provenance": "unknown",
+    "scores": "rebuild",
+    "cutoff": null,
+    "all_ancestries": false,
+    "horizon": 10.0,
+    "explain": "always",
+    "biom": [
+      "met"
+    ],
+    "seed": 2026,
+    "bootstrap": 500,
+    "iterations": 150,
+    "trees": 80,
+    "budget": 50,
+    "modules": 6,
+    "pgs_panel": "auto",
+    "flux": "auto",
+    "flux_root": "/work/sph-huangj/analysis/flux/main/data",
+    "depth": "extended",
+    "null_draws": null,
+    "pair_repeats": 25,
+    "extended": true,
+    "flux_inputs": {
+      "cohort.sqlite": [
+        8400662528,
+        1796263207309353217
+      ],
+      "meta.json": [
+        1131621,
+        1796263207452064643
+      ]
+    },
+    "assay_policy": "four_tail_seek_5",
+    "trait_spec": "inferred-v1",
+    "pgs_files": {
+      "uc.csx.pgs.gz": [
+        4897191,
+        1798621482558360480
+      ]
+    },
+    "baseline_env": {
+      "LE8_BASELINE_MED_COLUMNS": "",
+      "LE8_BASELINE_MAP": "",
+      "LE8_BASELINE_MED_FILE": ""
+    },
+    "shared_inputs": {
+      "/work/sph-huangj/phe/ygb/Rdata/all.rds": [
+        666440933,
+        1798345827854586808
+      ],
+      "/work/sph-huangj/phe/ygb/rap/raw/ygb_kinship_groups.tsv": [
+        8037658,
+        1795140208749645300
+      ],
+      "/work/sph-huangj/phe/ygb/rap/raw/ygb_rel.dat": [
+        3376318,
+        1795135680691267807
+      ],
+      "/work/sph-huangj/phe/ygb/common/icd10.lst": [
+        2053,
+        1798341832000000000
+      ],
+      "/work/sph-huangj/phe/ygb/common/fod.lst": [
+        381,
+        1798341611000000000
+      ],
+      "/work/sph-huangj/scripts/0f/pheno.R": [
+        63952,
+        1798516625517929000
+      ],
+      "/work/sph-huangj/phe/ygb/rap/vip.tab.gz": [
+        179095465,
+        1795064589770506000
+      ],
+      "/work/sph-huangj/phe/ygb/Rdata/icd10.code0.rds": [
+        29273756,
+        1798345100649890234
+      ],
+      "/work/sph-huangj/phe/ygb/Rdata/icd10.date0.rds": [
+        27175419,
+        1798345074825119186
+      ],
+      "/work/sph-huangj/phe/ygb/Rdata/fod.date0.rds": [
+        35427028,
+        1797559921714521155
+      ],
+      "/work/sph-huangj/phe/ygb/Rdata/bbc.raw.rds": [
+        59835153,
+        1795088386000000000
+      ],
+      "/work/sph-huangj/phe/ygb/Rdata/met.raw.rds": [
+        946549638,
+        1795088842000000000
+      ],
+      "/work/sph-huangj/analysis/flux/main/data/cohort.sqlite": [
+        8400662528,
+        1796263207309353217
+      ],
+      "/work/sph-huangj/analysis/flux/main/data/meta.json": [
+        1131621,
+        1796263207452064643
+      ]
+    },
+    "endpoint": {
+      "trait": "uc",
+      "type": "incident",
+      "role": "specificity",
+      "sex": "both",
+      "icd10": "K51"
+    }
+  },
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.9.1"
+  },
+  "code_sha256": "62a5311dbf5708945ebb9db047c4fc8ea995149a6e721c86af740966b5d853f4",
+  "completed_utc": "2027-01-01T12:27:31.887594+00:00"
+}

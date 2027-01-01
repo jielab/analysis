@@ -1,0 +1,24 @@
+{
+  "trait": "cvd_afib",
+  "status": "complete",
+  "discovery_panels": "EUR,EAS",
+  "disco_status": "complete",
+  "disco_reason": "",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/cvd_afib/performance.tsv",
+      "size": 35673,
+      "mtime_ns": 1798465839664474000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/cvd_afib/contrasts.tsv",
+      "size": 22766,
+      "mtime_ns": 1798465839667310000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/cvd_afib/index.tsv",
+      "size": 107,
+      "mtime_ns": 1798465839669930833
+    }
+  ]
+}

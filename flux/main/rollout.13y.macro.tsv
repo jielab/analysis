@@ -1,0 +1,2 @@
+model	split	horizon_years	endpoints	recorded_auroc	recorded_auroc_endpoints	recorded_ap	recorded_ap_endpoints	ipcw_auroc	ipcw_auroc_endpoints	ipcw_brier	ipcw_brier_endpoints	harrell_c_index	harrell_c_index_endpoints
+rollout	test	13.0	1541	0.669630895187422	1473	0.016480576714701163	1473	0.7613810363749859	1473		0	0.6910414967016938	1475

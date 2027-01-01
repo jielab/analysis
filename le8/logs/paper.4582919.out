@@ -1,0 +1,44 @@
+Saved /work/sph-huangj/analysis/le8/paper
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b04u29a>
+Subject: Job 4582919: <le8.paper> in cluster <qmhpc> Done
+
+Job <le8.paper> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Fri Jan  1 21:00:54 2027
+Job was executed on host(s) <24*b04u29a>, in queue <38>, as user <sph-huangj> in cluster <qmhpc> at Fri Jan  1 21:00:56 2027
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/le8> was used as the working directory.
+Started at Fri Jan  1 21:00:56 2027
+Terminated at Fri Jan  1 21:02:15 2027
+Results reported at Fri Jan  1 21:02:15 2027
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+bash /work/sph-huangj/scripts/le8/le8.sh paper --_worker paper
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   36.36 sec.
+    Max Memory :                                 303 MB
+    Average Memory :                             198.69 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                28
+    Run time :                                   77 sec.
+    Turnaround time :                            81 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/le8/logs/paper.4582919.err> for stderr output of this job.
+

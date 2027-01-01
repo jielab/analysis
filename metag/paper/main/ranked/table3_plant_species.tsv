@@ -1,0 +1,58 @@
+scope	dataset	taxid	name	exact_pairs	input_pairs	exact_ppm	positive_samples	nonempty_samples	detected_pct	eligible_samples
+dataset	england	4530	Oryza sativa	0	797567444	0	0	20	0	0
+dataset	england	4538	Oryza glaberrima	0	797567444	0	0	20	0	0
+dataset	england	3760	Prunus persica	0	797567444	0	0	20	0	0
+dataset	england	3691	Populus nigra	224	797567444	0.280853991327159	4	20	20	4
+dataset	england	3694	Populus trichocarpa	422	797567444	0.529108858660986	4	20	20	4
+dataset	england	38942	Quercus robur	407	797567444	0.510301671741757	5	20	25	8
+dataset	england	45834	Solanum dulcamara	155	797567444	0.194340931498703	4	20	20	4
+dataset	england	97700	Quercus lobata	24	797567444	0.030091499070767	1	20	5	8
+dataset	england	3659	Cucumis sativus	74	797567444	0.0927821221348649	2	20	10	3
+dataset	england	4081	Solanum lycopersicum	372	797567444	0.466418235596888	1	20	5	3
+dataset	england	59011	Typha angustifolia	52	797567444	0.0651982479866618	1	20	5	1
+dataset	england	172797	Solanum stenotomum	345	797567444	0.432565299142275	2	20	10	4
+dataset	england	4522	Lolium perenne	138	797567444	0.17302611965691	1	20	5	6
+dataset	england	3755	Prunus dulcis	42	797567444	0.0526601233738422	1	20	5	2
+dataset	england	51240	Juglans regia	37	797567444	0.0463910610674324	1	20	5	1
+dataset	england	74649	Rosa chinensis	13	797567444	0.0162995619966655	1	20	5	1
+dataset	england	42229	Prunus avium	5	797567444	0.00626906230640979	1	20	5	1
+dataset	england	43335	Populus alba	66	797567444	0.0827516224446092	1	20	5	1
+dataset	england	89674	Lolium rigidum	5	797567444	0.00626906230640979	1	20	5	6
+dataset	Wxiamen	4530	Oryza sativa	425	32063863	13.2547971527947	4	20	20	15
+dataset	Wxiamen	4538	Oryza glaberrima	27	32063863	0.842069466177547	1	20	5	13
+dataset	Wxiamen	3760	Prunus persica	6	32063863	0.187126548039455	1	20	5	1
+dataset	Wxiamen	3691	Populus nigra	0	32063863	0	0	20	0	1
+dataset	Wxiamen	3694	Populus trichocarpa	0	32063863	0	0	20	0	1
+dataset	Wxiamen	38942	Quercus robur	0	32063863	0	0	20	0	0
+dataset	Wxiamen	45834	Solanum dulcamara	0	32063863	0	0	20	0	0
+dataset	Wxiamen	97700	Quercus lobata	0	32063863	0	0	20	0	0
+dataset	Wxiamen	3659	Cucumis sativus	0	32063863	0	0	20	0	12
+dataset	Wxiamen	4081	Solanum lycopersicum	0	32063863	0	0	20	0	11
+dataset	Wxiamen	59011	Typha angustifolia	0	32063863	0	0	20	0	0
+dataset	Wxiamen	172797	Solanum stenotomum	0	32063863	0	0	20	0	10
+dataset	Wxiamen	4522	Lolium perenne	0	32063863	0	0	20	0	0
+dataset	Wxiamen	3755	Prunus dulcis	0	32063863	0	0	20	0	1
+dataset	Wxiamen	51240	Juglans regia	0	32063863	0	0	20	0	0
+dataset	Wxiamen	74649	Rosa chinensis	0	32063863	0	0	20	0	0
+dataset	Wxiamen	42229	Prunus avium	0	32063863	0	0	20	0	0
+dataset	Wxiamen	43335	Populus alba	0	32063863	0	0	20	0	0
+dataset	Wxiamen	89674	Lolium rigidum	0	32063863	0	0	20	0	0
+all		4530	Oryza sativa	425	829631307	0.512275749979623	4	40	10	15
+all		4538	Oryza glaberrima	27	829631307	0.032544577057529	1	40	2.5	13
+all		3760	Prunus persica	6	829631307	0.00723212823500644	1	40	2.5	1
+all		3691	Populus nigra	224	829631307	0.269999454106907	4	40	10	5
+all		3694	Populus trichocarpa	422	829631307	0.50865968586212	4	40	10	5
+all		38942	Quercus robur	407	829631307	0.490579365274604	5	40	12.5	8
+all		45834	Solanum dulcamara	155	829631307	0.186829979404333	4	40	10	4
+all		97700	Quercus lobata	24	829631307	0.0289285129400258	1	40	2.5	8
+all		3659	Cucumis sativus	74	829631307	0.0891962482317462	2	40	5	15
+all		4081	Solanum lycopersicum	372	829631307	0.4483919505704	1	40	2.5	14
+all		59011	Typha angustifolia	52	829631307	0.0626784447033892	1	40	2.5	1
+all		172797	Solanum stenotomum	345	829631307	0.415847373512871	2	40	5	14
+all		4522	Lolium perenne	138	829631307	0.166338949405148	1	40	2.5	6
+all		3755	Prunus dulcis	42	829631307	0.0506248976450451	1	40	2.5	3
+all		51240	Juglans regia	37	829631307	0.0445981241158731	1	40	2.5	1
+all		74649	Rosa chinensis	13	829631307	0.0156696111758473	1	40	2.5	1
+all		42229	Prunus avium	5	829631307	0.00602677352917204	1	40	2.5	1
+all		43335	Populus alba	66	829631307	0.0795534105850709	1	40	2.5	1
+all		89674	Lolium rigidum	5	829631307	0.00602677352917204	1	40	2.5	6

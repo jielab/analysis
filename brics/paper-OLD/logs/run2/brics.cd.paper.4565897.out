@@ -1,0 +1,55 @@
+[stage] cd/paper
+[PRSformer] cd no_completed_export | Missing /work/sph-huangj/analysis/brics/4.prsformer/main/cd/test_predictions.tsv.gz, /work/sph-huangj/analysis/brics/4.prsformer/main/cd/prsformer.predictions.tsv.gz
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u27a>
+Subject: Job 4565897: <brics.cd.paper> in cluster <qmhpc> Done
+
+Job <brics.cd.paper> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Mon Dec 28 21:42:51 2026
+Job was executed on host(s) <8*b07u27a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Mon Dec 28 21:42:53 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Mon Dec 28 21:42:53 2026
+Terminated at Mon Dec 28 21:47:50 2026
+Results reported at Mon Dec 28 21:47:50 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+echo '[stage] cd/paper'
+export WORKFLOW_CORES=8
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+export NUMEXPR_NUM_THREADS=1
+/work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/paper/jobs/run2 cd paper
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   240.29 sec.
+    Max Memory :                                 1193 MB
+    Average Memory :                             895.00 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                6
+    Run time :                                   297 sec.
+    Turnaround time :                            299 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/paper/logs/run2/brics.cd.paper.4565897.err> for stderr output of this job.
+

@@ -1,0 +1,5 @@
+start_year,end_year,history,eligible,aligned,n_test,cases,controls,status
+0.0,10.0,outside_auto_CVD,295277,295277,59919,439,59344,ok
+0.0,2.0,outside_auto_CVD,295277,295277,59919,12,59891,sparse
+2.0,5.0,outside_auto_CVD,293916,293916,59636,60,59500,ok
+5.0,10.0,outside_auto_CVD,290024,290024,58839,367,58428,ok

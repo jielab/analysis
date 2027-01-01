@@ -1,0 +1,47 @@
+proxy_seek cvd_cad (104738, 364) nested family folds 5 3
+Landmarks cvd_cad dated_history {'mode': 'hospital_episode_records', 'aligned': 281062, 'excluded_icd': 'I20|I21|I22|I23|I24|I25'}
+{'Y': 'cvd_cad', 'kind': 'incident', 'role': 'primary', 'n': 281062, 'horizon': 10.0, 'pgs_format': 'csx', 'provenance': 'unknown', 'pgs_overlap_unresolved': True, 'status': 'risk_complete', 'tail': 'complete', 'biom': 'ok', 'interaction_tests': 'screened', 'met': 'ok_without_YSP', 'flux_status': 'dated_history', 'number_models': 4}
+Saved /work/sph-huangj/analysis/le8/main/cvd_cad
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b04u39b>
+Subject: Job 4582837: <le8.cvd_cad> in cluster <qmhpc> Done
+
+Job <le8.cvd_cad> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Fri Jan  1 20:22:05 2027
+Job was executed on host(s) <24*b04u39b>, in queue <38>, as user <sph-huangj> in cluster <qmhpc> at Fri Jan  1 20:22:07 2027
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/le8> was used as the working directory.
+Started at Fri Jan  1 20:22:07 2027
+Terminated at Fri Jan  1 20:29:47 2027
+Results reported at Fri Jan  1 20:29:47 2027
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+bash /work/sph-huangj/scripts/le8/le8.sh run --_worker cvd_cad
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   2544.84 sec.
+    Max Memory :                                 8152 MB
+    Average Memory :                             1859.40 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                64
+    Run time :                                   457 sec.
+    Turnaround time :                            462 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/le8/logs/cvd_cad.4582837.err> for stderr output of this job.
+

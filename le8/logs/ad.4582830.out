@@ -1,0 +1,47 @@
+proxy_seek ad (108994, 364) nested family folds 5 3
+Landmarks ad outside_auto_CVD {}
+{'Y': 'ad', 'kind': 'incident', 'role': 'specificity', 'n': 295333, 'horizon': 10.0, 'pgs_format': 'csx', 'provenance': 'unknown', 'pgs_overlap_unresolved': True, 'status': 'risk_complete', 'tail': 'complete', 'biom': 'ok', 'interaction_tests': 'screened', 'met': 'ok_without_YSP', 'flux_status': 'outside_auto_CVD', 'number_models': 4}
+Saved /work/sph-huangj/analysis/le8/main/ad
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b04u32b>
+Subject: Job 4582830: <le8.ad> in cluster <qmhpc> Done
+
+Job <le8.ad> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Fri Jan  1 20:22:04 2027
+Job was executed on host(s) <24*b04u32b>, in queue <38>, as user <sph-huangj> in cluster <qmhpc> at Fri Jan  1 20:22:05 2027
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/le8> was used as the working directory.
+Started at Fri Jan  1 20:22:05 2027
+Terminated at Fri Jan  1 20:27:31 2027
+Results reported at Fri Jan  1 20:27:31 2027
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+bash /work/sph-huangj/scripts/le8/le8.sh run --_worker ad
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   1254.36 sec.
+    Max Memory :                                 8099 MB
+    Average Memory :                             1960.63 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                64
+    Run time :                                   324 sec.
+    Turnaround time :                            327 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/le8/logs/ad.4582830.err> for stderr output of this job.
+

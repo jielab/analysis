@@ -1,0 +1,18 @@
+{
+  "risk_key": "de646d7de71b5034e4296031d81f0c805e67f47dda0906809e92c8c02334060e",
+  "readout_sha256": "7f59f7e1bd4a222e6512fc4954611509d96fcf56124a1c1f2330c047c69c0383",
+  "config": {
+    "lags": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "support_lag": 10,
+    "min_cases": 20,
+    "min_controls": 100
+  },
+  "support_endpoints": 310,
+  "window_years": 5.0
+}

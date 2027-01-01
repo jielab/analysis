@@ -1,0 +1,14 @@
+module,status,reason
+dose,complete,NA
+codetection,complete,NA
+functional_choice_gnomad,complete,Scalar estimates only. MANE Select GTF not supplied.
+functional_choice_allofus,complete,Scalar estimates only. MANE Select GTF not supplied.
+anchor_chemistry,complete,NA
+panel_ALL,complete,NA
+threshold_ALL,complete,NA
+panel_AFR,complete,NA
+threshold_AFR,complete,NA
+joint_gt,unavailable,Joint genotype VCF/BCF not supplied
+signed,unavailable,Four-base signed profiles and feature schema have not been supplied
+matched_ALL,unavailable,Four-base signed profiles and feature schema have not been supplied
+matched_AFR,unavailable,Four-base signed profiles and feature schema have not been supplied

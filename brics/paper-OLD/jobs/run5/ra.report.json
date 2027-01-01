@@ -1,0 +1,24 @@
+{
+  "trait": "ra",
+  "status": "complete",
+  "discovery_panels": "EUR,EAS",
+  "disco_status": "complete",
+  "disco_reason": "",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/ra/performance.tsv",
+      "size": 35304,
+      "mtime_ns": 1798473796225696000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/ra/contrasts.tsv",
+      "size": 20898,
+      "mtime_ns": 1798473796228689000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/ra/index.tsv",
+      "size": 107,
+      "mtime_ns": 1798473796232274392
+    }
+  ]
+}

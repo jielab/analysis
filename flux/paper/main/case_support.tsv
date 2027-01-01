@@ -1,0 +1,17 @@
+min_test_cases	horizon_years	metric	model	common_endpoints	mean
+1	5.0	recorded_auroc	flux	1305	0.8325634563737313
+1	5.0	recorded_auroc	histgb	1305	0.7730572920653593
+1	5.0	recorded_auroc	lightgbm	1305	0.7737556839462182
+1	5.0	recorded_auroc	logistic	1305	0.5744155211126382
+1	5.0	recorded_ap	flux	1305	0.03436384747405749
+1	5.0	recorded_ap	histgb	1305	0.02800164880211986
+1	5.0	recorded_ap	lightgbm	1305	0.028139463066052774
+1	5.0	recorded_ap	logistic	1305	0.02166651813354254
+20	5.0	recorded_auroc	flux	794	0.8298077888617321
+20	5.0	recorded_auroc	histgb	794	0.7942772169160784
+20	5.0	recorded_auroc	lightgbm	794	0.7951833473991479
+20	5.0	recorded_auroc	logistic	794	0.6369514143600825
+20	5.0	recorded_ap	flux	794	0.04849181314735779
+20	5.0	recorded_ap	histgb	794	0.04219466019168781
+20	5.0	recorded_ap	lightgbm	794	0.04214854426017064
+20	5.0	recorded_ap	logistic	794	0.030887237481919353

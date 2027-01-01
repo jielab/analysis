@@ -1,0 +1,973 @@
+dataset	sample_type	library_type	group	rank	taxid	name	food_source	bin_pairs	samples_with_bin	completed_nonempty_samples	input_pairs	pairs_per_million
+england	unknown	unknown	human	species	9606	Homo sapiens	unlisted	64995	6	20	797567444	81.49154092102084
+england	unknown	unknown	plant	clade	1437183	Mesangiospermae	unlisted	56096	20	20	797567444	70.33386382807271
+england	unknown	unknown	plant	kingdom	33090	Viridiplantae	unlisted	50976	20	20	797567444	63.91434402630908
+england	unknown	unknown	plant	genus	4732	Typha	unlisted	27109	9	20	797567444	33.98960201289259
+england	unknown	unknown	plant	clade	78536	Euphyllophyta	unlisted	25795	20	20	797567444	32.3420924387681
+england	unknown	unknown	plant	clade	1437201	Pentapetalae	unlisted	13340	20	20	797567444	16.725858233501317
+england	unknown	unknown	plant	genus	15745	Phragmites	unlisted	12958	9	20	797567444	16.24690187329161
+england	unknown	unknown	plant	clade	3193	Embryophyta	unlisted	10073	20	20	797567444	12.629652922493161
+england	unknown	unknown	plant	order	38820	Poales	unlisted	7163	20	20	797567444	8.981058660162663
+england	unknown	unknown	plant	genus	4520	Lolium	unlisted	7091	20	20	797567444	8.890784162950363
+england	unknown	unknown	plant	clade	58024	Spermatophyta	unlisted	6577	20	20	797567444	8.246324557851436
+england	unknown	unknown	plant	clade	4734	commelinids	unlisted	6514	19	20	797567444	8.167334372790673
+england	unknown	unknown	plant	class	3398	Magnoliopsida	unlisted	5962	20	20	797567444	7.475229894163032
+england	unknown	unknown	plant	subfamily	147368	Pooideae	unlisted	5663	20	20	797567444	7.100339968239727
+england	unknown	unknown	plant	genus	3515	Alnus	unlisted	4959	19	20	797567444	6.217655995497228
+england	unknown	unknown	plant	tribe	147389	Triticeae	unlisted	4441	20	20	797567444	5.5681811405531745
+england	unknown	unknown	plant	subtribe	1648030	Triticinae	unlisted	4345	20	20	797567444	5.447815144270106
+england	unknown	unknown	plant	family	4479	Poaceae	unlisted	4186	20	20	797567444	5.248458962926275
+england	unknown	unknown	mammal	superorder	314145	Laurasiatheria	unlisted	4159	20	20	797567444	5.214606026471662
+Wxiamen	unknown	unknown	human	species	9606	Homo sapiens	unlisted	3509	7	20	32063863	109.43784284507453
+Wxiamen	unknown	unknown	plant	genus	4527	Oryza	rice genus	2565	20	20	32063863	79.99659928686697
+england	unknown	unknown	mammal	species	48850	Tamandua tetradactyla	unlisted	2373	15	20	797567444	2.9752969706220855
+england	unknown	unknown	plant	genus	4564	Triticum	wheat genus	2271	20	20	797567444	2.847408099571326
+Wxiamen	unknown	unknown	mammal	genus	9712	Leptonychotes	unlisted	2250	19	20	32063863	70.17245551479559
+england	unknown	unknown	plant	genus	3689	Populus	unlisted	2127	18	20	797567444	2.6668591051467243
+england	unknown	unknown	plant	subclass	1437197	Petrosaviidae	unlisted	1991	17	20	797567444	2.496340610412378
+england	unknown	unknown	mammal	genus	9611	Canis	unlisted	1829	19	20	797567444	2.2932229916847007
+england	unknown	unknown	plant	genus	13398	Carex	unlisted	1819	12	20	797567444	2.2806848670718813
+england	unknown	unknown	plant	genus	2706	Citrus	unlisted	1619	14	20	797567444	2.0299223748154898
+Wxiamen	unknown	unknown	mammal	species	9713	Leptonychotes weddellii	unlisted	1563	20	20	32063863	48.746465764278
+england	unknown	unknown	plant	clade	71275	rosids	unlisted	1465	20	20	797567444	1.836835255778068
+england	unknown	unknown	mammal	genus	10114	Rattus	unlisted	1202	16	20	797567444	1.5070825784609132
+Wxiamen	unknown	unknown	mammal	superorder	314145	Laurasiatheria	unlisted	1184	20	20	32063863	36.92630547978576
+england	unknown	unknown	plant	subclass	1521262	Polypodiidae	unlisted	1161	18	20	797567444	1.455676267548353
+england	unknown	unknown	plant	genus	4512	Hordeum	unlisted	1143	15	20	797567444	1.4331076432452776
+england	unknown	unknown	plant	clade	71274	asterids	unlisted	1143	20	20	797567444	1.4331076432452776
+england	unknown	unknown	plant	genus	4107	Solanum	unlisted	1137	19	20	797567444	1.425584768477586
+england	unknown	unknown	plant	clade	91835	fabids	unlisted	1026	20	20	797567444	1.2864115852752886
+england	unknown	unknown	plant	genus	3511	Quercus	unlisted	1022	19	20	797567444	1.2813963354301607
+england	unknown	unknown	plant	clade	147370	PACMAD clade	unlisted	904	10	20	797567444	1.1334464649988898
+Wxiamen	unknown	unknown	mammal	family	9821	Suidae	unlisted	824	19	20	32063863	25.69871259741847
+england	unknown	unknown	mammal	family	9608	Canidae	unlisted	791	18	20	797567444	0.9917656568740286
+england	unknown	unknown	plant	genus	13450	Corylus	unlisted	725	18	20	797567444	0.9090140344294194
+england	unknown	unknown	plant	genus	3468	Papaver	unlisted	693	15	20	797567444	0.8688920356683967
+england	unknown	unknown	plant	genus	21880	Salvia	unlisted	689	18	20	797567444	0.8638767858232689
+england	unknown	unknown	plant	clade	4447	Liliopsida	unlisted	683	14	20	797567444	0.8563539110555771
+england	unknown	unknown	mammal	family	9681	Felidae	unlisted	566	17	20	797567444	0.709657853085588
+england	unknown	unknown	plant	genus	37414	Physcomitrium	unlisted	543	17	20	797567444	0.6808201664761031
+Wxiamen	unknown	unknown	plant	clade	1437183	Mesangiospermae	unlisted	530	20	20	32063863	16.52951174348518
+Wxiamen	unknown	unknown	plant	genus	4441	Camellia	unlisted	530	18	20	32063863	16.52951174348518
+england	unknown	unknown	plant	genus	3705	Brassica	unlisted	522	17	20	797567444	0.6544901047891819
+england	unknown	unknown	other_vertebrate	species	8839	Anas platyrhynchos	mallard or domestic duck	450	15	20	797567444	0.5642156075768809
+england	unknown	unknown	plant	genus	3368	Cryptomeria	unlisted	449	19	20	797567444	0.5629617951155991
+england	unknown	unknown	plant	family	3514	Betulaceae	unlisted	443	17	20	797567444	0.5554389203479073
+england	unknown	unknown	plant	tribe	721813	Maleae	unlisted	432	17	20	797567444	0.5416469832738058
+Wxiamen	unknown	unknown	plant	clade	1437201	Pentapetalae	unlisted	431	20	20	32063863	13.441923700834176
+england	unknown	unknown	mammal	order	9989	Rodentia	unlisted	427	20	20	797567444	0.535377920967396
+Wxiamen	unknown	unknown	plant	species	4530	Oryza sativa	Asian rice	425	4	20	32063863	13.25479715279472
+england	unknown	unknown	plant	species	3694	Populus trichocarpa	unlisted	422	4	20	797567444	0.5291088586609861
+england	unknown	unknown	plant	species	38942	Quercus robur	unlisted	407	5	20	797567444	0.5103016717417568
+england	unknown	unknown	plant	clade	359160	BOP clade	unlisted	406	14	20	797567444	0.5090478592804748
+Wxiamen	unknown	unknown	plant	kingdom	33090	Viridiplantae	unlisted	400	20	20	32063863	12.475103202630326
+england	unknown	unknown	mammal	species	10116	Rattus norvegicus	unlisted	395	10	20	797567444	0.4952559222063733
+Wxiamen	unknown	unknown	plant	genus	4071	Capsicum	unlisted	394	20	20	32063863	12.28797665459087
+england	unknown	unknown	plant	genus	3749	Malus	unlisted	375	19	20	797567444	0.47017967298073415
+england	unknown	unknown	mammal	genus	9789	Equus	unlisted	372	19	20	797567444	0.4664182355968883
+england	unknown	unknown	plant	species	4081	Solanum lycopersicum	tomato	372	1	20	797567444	0.4664182355968883
+england	unknown	unknown	mammal	subfamily	338152	Felinae	unlisted	366	18	20	797567444	0.4588953608291965
+england	unknown	unknown	plant	genus	3817	Arachis	unlisted	355	18	20	797567444	0.445103423755095
+england	unknown	unknown	plant	genus	3052	Chlamydomonas	unlisted	351	19	20	797567444	0.4400881739099672
+england	unknown	unknown	plant	species	172797	Solanum stenotomum	unlisted	345	2	20	797567444	0.43256529914227543
+england	unknown	unknown	plant	order	41768	Ranunculales	unlisted	336	6	20	797567444	0.4212809869907378
+england	unknown	unknown	mammal	genus	30639	Mastomys	unlisted	330	15	20	797567444	0.41375811222304604
+england	unknown	unknown	plant	genus	3701	Arabidopsis	unlisted	299	10	20	797567444	0.3748899259233054
+england	unknown	unknown	plant	subfamily	147369	Panicoideae	unlisted	296	10	20	797567444	0.3711284885394595
+Wxiamen	unknown	unknown	mammal	species	10090	Mus musculus	unlisted	289	20	20	32063863	9.01326206390041
+england	unknown	unknown	plant	genus	3764	Rosa	unlisted	281	14	20	797567444	0.3523213016202301
+england	unknown	unknown	mammal	genus	9903	Bos	cattle genus	280	16	20	797567444	0.35106748915894814
+england	unknown	unknown	plant	genus	4614	Ananas	unlisted	276	7	20	797567444	0.34605223931382034
+england	unknown	unknown	mammal	subfamily	39107	Murinae	unlisted	273	20	20	797567444	0.34229080192997446
+england	unknown	unknown	plant	genus	3561	Spinacia	unlisted	269	10	20	797567444	0.3372755520848466
+england	unknown	unknown	plant	genus	4719	Phoenix	unlisted	267	6	20	797567444	0.3347679271622827
+england	unknown	unknown	plant	genus	4235	Lactuca	unlisted	265	20	20	797567444	0.3322603022397188
+england	unknown	unknown	plant	subfamily	241778	Apioideae	unlisted	265	13	20	797567444	0.3322603022397188
+england	unknown	unknown	other_vertebrate	species	9031	Gallus gallus	chicken or red junglefowl	260	10	20	797567444	0.32599123993330903
+Wxiamen	unknown	unknown	mammal	order	91561	Artiodactyla	unlisted	259	20	20	32063863	8.077629323703135
+england	unknown	unknown	mammal	clade	337687	Muroidea	unlisted	254	20	20	797567444	0.3184683651656173
+england	unknown	unknown	mammal	species	35658	Mastomys coucha	unlisted	248	18	20	797567444	0.3109454903979255
+england	unknown	unknown	mammal	infraorder	35500	Pecora	unlisted	248	20	20	797567444	0.3109454903979255
+Wxiamen	unknown	unknown	plant	genus	4614	Ananas	unlisted	238	17	20	32063863	7.422686405565043
+england	unknown	unknown	mammal	clade	314147	Glires	unlisted	235	20	20	797567444	0.2946459284012601
+england	unknown	unknown	plant	species	3691	Populus nigra	unlisted	224	4	20	797567444	0.28085399132715855
+england	unknown	unknown	mammal	family	9431	Vespertilionidae	unlisted	223	17	20	797567444	0.27960017886587657
+england	unknown	unknown	plant	order	3502	Fagales	unlisted	223	18	20	797567444	0.27960017886587657
+england	unknown	unknown	plant	genus	35939	Impatiens	unlisted	222	18	20	797567444	0.2783463664045946
+england	unknown	unknown	plant	family	4710	Arecaceae	unlisted	213	9	20	797567444	0.267062054253057
+england	unknown	unknown	plant	genus	4038	Daucus	unlisted	211	10	20	797567444	0.26455442933049306
+england	unknown	unknown	plant	genus	161109	Wolffia	unlisted	210	8	20	797567444	0.26330061686921113
+england	unknown	unknown	plant	genus	4145	Olea	unlisted	207	17	20	797567444	0.25953917948536526
+england	unknown	unknown	mammal	family	9821	Suidae	unlisted	207	14	20	797567444	0.25953917948536526
+england	unknown	unknown	plant	genus	3754	Prunus	unlisted	205	17	20	797567444	0.25703155456280136
+england	unknown	unknown	plant	genus	125764	Rutidosis	unlisted	202	17	20	797567444	0.2532701171789555
+england	unknown	unknown	plant	genus	4085	Nicotiana	unlisted	200	18	20	797567444	0.2507624922563915
+Wxiamen	unknown	unknown	other_vertebrate	species	9031	Gallus gallus	chicken or red junglefowl	196	17	20	32063863	6.11280056928886
+england	unknown	unknown	mammal	order	91561	Artiodactyla	unlisted	194	20	20	797567444	0.2432396174886998
+england	unknown	unknown	plant	order	13792	Mamiellales	unlisted	192	17	20	797567444	0.2407319925661359
+england	unknown	unknown	plant	genus	4044	Apium	unlisted	186	15	20	797567444	0.23320911779844414
+england	unknown	unknown	plant	genus	13492	Diospyros	unlisted	175	4	20	797567444	0.2194171807243426
+Wxiamen	unknown	unknown	plant	genus	2706	Citrus	unlisted	167	6	20	32063863	5.208355587098161
+Wxiamen	unknown	unknown	plant	clade	58024	Spermatophyta	unlisted	164	20	20	32063863	5.114792313078434
+england	unknown	unknown	plant	family	4210	Asteraceae	unlisted	164	15	20	797567444	0.20562524365024107
+england	unknown	unknown	mammal	clade	9263	Metatheria	unlisted	161	20	20	797567444	0.2018638062663952
+Wxiamen	unknown	unknown	plant	clade	78536	Euphyllophyta	unlisted	160	20	20	32063863	4.990041281052131
+england	unknown	unknown	mammal	order	33554	Carnivora	unlisted	158	19	20	797567444	0.1981023688825493
+Wxiamen	unknown	unknown	mammal	order	9989	Rodentia	unlisted	156	20	20	32063863	4.865290249025827
+england	unknown	unknown	plant	clade	91888	lamiids	unlisted	156	16	20	797567444	0.1955947439599854
+england	unknown	unknown	plant	species	45834	Solanum dulcamara	unlisted	155	4	20	797567444	0.19434093149870346
+england	unknown	unknown	mammal	family	9655	Mustelidae	unlisted	152	14	20	797567444	0.19057949411485758
+england	unknown	unknown	plant	genus	4071	Capsicum	unlisted	152	12	20	797567444	0.19057949411485758
+england	unknown	unknown	mammal	suborder	379584	Caniformia	unlisted	148	18	20	797567444	0.18556424426972976
+england	unknown	unknown	plant	family	3503	Fagaceae	unlisted	146	14	20	797567444	0.18305661934716583
+Wxiamen	unknown	unknown	plant	subgenus	1462606	Glycine subgen. Soja	unlisted	144	13	20	32063863	4.491037152946917
+england	unknown	unknown	plant	phylum	3041	Chlorophyta	unlisted	144	15	20	797567444	0.18054899442460193
+england	unknown	unknown	mammal	species	13616	Monodelphis domestica	unlisted	143	10	20	797567444	0.17929518196331995
+england	unknown	unknown	plant	genus	21019	Castanea	unlisted	140	15	20	797567444	0.17553374457947407
+england	unknown	unknown	mammal	subfamily	9963	Caprinae	unlisted	140	16	20	797567444	0.17553374457947407
+Wxiamen	unknown	unknown	mammal	species	494514	Vulpes lagopus	unlisted	139	18	20	32063863	4.335098362914038
+Wxiamen	unknown	unknown	mammal	genus	9903	Bos	cattle genus	138	10	20	32063863	4.303910604907462
+england	unknown	unknown	plant	species	4522	Lolium perenne	unlisted	138	1	20	797567444	0.17302611965691017
+Wxiamen	unknown	unknown	plant	genus	3705	Brassica	unlisted	137	15	20	32063863	4.272722846900886
+england	unknown	unknown	plant	genus	3633	Gossypium	unlisted	137	14	20	797567444	0.17177230719562822
+england	unknown	unknown	plant	genus	70447	Ostreococcus	unlisted	135	13	20	797567444	0.1692646822730643
+Wxiamen	unknown	unknown	mammal	species	9823	Sus scrofa	pig or wild boar	128	14	20	32063863	3.9920330248417044
+england	unknown	unknown	plant	genus	4231	Helianthus	unlisted	128	16	20	797567444	0.1604879950440906
+Wxiamen	unknown	unknown	mammal	subfamily	39107	Murinae	unlisted	127	20	20	32063863	3.960845266835128
+england	unknown	unknown	plant	genus	51952	Elaeis	unlisted	124	11	20	797567444	0.15547274519896276
+england	unknown	unknown	mammal	species	89399	Rhinolophus sinicus	unlisted	123	15	20	797567444	0.1542189327376808
+england	unknown	unknown	plant	genus	3655	Cucumis	unlisted	117	11	20	797567444	0.14669605796998905
+england	unknown	unknown	plant	genus	4441	Camellia	unlisted	116	16	20	797567444	0.1454422455087071
+Wxiamen	unknown	unknown	plant	genus	4085	Nicotiana	unlisted	115	19	20	32063863	3.5865921707562185
+england	unknown	unknown	plant	genus	13442	Coffea	unlisted	113	15	20	797567444	0.14168080812486122
+england	unknown	unknown	mammal	genus	9935	Ovis	unlisted	113	13	20	797567444	0.14168080812486122
+england	unknown	unknown	plant	family	4642	Zingiberaceae	unlisted	112	6	20	797567444	0.14042699566357927
+england	unknown	unknown	plant	family	3481	Cannabaceae	unlisted	107	3	20	797567444	0.13415793335716947
+england	unknown	unknown	plant	genus	4672	Dioscorea	unlisted	107	6	20	797567444	0.13415793335716947
+Wxiamen	unknown	unknown	plant	genus	4107	Solanum	unlisted	106	20	20	32063863	3.3059023486970363
+england	unknown	unknown	plant	genus	29587	Cibotium	unlisted	105	19	20	797567444	0.13165030843460557
+england	unknown	unknown	mammal	tribe	337730	Marmotini	unlisted	104	18	20	797567444	0.13039649597332362
+england	unknown	unknown	mammal	species	859984	Eulemur rufifrons	unlisted	102	18	20	797567444	0.1278888710507597
+england	unknown	unknown	plant	subfamily	171638	Rosoideae	unlisted	102	9	20	797567444	0.1278888710507597
+england	unknown	unknown	mammal	family	9780	Elephantidae	unlisted	101	17	20	797567444	0.12663505858947774
+england	unknown	unknown	plant	genus	4539	Panicum	unlisted	100	9	20	797567444	0.12538124612819576
+england	unknown	unknown	plant	family	4070	Solanaceae	unlisted	97	15	20	797567444	0.1216198087443499
+england	unknown	unknown	mammal	species	3371016	Cnephaeus nilssonii	unlisted	96	6	20	797567444	0.12036599628306795
+Wxiamen	unknown	unknown	mammal	clade	337687	Muroidea	unlisted	95	19	20	32063863	2.9628370106247024
+england	unknown	unknown	mammal	species	83528	Acomys minous	unlisted	95	10	20	797567444	0.11911218382178598
+england	unknown	unknown	plant	genus	4418	Nymphaea	unlisted	94	16	20	797567444	0.11785837136050403
+Wxiamen	unknown	unknown	other_vertebrate	species	8839	Anas platyrhynchos	mallard or domestic duck	90	12	20	32063863	2.8068982205918234
+Wxiamen	unknown	unknown	plant	genus	3655	Cucumis	unlisted	88	18	20	32063863	2.7445227045786718
+england	unknown	unknown	plant	family	3745	Rosaceae	unlisted	88	9	20	797567444	0.11033549659281228
+england	unknown	unknown	plant	genus	13817	Adiantum	unlisted	87	16	20	797567444	0.10908168413153033
+england	unknown	unknown	plant	subfamily	424551	Solanoideae	unlisted	87	10	20	797567444	0.10908168413153033
+Wxiamen	unknown	unknown	mammal	clade	314147	Glires	unlisted	85	19	20	32063863	2.6509594305589443
+england	unknown	unknown	plant	genus	4640	Musa	unlisted	85	5	20	797567444	0.10657405920896641
+england	unknown	unknown	mammal	genus	9688	Panthera	unlisted	84	15	20	797567444	0.10532024674768445
+Wxiamen	unknown	unknown	plant	genus	4564	Triticum	wheat genus	82	16	20	32063863	2.557396156539217
+Wxiamen	unknown	unknown	mammal	clade	9263	Metatheria	unlisted	81	20	20	32063863	2.526208398532641
+england	unknown	unknown	plant	genus	3441	Coptis	unlisted	81	7	20	797567444	0.10155880936383857
+england	unknown	unknown	plant	order	4143	Lamiales	unlisted	79	12	20	797567444	0.09905118444127466
+england	unknown	unknown	mammal	species	38775	Antechinus flavipes	unlisted	78	10	20	797567444	0.0977973719799927
+england	unknown	unknown	mammal	genus	9973	Manis	unlisted	78	13	20	797567444	0.0977973719799927
+Wxiamen	unknown	unknown	mammal	genus	10088	Mus	unlisted	77	20	20	32063863	2.401457366506338
+Wxiamen	unknown	unknown	plant	subfamily	424551	Solanoideae	unlisted	77	18	20	32063863	2.401457366506338
+england	unknown	unknown	mammal	family	9527	Cercopithecidae	unlisted	77	14	20	797567444	0.09654355951871074
+england	unknown	unknown	plant	tribe	147429	Andropogoneae	unlisted	76	8	20	797567444	0.09528974705742879
+england	unknown	unknown	plant	species	3659	Cucumis sativus	cucumber	74	2	20	797567444	0.09278212213486488
+england	unknown	unknown	mammal	subfamily	338153	Pantherinae	unlisted	73	9	20	797567444	0.09152830967358291
+england	unknown	unknown	mammal	family	10066	Muridae	unlisted	73	16	20	797567444	0.09152830967358291
+england	unknown	unknown	plant	genus	3573	Silene	unlisted	72	10	20	797567444	0.09027449721230096
+Wxiamen	unknown	unknown	mammal	genus	9789	Equus	unlisted	71	5	20	32063863	2.2143308184668826
+england	unknown	unknown	plant	genus	15367	Brachypodium	unlisted	71	10	20	797567444	0.089020684751019
+england	unknown	unknown	plant	order	3646	Malpighiales	unlisted	71	10	20	797567444	0.089020684751019
+Wxiamen	unknown	unknown	plant	clade	71274	asterids	unlisted	70	19	20	32063863	2.183143060460307
+england	unknown	unknown	plant	genus	123484	Tripterygium	unlisted	69	5	20	797567444	0.08651305982845509
+england	unknown	unknown	mammal	species	109475	Suncus etruscus	unlisted	68	8	20	797567444	0.08525924736717312
+england	unknown	unknown	plant	genus	4527	Oryza	rice genus	68	12	20	797567444	0.08525924736717312
+england	unknown	unknown	mammal	subfamily	39087	Arvicolinae	unlisted	67	15	20	797567444	0.08400543490589117
+england	unknown	unknown	plant	genus	16718	Juglans	unlisted	67	13	20	797567444	0.08400543490589117
+Wxiamen	unknown	unknown	plant	clade	71275	rosids	unlisted	66	19	20	32063863	2.0583920284340036
+england	unknown	unknown	plant	clade	91882	campanulids	unlisted	66	13	20	797567444	0.08275162244460921
+england	unknown	unknown	mammal	species	9997	Spermophilus citellus	unlisted	66	4	20	797567444	0.08275162244460921
+england	unknown	unknown	plant	species	43335	Populus alba	unlisted	66	1	20	797567444	0.08275162244460921
+england	unknown	unknown	mammal	species	9662	Meles meles	unlisted	65	8	20	797567444	0.08149780998332726
+Wxiamen	unknown	unknown	plant	clade	91835	fabids	unlisted	64	18	20	32063863	1.9960165124208522
+england	unknown	unknown	plant	genus	3853	Lathyrus	unlisted	64	14	20	797567444	0.0802439975220453
+england	unknown	unknown	mammal	species	94439	Tenrec ecaudatus	unlisted	63	11	20	797567444	0.07899018506076334
+Wxiamen	unknown	unknown	plant	family	4070	Solanaceae	unlisted	62	18	20	32063863	1.9336409964077004
+england	unknown	unknown	mammal	species	27675	Choloepus didactylus	unlisted	62	9	20	797567444	0.07773637259948138
+england	unknown	unknown	mammal	species	412090	Pipistrellus hanaki	unlisted	62	9	20	797567444	0.07773637259948138
+england	unknown	unknown	mammal	genus	9432	Miniopterus	unlisted	62	14	20	797567444	0.07773637259948138
+england	unknown	unknown	plant	genus	4650	Zingiber	unlisted	62	11	20	797567444	0.07773637259948138
+england	unknown	unknown	mammal	subfamily	27592	Bovinae	unlisted	60	11	20	797567444	0.07522874767691747
+england	unknown	unknown	mammal	genus	13513	Eulemur	unlisted	59	16	20	797567444	0.0739749352156355
+england	unknown	unknown	plant	genus	13332	Amborella	unlisted	58	12	20	797567444	0.07272112275435355
+england	unknown	unknown	plant	genus	13823	Lygodium	unlisted	57	14	20	797567444	0.07146731029307159
+england	unknown	unknown	plant	clade	2231382	NPAAA clade	unlisted	57	13	20	797567444	0.07146731029307159
+england	unknown	unknown	mammal	genus	9712	Leptonychotes	unlisted	57	7	20	797567444	0.07146731029307159
+england	unknown	unknown	mammal	species	61156	Arvicanthis niloticus	unlisted	56	9	20	797567444	0.07021349783178964
+Wxiamen	unknown	unknown	mammal	infraorder	35500	Pecora	unlisted	55	14	20	32063863	1.7153266903616697
+england	unknown	unknown	plant	genus	4685	Asparagus	unlisted	55	8	20	797567444	0.06895968537050767
+england	unknown	unknown	mammal	species	191870	Gracilinanus agilis	unlisted	54	8	20	797567444	0.06770587290922572
+Wxiamen	unknown	unknown	plant	subtribe	1648030	Triticinae	unlisted	53	15	20	32063863	1.6529511743485181
+england	unknown	unknown	plant	subgenus	49274	Solanum subgen. Lycopersicon	unlisted	53	12	20	797567444	0.06645206044794376
+england	unknown	unknown	plant	family	16714	Juglandaceae	unlisted	52	12	20	797567444	0.06519824798666181
+england	unknown	unknown	plant	species	59011	Typha angustifolia	unlisted	52	1	20	797567444	0.06519824798666181
+england	unknown	unknown	mammal	species	10129	Apodemus sylvaticus	unlisted	51	14	20	797567444	0.06394443552537984
+england	unknown	unknown	mammal	species	9375	Talpa europaea	unlisted	51	11	20	797567444	0.06394443552537984
+england	unknown	unknown	mammal	family	9850	Cervidae	unlisted	50	9	20	797567444	0.06269062306409788
+england	unknown	unknown	mammal	species	9365	Erinaceus europaeus	unlisted	50	8	20	797567444	0.06269062306409788
+england	unknown	unknown	plant	genus	3883	Phaseolus	unlisted	50	10	20	797567444	0.06269062306409788
+england	unknown	unknown	plant	genus	62336	Miscanthus	unlisted	49	14	20	797567444	0.06143681060281593
+england	unknown	unknown	plant	clade	2233839	IRL clade	unlisted	48	10	20	797567444	0.060182998141533973
+england	unknown	unknown	plant	family	3700	Brassicaceae	unlisted	48	8	20	797567444	0.060182998141533973
+england	unknown	unknown	mammal	genus	9596	Pan	unlisted	48	10	20	797567444	0.060182998141533973
+england	unknown	unknown	mammal	genus	9639	Ursus	unlisted	47	12	20	797567444	0.058929185680252016
+england	unknown	unknown	plant	genus	3554	Beta	unlisted	47	8	20	797567444	0.058929185680252016
+england	unknown	unknown	plant	clade	91836	malvids	unlisted	47	11	20	797567444	0.058929185680252016
+england	unknown	unknown	mammal	family	9979	Leporidae	unlisted	47	9	20	797567444	0.058929185680252016
+england	unknown	unknown	mammal	genus	10053	Microtus	unlisted	45	11	20	797567444	0.056421560757688095
+Wxiamen	unknown	unknown	plant	genus	4430	Nelumbo	unlisted	44	12	20	32063863	1.3722613522893359
+england	unknown	unknown	mammal	species	42254	Sorex araneus	unlisted	44	11	20	797567444	0.05516774829640614
+england	unknown	unknown	mammal	species	110931	Cynocephalus volans	unlisted	44	11	20	797567444	0.05516774829640614
+england	unknown	unknown	mammal	genus	9918	Bubalus	unlisted	43	7	20	797567444	0.05391393583512418
+england	unknown	unknown	mammal	family	9277	Dasyuridae	unlisted	43	12	20	797567444	0.05391393583512418
+england	unknown	unknown	mammal	genus	9350	Tamandua	unlisted	43	10	20	797567444	0.05391393583512418
+england	unknown	unknown	plant	genus	3904	Vicia	unlisted	42	16	20	797567444	0.052660123373842224
+england	unknown	unknown	plant	species	3755	Prunus dulcis	unlisted	42	1	20	797567444	0.052660123373842224
+england	unknown	unknown	mammal	species	92651	Macrotis lagotis	unlisted	41	11	20	797567444	0.05140631091256027
+england	unknown	unknown	mammal	species	9337	Trichosurus vulpecula	unlisted	41	8	20	797567444	0.05140631091256027
+england	unknown	unknown	mammal	species	9860	Cervus elaphus	unlisted	41	4	20	797567444	0.05140631091256027
+england	unknown	unknown	mammal	suborder	379583	Feliformia	unlisted	40	11	20	797567444	0.05015249845127831
+england	unknown	unknown	mammal	suborder	1963758	Myomorpha	unlisted	40	17	20	797567444	0.05015249845127831
+Wxiamen	unknown	unknown	plant	genus	3368	Cryptomeria	unlisted	39	15	20	32063863	1.2163225622564569
+england	unknown	unknown	plant	genus	3913	Vigna	unlisted	39	17	20	797567444	0.04889868598999635
+england	unknown	unknown	mammal	genus	9599	Pongo	unlisted	39	13	20	797567444	0.04889868598999635
+england	unknown	unknown	plant	genus	3660	Cucurbita	unlisted	39	12	20	797567444	0.04889868598999635
+england	unknown	unknown	mammal	species	9823	Sus scrofa	pig or wild boar	39	6	20	797567444	0.04889868598999635
+Wxiamen	unknown	unknown	plant	class	3398	Magnoliopsida	unlisted	38	14	20	32063863	1.1851348042498808
+Wxiamen	unknown	unknown	mammal	species	2746895	Balaenoptera ricei	unlisted	38	3	20	32063863	1.1851348042498808
+england	unknown	unknown	plant	genus	4575	Zea	unlisted	38	6	20	797567444	0.047644873528714396
+england	unknown	unknown	plant	tribe	981071	Brassiceae	unlisted	37	8	20	797567444	0.04639106106743244
+england	unknown	unknown	plant	species	51240	Juglans regia	unlisted	37	1	20	797567444	0.04639106106743244
+Wxiamen	unknown	unknown	mammal	suborder	30560	Yangochiroptera	unlisted	36	16	20	32063863	1.1227592882367292
+england	unknown	unknown	mammal	species	9983	Lepus europaeus	unlisted	36	15	20	797567444	0.04513724860615048
+england	unknown	unknown	plant	family	4328	Proteaceae	unlisted	36	8	20	797567444	0.04513724860615048
+england	unknown	unknown	mammal	genus	9806	Ceratotherium	unlisted	36	8	20	797567444	0.04513724860615048
+england	unknown	unknown	mammal	genus	59481	Saccopteryx	unlisted	35	14	20	797567444	0.04388343614486852
+england	unknown	unknown	mammal	species	143292	Manis pentadactyla	unlisted	35	6	20	797567444	0.04388343614486852
+england	unknown	unknown	plant	subgenus	1462606	Glycine subgen. Soja	unlisted	35	11	20	797567444	0.04388343614486852
+england	unknown	unknown	plant	tribe	163743	Fabeae	unlisted	35	7	20	797567444	0.04388343614486852
+england	unknown	unknown	mammal	family	9895	Bovidae	unlisted	35	9	20	797567444	0.04388343614486852
+england	unknown	unknown	plant	tribe	147428	Paniceae	unlisted	34	6	20	797567444	0.04262962368358656
+england	unknown	unknown	plant	clade	2231393	50 kb inversion clade	unlisted	34	10	20	797567444	0.04262962368358656
+england	unknown	unknown	mammal	genus	9665	Mustela	unlisted	34	9	20	797567444	0.04262962368358656
+Wxiamen	unknown	unknown	plant	genus	3913	Vigna	unlisted	33	10	20	32063863	1.0291960142170018
+england	unknown	unknown	mammal	genus	9434	Myotis	unlisted	33	11	20	797567444	0.041375811222304604
+england	unknown	unknown	plant	genus	4554	Setaria	unlisted	32	8	20	797567444	0.04012199876102265
+england	unknown	unknown	mammal	species	9301	Sminthopsis crassicaudata	unlisted	32	10	20	797567444	0.04012199876102265
+england	unknown	unknown	mammal	genus	10067	Acomys	unlisted	32	9	20	797567444	0.04012199876102265
+england	unknown	unknown	mammal	species	9886	Muntiacus reevesi	unlisted	32	9	20	797567444	0.04012199876102265
+england	unknown	unknown	mammal	parvorder	9722	Odontoceti	unlisted	32	14	20	797567444	0.04012199876102265
+england	unknown	unknown	mammal	species	447135	Myodes glareolus	unlisted	32	13	20	797567444	0.04012199876102265
+england	unknown	unknown	plant	genus	4329	Macadamia	unlisted	31	6	20	797567444	0.03886818629974069
+england	unknown	unknown	mammal	species	9986	Oryctolagus cuniculus	unlisted	31	7	20	797567444	0.03886818629974069
+england	unknown	unknown	mammal	species	9470	Nycticebus coucang	unlisted	31	10	20	797567444	0.03886818629974069
+england	unknown	unknown	plant	subfamily	1307796	Chenopodioideae	unlisted	31	3	20	797567444	0.03886818629974069
+england	unknown	unknown	mammal	species	9713	Leptonychotes weddellii	unlisted	31	4	20	797567444	0.03886818629974069
+england	unknown	unknown	plant	order	3744	Rosales	unlisted	30	8	20	797567444	0.03761437383845873
+Wxiamen	unknown	unknown	mammal	suborder	379584	Caniformia	unlisted	29	12	20	32063863	0.9044449821906986
+england	unknown	unknown	mammal	species	9430	Desmodus rotundus	unlisted	29	8	20	797567444	0.036360561377176775
+Wxiamen	unknown	unknown	plant	genus	3817	Arachis	unlisted	28	10	20	32063863	0.8732572241841228
+england	unknown	unknown	mammal	species	10090	Mus musculus	unlisted	28	12	20	797567444	0.03510674891589482
+england	unknown	unknown	mammal	genus	10088	Mus	unlisted	28	14	20	797567444	0.03510674891589482
+england	unknown	unknown	plant	tribe	980083	Camelineae	unlisted	28	8	20	797567444	0.03510674891589482
+england	unknown	unknown	mammal	species	37174	Ovis canadensis	unlisted	28	9	20	797567444	0.03510674891589482
+england	unknown	unknown	mammal	family	9803	Rhinocerotidae	unlisted	28	6	20	797567444	0.03510674891589482
+Wxiamen	unknown	unknown	plant	clade	3193	Embryophyta	unlisted	27	16	20	32063863	0.842069466177547
+Wxiamen	unknown	unknown	plant	family	4479	Poaceae	unlisted	27	11	20	32063863	0.842069466177547
+Wxiamen	unknown	unknown	plant	species	4538	Oryza glaberrima	African rice	27	1	20	32063863	0.842069466177547
+england	unknown	unknown	mammal	parvorder	9761	Mysticeti	unlisted	27	10	20	797567444	0.03385293645461286
+england	unknown	unknown	mammal	suborder	30560	Yangochiroptera	unlisted	27	14	20	797567444	0.03385293645461286
+england	unknown	unknown	mammal	infraorder	9721	Cetacea	unlisted	27	10	20	797567444	0.03385293645461286
+england	unknown	unknown	plant	genus	3987	Ricinus	unlisted	27	4	20	797567444	0.03385293645461286
+england	unknown	unknown	mammal	species	93162	Marmota flaviventris	unlisted	27	9	20	797567444	0.03385293645461286
+england	unknown	unknown	plant	genus	54954	Telopea	unlisted	27	5	20	797567444	0.03385293645461286
+Wxiamen	unknown	unknown	mammal	genus	10114	Rattus	unlisted	26	11	20	32063863	0.8108817081709712
+england	unknown	unknown	mammal	family	337677	Cricetidae	unlisted	26	10	20	797567444	0.032599123993330904
+england	unknown	unknown	mammal	species	10093	Mus pahari	unlisted	26	7	20	797567444	0.032599123993330904
+england	unknown	unknown	mammal	species	9807	Ceratotherium simum	unlisted	26	9	20	797567444	0.032599123993330904
+england	unknown	unknown	plant	genus	3766	Pyrus	unlisted	25	10	20	797567444	0.03134531153204894
+england	unknown	unknown	mammal	species	30640	Sciurus carolinensis	unlisted	25	10	20	797567444	0.03134531153204894
+england	unknown	unknown	plant	genus	32107	Dipteris	unlisted	25	7	20	797567444	0.03134531153204894
+Wxiamen	unknown	unknown	mammal	order	33554	Carnivora	unlisted	24	10	20	32063863	0.7485061921578195
+Wxiamen	unknown	unknown	mammal	subfamily	27592	Bovinae	unlisted	24	5	20	32063863	0.7485061921578195
+england	unknown	unknown	mammal	species	33562	Dromiciops gliroides	unlisted	24	11	20	797567444	0.030091499070766987
+england	unknown	unknown	mammal	genus	9859	Cervus	unlisted	24	12	20	797567444	0.030091499070766987
+england	unknown	unknown	plant	species	97700	Quercus lobata	unlisted	24	1	20	797567444	0.030091499070766987
+Wxiamen	unknown	unknown	plant	clade	91888	lamiids	unlisted	23	15	20	32063863	0.7173184341512437
+Wxiamen	unknown	unknown	plant	genus	3846	Glycine	unlisted	23	8	20	32063863	0.7173184341512437
+england	unknown	unknown	plant	genus	48772	Primulina	unlisted	23	9	20	797567444	0.02883768660948503
+england	unknown	unknown	mammal	species	9361	Dasypus novemcinctus	unlisted	23	14	20	797567444	0.02883768660948503
+england	unknown	unknown	plant	genus	38832	Micromonas	unlisted	23	7	20	797567444	0.02883768660948503
+Wxiamen	unknown	unknown	plant	genus	3883	Phaseolus	unlisted	22	7	20	32063863	0.6861306761446679
+england	unknown	unknown	mammal	family	9726	Delphinidae	unlisted	22	9	20	797567444	0.02758387414820307
+england	unknown	unknown	plant	family	3563	Amaranthaceae	unlisted	22	9	20	797567444	0.02758387414820307
+Wxiamen	unknown	unknown	mammal	family	9277	Dasyuridae	unlisted	21	11	20	32063863	0.6549429181380921
+england	unknown	unknown	mammal	species	9305	Sarcophilus harrisii	unlisted	21	9	20	797567444	0.026330061686921112
+england	unknown	unknown	mammal	species	38674	Onychomys torridus	unlisted	21	9	20	797567444	0.026330061686921112
+england	unknown	unknown	plant	genus	4430	Nelumbo	unlisted	21	11	20	797567444	0.026330061686921112
+england	unknown	unknown	mammal	genus	10040	Peromyscus	unlisted	21	11	20	797567444	0.026330061686921112
+england	unknown	unknown	mammal	infraorder	376915	Lemuriformes	unlisted	21	7	20	797567444	0.026330061686921112
+england	unknown	unknown	plant	genus	3877	Medicago	unlisted	21	8	20	797567444	0.026330061686921112
+england	unknown	unknown	mammal	family	9709	Phocidae	unlisted	21	9	20	797567444	0.026330061686921112
+england	unknown	unknown	plant	genus	3990	Euphorbia	unlisted	21	7	20	797567444	0.026330061686921112
+Wxiamen	unknown	unknown	plant	genus	4575	Zea	unlisted	20	10	20	32063863	0.6237551601315163
+Wxiamen	unknown	unknown	mammal	tribe	337730	Marmotini	unlisted	20	14	20	32063863	0.6237551601315163
+Wxiamen	unknown	unknown	plant	subgenus	49274	Solanum subgen. Lycopersicon	unlisted	20	9	20	32063863	0.6237551601315163
+england	unknown	unknown	mammal	species	51337	Jaculus jaculus	unlisted	20	6	20	797567444	0.025076249225639155
+england	unknown	unknown	plant	genus	3603	Vitis	unlisted	20	9	20	797567444	0.025076249225639155
+england	unknown	unknown	mammal	family	9835	Camelidae	unlisted	20	7	20	797567444	0.025076249225639155
+england	unknown	unknown	mammal	genus	10001	Sciurus	unlisted	20	12	20	797567444	0.025076249225639155
+england	unknown	unknown	plant	genus	3898	Trifolium	unlisted	20	4	20	797567444	0.025076249225639155
+england	unknown	unknown	mammal	genus	49442	Rhinolophus	unlisted	20	13	20	797567444	0.025076249225639155
+england	unknown	unknown	mammal	species	494514	Vulpes lagopus	unlisted	20	7	20	797567444	0.025076249225639155
+england	unknown	unknown	plant	genus	3932	Eucalyptus	unlisted	20	11	20	797567444	0.025076249225639155
+Wxiamen	unknown	unknown	plant	genus	23461	Mangifera	unlisted	19	8	20	32063863	0.5925674021249404
+england	unknown	unknown	mammal	species	9315	Notamacropus eugenii	unlisted	19	8	20	797567444	0.023822436764357198
+england	unknown	unknown	plant	genus	3558	Chenopodium	unlisted	19	7	20	797567444	0.023822436764357198
+england	unknown	unknown	mammal	genus	9661	Meles	unlisted	19	10	20	797567444	0.023822436764357198
+england	unknown	unknown	mammal	genus	9757	Mesoplodon	unlisted	19	5	20	797567444	0.023822436764357198
+england	unknown	unknown	plant	order	41945	Ericales	unlisted	19	8	20	797567444	0.023822436764357198
+england	unknown	unknown	mammal	species	1047088	Arvicola amphibius	unlisted	19	9	20	797567444	0.023822436764357198
+Wxiamen	unknown	unknown	plant	genus	4235	Lactuca	unlisted	18	11	20	32063863	0.5613796441183646
+Wxiamen	unknown	unknown	mammal	subfamily	9963	Caprinae	unlisted	18	8	20	32063863	0.5613796441183646
+england	unknown	unknown	mammal	subfamily	9528	Cercopithecinae	unlisted	18	8	20	797567444	0.02256862430307524
+england	unknown	unknown	mammal	genus	9977	Ochotona	unlisted	18	10	20	797567444	0.02256862430307524
+england	unknown	unknown	mammal	family	9632	Ursidae	unlisted	18	10	20	797567444	0.02256862430307524
+Wxiamen	unknown	unknown	mammal	suborder	1963758	Myomorpha	unlisted	17	12	20	32063863	0.5301918861117888
+Wxiamen	unknown	unknown	mammal	species	191870	Gracilinanus agilis	unlisted	17	11	20	32063863	0.5301918861117888
+england	unknown	unknown	mammal	species	9261	Tachyglossus aculeatus	unlisted	17	7	20	797567444	0.02131481184179328
+england	unknown	unknown	mammal	subfamily	169418	Mustelinae	unlisted	17	7	20	797567444	0.02131481184179328
+england	unknown	unknown	plant	tribe	163742	Trifolieae	unlisted	17	3	20	797567444	0.02131481184179328
+england	unknown	unknown	mammal	species	269649	Chionomys nivalis	unlisted	17	8	20	797567444	0.02131481184179328
+england	unknown	unknown	mammal	family	9577	Hylobatidae	unlisted	17	9	20	797567444	0.02131481184179328
+england	unknown	unknown	mammal	species	51338	Castor canadensis	unlisted	17	10	20	797567444	0.02131481184179328
+england	unknown	unknown	mammal	species	439328	Giraffa tippelskirchi	unlisted	17	7	20	797567444	0.02131481184179328
+Wxiamen	unknown	unknown	plant	genus	4418	Nymphaea	unlisted	16	9	20	32063863	0.49900412810521305
+Wxiamen	unknown	unknown	plant	clade	4734	commelinids	unlisted	16	9	20	32063863	0.49900412810521305
+Wxiamen	unknown	unknown	mammal	family	10066	Muridae	unlisted	16	10	20	32063863	0.49900412810521305
+Wxiamen	unknown	unknown	mammal	family	9608	Canidae	unlisted	16	9	20	32063863	0.49900412810521305
+Wxiamen	unknown	unknown	mammal	subfamily	39087	Arvicolinae	unlisted	16	8	20	32063863	0.49900412810521305
+Wxiamen	unknown	unknown	plant	genus	72171	Ziziphus	unlisted	16	5	20	32063863	0.49900412810521305
+england	unknown	unknown	plant	genus	71323	Camelina	unlisted	16	7	20	797567444	0.020060999380511323
+england	unknown	unknown	mammal	species	9483	Callithrix jacchus	unlisted	16	9	20	797567444	0.020060999380511323
+england	unknown	unknown	mammal	suborder	376911	Strepsirrhini	unlisted	16	7	20	797567444	0.020060999380511323
+england	unknown	unknown	mammal	genus	92650	Macrotis	unlisted	16	9	20	797567444	0.020060999380511323
+england	unknown	unknown	mammal	species	30532	Dama dama	unlisted	16	2	20	797567444	0.020060999380511323
+Wxiamen	unknown	unknown	mammal	infraorder	9721	Cetacea	unlisted	15	11	20	32063863	0.4678163700986372
+Wxiamen	unknown	unknown	plant	genus	13817	Adiantum	unlisted	15	12	20	32063863	0.4678163700986372
+Wxiamen	unknown	unknown	mammal	species	51338	Castor canadensis	unlisted	15	10	20	32063863	0.4678163700986372
+Wxiamen	unknown	unknown	mammal	species	33562	Dromiciops gliroides	unlisted	15	10	20	32063863	0.4678163700986372
+Wxiamen	unknown	unknown	plant	genus	3603	Vitis	unlisted	15	9	20	32063863	0.4678163700986372
+Wxiamen	unknown	unknown	mammal	genus	9625	Vulpes	unlisted	15	11	20	32063863	0.4678163700986372
+england	unknown	unknown	mammal	species	52113	Mesoplodon mirus	unlisted	15	4	20	797567444	0.018807186919229366
+england	unknown	unknown	mammal	species	27679	Saimiri boliviensis	unlisted	15	4	20	797567444	0.018807186919229366
+england	unknown	unknown	mammal	genus	9625	Vulpes	unlisted	15	5	20	797567444	0.018807186919229366
+england	unknown	unknown	mammal	species	9833	Hippopotamus amphibius	unlisted	15	6	20	797567444	0.018807186919229366
+england	unknown	unknown	plant	family	1525212	Bathycoccaceae	unlisted	15	6	20	797567444	0.018807186919229366
+england	unknown	unknown	mammal	species	10047	Meriones unguiculatus	unlisted	15	5	20	797567444	0.018807186919229366
+england	unknown	unknown	mammal	genus	9539	Macaca	unlisted	15	5	20	797567444	0.018807186919229366
+england	unknown	unknown	plant	genus	397391	Malania	unlisted	15	9	20	797567444	0.018807186919229366
+england	unknown	unknown	mammal	family	55153	Sciuridae	unlisted	15	10	20	797567444	0.018807186919229366
+Wxiamen	unknown	unknown	mammal	family	337677	Cricetidae	unlisted	14	10	20	32063863	0.4366286120920614
+Wxiamen	unknown	unknown	plant	family	3650	Cucurbitaceae	unlisted	14	8	20	32063863	0.4366286120920614
+Wxiamen	unknown	unknown	plant	subfamily	1699513	Myrtoideae	unlisted	14	8	20	32063863	0.4366286120920614
+england	unknown	unknown	mammal	species	109481	Myotis nattereri	unlisted	14	4	20	797567444	0.01755337445794741
+england	unknown	unknown	mammal	species	9704	Zalophus californianus	unlisted	14	7	20	797567444	0.01755337445794741
+england	unknown	unknown	plant	genus	3484	Humulus	unlisted	14	8	20	797567444	0.01755337445794741
+england	unknown	unknown	mammal	species	9978	Ochotona princeps	unlisted	14	12	20	797567444	0.01755337445794741
+england	unknown	unknown	mammal	species	98922	Myotis daubentonii	unlisted	14	4	20	797567444	0.01755337445794741
+england	unknown	unknown	plant	tribe	1003877	Benincaseae	unlisted	14	4	20	797567444	0.01755337445794741
+england	unknown	unknown	plant	genus	13402	Carya	unlisted	14	7	20	797567444	0.01755337445794741
+Wxiamen	unknown	unknown	plant	genus	3052	Chlamydomonas	unlisted	13	4	20	32063863	0.4054408540854856
+Wxiamen	unknown	unknown	mammal	species	9305	Sarcophilus harrisii	unlisted	13	11	20	32063863	0.4054408540854856
+Wxiamen	unknown	unknown	mammal	parvorder	9722	Odontoceti	unlisted	13	8	20	32063863	0.4054408540854856
+england	unknown	unknown	plant	genus	3402	Magnolia	unlisted	13	5	20	797567444	0.016299561996665452
+england	unknown	unknown	plant	genus	13330	Akebia	unlisted	13	8	20	797567444	0.016299561996665452
+england	unknown	unknown	plant	genus	3980	Hevea	unlisted	13	6	20	797567444	0.016299561996665452
+england	unknown	unknown	plant	subtribe	1477611	Didymocarpinae	unlisted	13	2	20	797567444	0.016299561996665452
+england	unknown	unknown	plant	species	74649	Rosa chinensis	unlisted	13	1	20	797567444	0.016299561996665452
+Wxiamen	unknown	unknown	mammal	genus	9611	Canis	unlisted	12	6	20	32063863	0.3742530960789098
+Wxiamen	unknown	unknown	plant	genus	3633	Gossypium	unlisted	12	6	20	32063863	0.3742530960789098
+Wxiamen	unknown	unknown	plant	genus	3853	Lathyrus	unlisted	12	9	20	32063863	0.3742530960789098
+Wxiamen	unknown	unknown	mammal	family	9780	Elephantidae	unlisted	12	9	20	32063863	0.3742530960789098
+england	unknown	unknown	mammal	species	59479	Rhinolophus ferrumequinum	unlisted	12	5	20	797567444	0.015045749535383493
+england	unknown	unknown	mammal	species	37032	Suricata suricatta	unlisted	12	6	20	797567444	0.015045749535383493
+england	unknown	unknown	mammal	species	76772	Callospermophilus lateralis	unlisted	12	6	20	797567444	0.015045749535383493
+england	unknown	unknown	mammal	order	9975	Lagomorpha	unlisted	12	6	20	797567444	0.015045749535383493
+england	unknown	unknown	mammal	species	29065	Martes martes	unlisted	12	7	20	797567444	0.015045749535383493
+england	unknown	unknown	mammal	subfamily	34878	Cervinae	unlisted	12	6	20	797567444	0.015045749535383493
+england	unknown	unknown	plant	genus	102210	Benincasa	unlisted	12	7	20	797567444	0.015045749535383493
+england	unknown	unknown	mammal	order	9787	Perissodactyla	unlisted	12	6	20	797567444	0.015045749535383493
+england	unknown	unknown	plant	genus	199091	Henckelia	unlisted	12	6	20	797567444	0.015045749535383493
+england	unknown	unknown	plant	genus	4346	Rhododendron	unlisted	12	6	20	797567444	0.015045749535383493
+Wxiamen	unknown	unknown	mammal	species	51337	Jaculus jaculus	unlisted	11	9	20	32063863	0.34306533807233397
+Wxiamen	unknown	unknown	mammal	species	110931	Cynocephalus volans	unlisted	11	8	20	32063863	0.34306533807233397
+Wxiamen	unknown	unknown	mammal	genus	10040	Peromyscus	unlisted	11	7	20	32063863	0.34306533807233397
+Wxiamen	unknown	unknown	mammal	genus	9973	Manis	unlisted	11	6	20	32063863	0.34306533807233397
+Wxiamen	unknown	unknown	mammal	species	13151	Micromys minutus	unlisted	11	7	20	32063863	0.34306533807233397
+Wxiamen	unknown	unknown	mammal	family	9527	Cercopithecidae	unlisted	11	9	20	32063863	0.34306533807233397
+Wxiamen	unknown	unknown	plant	genus	4650	Zingiber	unlisted	11	9	20	32063863	0.34306533807233397
+Wxiamen	unknown	unknown	mammal	species	13616	Monodelphis domestica	unlisted	11	9	20	32063863	0.34306533807233397
+Wxiamen	unknown	unknown	mammal	species	447135	Myodes glareolus	unlisted	11	8	20	32063863	0.34306533807233397
+Wxiamen	unknown	unknown	mammal	species	9361	Dasypus novemcinctus	unlisted	11	9	20	32063863	0.34306533807233397
+Wxiamen	unknown	unknown	mammal	family	9431	Vespertilionidae	unlisted	11	7	20	32063863	0.34306533807233397
+england	unknown	unknown	mammal	species	89673	Phyllostomus discolor	unlisted	11	5	20	797567444	0.013791937074101535
+england	unknown	unknown	plant	genus	3867	Lotus	unlisted	11	4	20	797567444	0.013791937074101535
+england	unknown	unknown	mammal	species	9593	Gorilla gorilla	unlisted	11	3	20	797567444	0.013791937074101535
+england	unknown	unknown	mammal	species	48708	Mesoplodon densirostris	unlisted	11	3	20	797567444	0.013791937074101535
+england	unknown	unknown	mammal	species	10117	Rattus rattus	unlisted	11	5	20	797567444	0.013791937074101535
+england	unknown	unknown	mammal	species	39082	Muscardinus avellanarius	unlisted	11	6	20	797567444	0.013791937074101535
+england	unknown	unknown	mammal	species	9258	Ornithorhynchus anatinus	unlisted	11	9	20	797567444	0.013791937074101535
+england	unknown	unknown	plant	order	3524	Caryophyllales	unlisted	11	7	20	797567444	0.013791937074101535
+england	unknown	unknown	plant	subfamily	171637	Amygdaloideae	unlisted	11	9	20	797567444	0.013791937074101535
+england	unknown	unknown	mammal	genus	9836	Camelus	unlisted	11	10	20	797567444	0.013791937074101535
+england	unknown	unknown	plant	order	4069	Solanales	unlisted	11	3	20	797567444	0.013791937074101535
+england	unknown	unknown	mammal	species	9711	Halichoerus grypus	unlisted	11	8	20	797567444	0.013791937074101535
+england	unknown	unknown	mammal	species	9999	Urocitellus parryii	unlisted	11	5	20	797567444	0.013791937074101535
+england	unknown	unknown	mammal	order	9255	Monotremata	unlisted	11	3	20	797567444	0.013791937074101535
+Wxiamen	unknown	unknown	plant	subclass	1437197	Petrosaviidae	unlisted	10	6	20	32063863	0.31187758006575816
+Wxiamen	unknown	unknown	mammal	genus	10001	Sciurus	unlisted	10	7	20	32063863	0.31187758006575816
+Wxiamen	unknown	unknown	plant	genus	3660	Cucurbita	unlisted	10	5	20	32063863	0.31187758006575816
+Wxiamen	unknown	unknown	mammal	family	9655	Mustelidae	unlisted	10	7	20	32063863	0.31187758006575816
+Wxiamen	unknown	unknown	mammal	family	9850	Cervidae	unlisted	10	7	20	32063863	0.31187758006575816
+Wxiamen	unknown	unknown	mammal	species	92651	Macrotis lagotis	unlisted	10	7	20	32063863	0.31187758006575816
+Wxiamen	unknown	unknown	plant	genus	3746	Fragaria	unlisted	10	5	20	32063863	0.31187758006575816
+Wxiamen	unknown	unknown	mammal	family	9895	Bovidae	unlisted	10	7	20	32063863	0.31187758006575816
+Wxiamen	unknown	unknown	mammal	family	9681	Felidae	unlisted	10	8	20	32063863	0.31187758006575816
+england	unknown	unknown	plant	genus	178132	Rhodamnia	unlisted	10	4	20	797567444	0.012538124612819578
+england	unknown	unknown	mammal	species	9657	Lutra lutra	unlisted	10	5	20	797567444	0.012538124612819578
+england	unknown	unknown	mammal	order	9397	Chiroptera	unlisted	10	6	20	797567444	0.012538124612819578
+england	unknown	unknown	mammal	genus	9374	Talpa	unlisted	10	6	20	797567444	0.012538124612819578
+england	unknown	unknown	mammal	species	59482	Saccopteryx bilineata	unlisted	10	5	20	797567444	0.012538124612819578
+england	unknown	unknown	plant	order	4618	Zingiberales	unlisted	10	3	20	797567444	0.012538124612819578
+england	unknown	unknown	plant	order	232378	Proteales	unlisted	10	4	20	797567444	0.012538124612819578
+england	unknown	unknown	plant	genus	4119	Ipomoea	unlisted	10	5	20	797567444	0.012538124612819578
+Wxiamen	unknown	unknown	mammal	species	68408	Moschus berezovskii	unlisted	9	7	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	mammal	species	55149	Sciurus vulgaris	unlisted	9	6	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	plant	genus	3749	Malus	unlisted	9	6	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	mammal	species	9301	Sminthopsis crassicaudata	unlisted	9	8	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	plant	genus	4512	Hordeum	unlisted	9	9	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	mammal	species	61156	Arvicanthis niloticus	unlisted	9	7	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	plant	genus	48772	Primulina	unlisted	9	9	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	mammal	order	9397	Chiroptera	unlisted	9	7	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	mammal	family	55153	Sciuridae	unlisted	9	6	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	mammal	genus	59481	Saccopteryx	unlisted	9	7	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	mammal	species	9315	Notamacropus eugenii	unlisted	9	7	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	plant	clade	2231382	NPAAA clade	unlisted	9	7	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	plant	genus	4231	Helianthus	unlisted	9	7	20	32063863	0.2806898220591823
+Wxiamen	unknown	unknown	mammal	genus	9596	Pan	unlisted	9	4	20	32063863	0.2806898220591823
+england	unknown	unknown	plant	subfamily	102804	Asteroideae	unlisted	9	4	20	797567444	0.01128431215153762
+england	unknown	unknown	plant	genus	3820	Cajanus	unlisted	9	6	20	797567444	0.01128431215153762
+england	unknown	unknown	plant	genus	4264	Cynara	unlisted	9	4	20	797567444	0.01128431215153762
+england	unknown	unknown	mammal	order	9362	Eulipotyphla	unlisted	9	5	20	797567444	0.01128431215153762
+england	unknown	unknown	mammal	species	452646	Neogale vison	unlisted	9	5	20	797567444	0.01128431215153762
+england	unknown	unknown	plant	genus	99568	Curcuma	unlisted	9	6	20	797567444	0.01128431215153762
+england	unknown	unknown	mammal	species	36239	Mustela nivalis	unlisted	9	6	20	797567444	0.01128431215153762
+england	unknown	unknown	mammal	genus	9682	Felis	unlisted	9	3	20	797567444	0.01128431215153762
+england	unknown	unknown	mammal	family	9756	Ziphiidae	unlisted	9	5	20	797567444	0.01128431215153762
+england	unknown	unknown	mammal	genus	9377	Suncus	unlisted	9	7	20	797567444	0.01128431215153762
+england	unknown	unknown	mammal	genus	9980	Lepus	unlisted	9	6	20	797567444	0.01128431215153762
+england	unknown	unknown	mammal	subfamily	126287	Didelphinae	unlisted	9	5	20	797567444	0.01128431215153762
+Wxiamen	unknown	unknown	mammal	species	9983	Lepus europaeus	unlisted	8	5	20	32063863	0.24950206405260653
+Wxiamen	unknown	unknown	mammal	species	48850	Tamandua tetradactyla	unlisted	8	6	20	32063863	0.24950206405260653
+Wxiamen	unknown	unknown	mammal	species	9365	Erinaceus europaeus	unlisted	8	7	20	32063863	0.24950206405260653
+Wxiamen	unknown	unknown	mammal	species	38775	Antechinus flavipes	unlisted	8	7	20	32063863	0.24950206405260653
+Wxiamen	unknown	unknown	mammal	species	37032	Suricata suricatta	unlisted	8	8	20	32063863	0.24950206405260653
+Wxiamen	unknown	unknown	mammal	species	591936	Piliocolobus tephrosceles	unlisted	8	6	20	32063863	0.24950206405260653
+Wxiamen	unknown	unknown	plant	tribe	147389	Triticeae	unlisted	8	7	20	32063863	0.24950206405260653
+Wxiamen	unknown	unknown	plant	genus	178132	Rhodamnia	unlisted	8	6	20	32063863	0.24950206405260653
+Wxiamen	unknown	unknown	plant	genus	3754	Prunus	unlisted	8	5	20	32063863	0.24950206405260653
+england	unknown	unknown	mammal	species	10029	Cricetulus griseus	unlisted	8	3	20	797567444	0.010030499690255662
+england	unknown	unknown	plant	genus	23461	Mangifera	unlisted	8	3	20	797567444	0.010030499690255662
+england	unknown	unknown	plant	genus	48230	Dryas	unlisted	8	5	20	797567444	0.010030499690255662
+england	unknown	unknown	mammal	species	60746	Acomys russatus	unlisted	8	5	20	797567444	0.010030499690255662
+england	unknown	unknown	other_vertebrate	species	9103	Meleagris gallopavo	turkey	8	6	20	797567444	0.010030499690255662
+england	unknown	unknown	plant	genus	3482	Cannabis	unlisted	8	5	20	797567444	0.010030499690255662
+england	unknown	unknown	mammal	species	55149	Sciurus vulgaris	unlisted	8	5	20	797567444	0.010030499690255662
+england	unknown	unknown	plant	genus	3982	Manihot	unlisted	8	5	20	797567444	0.010030499690255662
+england	unknown	unknown	mammal	genus	13615	Monodelphis	unlisted	8	2	20	797567444	0.010030499690255662
+england	unknown	unknown	mammal	genus	9658	Martes	unlisted	8	4	20	797567444	0.010030499690255662
+england	unknown	unknown	mammal	genus	38667	Onychomys	unlisted	8	6	20	797567444	0.010030499690255662
+england	unknown	unknown	plant	tribe	721789	Potentilleae	unlisted	8	5	20	797567444	0.010030499690255662
+england	unknown	unknown	mammal	species	43179	Ictidomys tridecemlineatus	unlisted	8	4	20	797567444	0.010030499690255662
+england	unknown	unknown	mammal	genus	9379	Sorex	unlisted	8	4	20	797567444	0.010030499690255662
+Wxiamen	unknown	unknown	mammal	species	27675	Choloepus didactylus	unlisted	7	4	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	mammal	species	9430	Desmodus rotundus	unlisted	7	4	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	plant	clade	359160	BOP clade	unlisted	7	5	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	plant	clade	4447	Liliopsida	unlisted	7	5	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	mammal	species	39082	Muscardinus avellanarius	unlisted	7	7	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	mammal	genus	9432	Miniopterus	unlisted	7	6	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	mammal	species	30640	Sciurus carolinensis	unlisted	7	6	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	plant	genus	21880	Salvia	unlisted	7	7	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	mammal	species	60746	Acomys russatus	unlisted	7	6	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	plant	genus	4554	Setaria	unlisted	7	5	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	plant	genus	4044	Apium	unlisted	7	7	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	plant	genus	4539	Panicum	unlisted	7	6	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	plant	genus	24646	Lycium	unlisted	7	7	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	mammal	species	9375	Talpa europaea	unlisted	7	3	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	mammal	species	94439	Tenrec ecaudatus	unlisted	7	5	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	mammal	species	9978	Ochotona princeps	unlisted	7	5	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	mammal	species	89399	Rhinolophus sinicus	unlisted	7	5	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	mammal	species	10117	Rattus rattus	unlisted	7	6	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	plant	genus	3573	Silene	unlisted	7	6	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	mammal	species	27679	Saimiri boliviensis	unlisted	7	6	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	plant	clade	2233839	IRL clade	unlisted	7	5	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	plant	tribe	721813	Maleae	unlisted	7	5	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	mammal	genus	9918	Bubalus	unlisted	7	6	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	plant	genus	4329	Macadamia	unlisted	7	6	20	32063863	0.2183143060460307
+Wxiamen	unknown	unknown	plant	tribe	1003877	Benincaseae	unlisted	7	4	20	32063863	0.2183143060460307
+england	unknown	unknown	mammal	genus	10049	Arvicola	unlisted	7	3	20	797567444	0.008776687228973705
+england	unknown	unknown	mammal	species	30608	Microcebus murinus	unlisted	7	4	20	797567444	0.008776687228973705
+england	unknown	unknown	plant	genus	41574	Erigeron	unlisted	7	4	20	797567444	0.008776687228973705
+england	unknown	unknown	mammal	genus	9300	Sminthopsis	unlisted	7	2	20	797567444	0.008776687228973705
+england	unknown	unknown	mammal	species	77218	Rhinolophus hipposideros	unlisted	7	5	20	797567444	0.008776687228973705
+england	unknown	unknown	mammal	genus	9656	Lutra	unlisted	7	4	20	797567444	0.008776687228973705
+england	unknown	unknown	mammal	genus	9336	Trichosurus	unlisted	7	5	20	797567444	0.008776687228973705
+england	unknown	unknown	mammal	genus	447134	Myodes	unlisted	7	5	20	797567444	0.008776687228973705
+england	unknown	unknown	mammal	species	13151	Micromys minutus	unlisted	7	4	20	797567444	0.008776687228973705
+england	unknown	unknown	plant	family	3977	Euphorbiaceae	unlisted	7	2	20	797567444	0.008776687228973705
+england	unknown	unknown	plant	genus	3564	Amaranthus	unlisted	7	3	20	797567444	0.008776687228973705
+england	unknown	unknown	mammal	species	42410	Peromyscus eremicus	unlisted	7	5	20	797567444	0.008776687228973705
+england	unknown	unknown	mammal	genus	2902005	Neogale	unlisted	7	3	20	797567444	0.008776687228973705
+Wxiamen	unknown	unknown	plant	genus	13450	Corylus	unlisted	6	3	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	suborder	2653789	Whippomorpha	unlisted	6	4	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	species	42410	Peromyscus eremicus	unlisted	6	4	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	plant	genus	125764	Rutidosis	unlisted	6	4	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	plant	genus	13402	Carya	unlisted	6	4	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	subfamily	126287	Didelphinae	unlisted	6	5	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	suborder	33553	Sciuromorpha	unlisted	6	5	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	species	9337	Trichosurus vulpecula	unlisted	6	6	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	species	412090	Pipistrellus hanaki	unlisted	6	5	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	species	77218	Rhinolophus hipposideros	unlisted	6	5	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	plant	tribe	163743	Fabeae	unlisted	6	5	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	plant	genus	397391	Malania	unlisted	6	3	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	genus	9935	Ovis	unlisted	6	5	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	genus	9836	Camelus	unlisted	6	4	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	plant	tribe	981071	Brassiceae	unlisted	6	3	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	genus	9822	Sus	pig genus	6	4	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	plant	genus	4520	Lolium	unlisted	6	5	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	genus	49442	Rhinolophus	unlisted	6	6	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	plant	tribe	163735	Phaseoleae	unlisted	6	6	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	species	143292	Manis pentadactyla	unlisted	6	4	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	species	9483	Callithrix jacchus	unlisted	6	5	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	mammal	family	9803	Rhinocerotidae	unlisted	6	4	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	plant	genus	3558	Chenopodium	unlisted	6	5	20	32063863	0.1871265480394549
+Wxiamen	unknown	unknown	plant	species	3760	Prunus persica	peach	6	1	20	32063863	0.1871265480394549
+england	unknown	unknown	mammal	genus	27605	Eubalaena	unlisted	6	2	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	species	41426	Phacochoerus africanus	unlisted	6	3	20	797567444	0.007522874767691747
+england	unknown	unknown	plant	genus	4480	Aegilops	unlisted	6	3	20	797567444	0.007522874767691747
+england	unknown	unknown	plant	genus	3725	Raphanus	unlisted	6	4	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	species	36723	Mustela erminea	unlisted	6	3	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	family	9445	Lemuridae	unlisted	6	4	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	species	79684	Microtus ochrogaster	unlisted	6	5	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	suborder	33553	Sciuromorpha	unlisted	6	5	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	species	68724	Canis aureus	unlisted	6	6	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	species	9694	Panthera tigris	unlisted	6	4	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	genus	9469	Nycticebus	unlisted	6	3	20	797567444	0.007522874767691747
+england	unknown	unknown	plant	genus	3826	Cicer	unlisted	6	3	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	species	30538	Vicugna pacos	unlisted	6	5	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	species	9783	Elephas maximus	unlisted	6	2	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	genus	9832	Hippopotamus	unlisted	6	4	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	species	9925	Capra hircus	goat	6	4	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	species	89462	Bubalus bubalis	unlisted	6	3	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	subfamily	9569	Colobinae	unlisted	6	3	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	genus	27671	Pipistrellus	unlisted	6	4	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	genus	37028	Prionailurus	unlisted	6	5	20	797567444	0.007522874767691747
+england	unknown	unknown	mammal	genus	9741	Phocoena	unlisted	6	4	20	797567444	0.007522874767691747
+Wxiamen	unknown	unknown	mammal	species	42254	Sorex araneus	unlisted	5	3	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	plant	clade	91836	malvids	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	plant	subfamily	147369	Panicoideae	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	subfamily	338152	Felinae	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	plant	genus	71323	Camelina	unlisted	5	4	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	plant	genus	3468	Papaver	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	family	9835	Camelidae	unlisted	5	4	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	species	27615	Kogia breviceps	unlisted	5	4	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	plant	phylum	3041	Chlorophyta	unlisted	5	4	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	plant	genus	35939	Impatiens	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	species	10029	Cricetulus griseus	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	genus	9639	Ursus	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	subfamily	9528	Cercopithecinae	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	species	9986	Oryctolagus cuniculus	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	species	9470	Nycticebus coucang	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	species	35658	Mastomys coucha	unlisted	5	4	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	plant	genus	62336	Miscanthus	unlisted	5	4	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	plant	family	4210	Asteraceae	unlisted	5	4	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	clade	3072905	Pinnipedia	unlisted	5	4	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	plant	genus	4145	Olea	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	order	9362	Eulipotyphla	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	species	89673	Phyllostomus discolor	unlisted	5	5	20	32063863	0.15593879003287908
+Wxiamen	unknown	unknown	mammal	species	83528	Acomys minous	unlisted	5	5	20	32063863	0.15593879003287908
+england	unknown	unknown	mammal	species	27606	Eubalaena glacialis	unlisted	5	2	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	species	46844	Leopardus geoffroyi	unlisted	5	2	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	species	9874	Odocoileus virginianus	unlisted	5	3	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	genus	9766	Balaenoptera	unlisted	5	3	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	superorder	9348	Xenarthra	unlisted	5	2	20	797567444	0.006269062306409789
+england	unknown	unknown	plant	genus	24646	Lycium	unlisted	5	4	20	797567444	0.006269062306409789
+england	unknown	unknown	plant	genus	3869	Lupinus	unlisted	5	4	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	genus	269648	Chionomys	unlisted	5	2	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	genus	10046	Meriones	unlisted	5	2	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	genus	9364	Erinaceus	unlisted	5	4	20	797567444	0.006269062306409789
+england	unknown	unknown	plant	family	3650	Cucurbitaceae	unlisted	5	5	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	subfamily	337963	Neotominae	unlisted	5	3	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	species	61622	Rhinopithecus roxellana	unlisted	5	4	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	species	61853	Nomascus leucogenys	unlisted	5	4	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	genus	9481	Callithrix	unlisted	5	4	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	species	9646	Ailuropoda melanoleuca	unlisted	5	4	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	species	9685	Felis catus	unlisted	5	3	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	species	68408	Moschus berezovskii	unlisted	5	3	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	genus	61153	Arvicanthis	unlisted	5	4	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	genus	29077	Cnephaeus	unlisted	5	3	20	797567444	0.006269062306409789
+england	unknown	unknown	plant	genus	4181	Sesamum	unlisted	5	3	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	species	42100	Phocoena sinus	unlisted	5	3	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	genus	9893	Giraffa	unlisted	5	3	20	797567444	0.006269062306409789
+england	unknown	unknown	plant	genus	3984	Mercurialis	unlisted	5	4	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	species	38669	Perognathus longimembris	unlisted	5	4	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	species	10058	Microtus pennsylvanicus	unlisted	5	5	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	genus	3371007	Eptesicus	unlisted	5	4	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	species	9796	Equus caballus	unlisted	5	3	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	genus	9422	Phyllostomus	unlisted	5	3	20	797567444	0.006269062306409789
+england	unknown	unknown	mammal	species	591936	Piliocolobus tephrosceles	unlisted	5	3	20	797567444	0.006269062306409789
+england	unknown	unknown	plant	species	42229	Prunus avium	unlisted	5	1	20	797567444	0.006269062306409789
+england	unknown	unknown	plant	species	89674	Lolium rigidum	unlisted	5	1	20	797567444	0.006269062306409789
+Wxiamen	unknown	unknown	mammal	suborder	376911	Strepsirrhini	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	species	10116	Rattus norvegicus	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	1502711	Erythranthe	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	species	61622	Rhinopithecus roxellana	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	species	10042	Peromyscus maniculatus	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	order	38820	Poales	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	13442	Coffea	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	family	9376	Soricidae	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	species	10041	Peromyscus leucopus	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	3640	Theobroma	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	3764	Rosa	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	species	9711	Halichoerus grypus	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	species	76772	Callospermophilus lateralis	unlisted	4	2	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	subfamily	337963	Neotominae	unlisted	4	2	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	family	4642	Zingiberaceae	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	102210	Benincasa	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	order	41945	Ericales	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	29587	Cibotium	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	genus	9859	Cervus	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	species	9886	Muntiacus reevesi	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	4181	Sesamum	unlisted	4	1	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	species	30608	Microcebus murinus	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	subfamily	171638	Rosoideae	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	3561	Spinacia	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	3904	Vicia	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	51952	Elaeis	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	species	79684	Microtus ochrogaster	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	41574	Erigeron	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	species	109475	Suncus etruscus	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	genus	9422	Phyllostomus	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	4672	Dioscorea	unlisted	4	4	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	genus	9599	Pongo	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	genus	4640	Musa	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	plant	clade	2231393	50 kb inversion clade	unlisted	4	3	20	32063863	0.12475103202630326
+Wxiamen	unknown	unknown	mammal	species	9833	Hippopotamus amphibius	unlisted	4	2	20	32063863	0.12475103202630326
+england	unknown	unknown	mammal	genus	9357	Choloepus	unlisted	4	2	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	clade	3072905	Pinnipedia	unlisted	4	2	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	species	9733	Orcinus orca	unlisted	4	3	20	797567444	0.005015249845127831
+england	unknown	unknown	plant	subfamily	1699513	Myrtoideae	unlisted	4	4	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	species	9447	Lemur catta	unlisted	4	3	20	797567444	0.005015249845127831
+england	unknown	unknown	plant	genus	4557	Sorghum	unlisted	4	2	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	species	27615	Kogia breviceps	unlisted	4	3	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	species	9755	Physeter macrocephalus	unlisted	4	3	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	species	10041	Peromyscus leucopus	unlisted	4	4	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	suborder	2653789	Whippomorpha	unlisted	4	4	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	species	9696	Puma concolor	unlisted	4	4	20	797567444	0.005015249845127831
+england	unknown	unknown	plant	tribe	163735	Phaseoleae	unlisted	4	3	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	species	61383	Lynx canadensis	unlisted	4	2	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	genus	9429	Desmodus	unlisted	4	3	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	species	77151	Mustela nigripes	unlisted	4	2	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	species	34865	Capricornis sumatraensis	unlisted	4	3	20	797567444	0.005015249845127831
+england	unknown	unknown	plant	genus	3746	Fragaria	unlisted	4	3	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	species	27610	Lagenorhynchus albirostris	unlisted	4	2	20	797567444	0.005015249845127831
+england	unknown	unknown	mammal	species	249018	Saccopteryx leptura	unlisted	4	1	20	797567444	0.005015249845127831
+Wxiamen	unknown	unknown	mammal	species	61452	Neofelis nebulosa	unlisted	3	2	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	genus	9539	Macaca	unlisted	3	2	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	family	9498	Cebidae	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	suborder	379583	Feliformia	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	9940	Ovis aries	sheep	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	family	9726	Delphinidae	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	genus	9665	Mustela	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	439328	Giraffa tippelskirchi	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	family	9632	Ursidae	unlisted	3	2	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	38674	Onychomys torridus	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	9593	Gorilla gorilla	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	suborder	1963757	Castorimorpha	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	10047	Meriones unguiculatus	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	10129	Apodemus sylvaticus	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	10058	Microtus pennsylvanicus	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	plant	family	3503	Fagaceae	unlisted	3	2	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	plant	genus	3511	Quercus	unlisted	3	2	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	plant	subfamily	1307796	Chenopodioideae	unlisted	3	2	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	plant	genus	3689	Populus	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	9974	Manis javanica	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	9261	Tachyglossus aculeatus	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	plant	order	3744	Rosales	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	order	9787	Perissodactyla	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	41426	Phacochoerus africanus	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	plant	genus	15745	Phragmites	unlisted	3	2	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	9997	Spermophilus citellus	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	3371016	Cnephaeus nilssonii	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	plant	genus	21019	Castanea	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	plant	genus	4038	Daucus	unlisted	3	2	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	9755	Physeter macrocephalus	unlisted	3	2	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	superorder	311790	Afrotheria	unlisted	3	1	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	genus	9434	Myotis	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	plant	genus	13492	Diospyros	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	subfamily	338153	Pantherinae	unlisted	3	2	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	29065	Martes martes	unlisted	3	2	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	93162	Marmota flaviventris	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	mammal	species	9612	Canis lupus	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	plant	genus	3554	Beta	unlisted	3	3	20	32063863	0.09356327401972744
+Wxiamen	unknown	unknown	plant	genus	3484	Humulus	unlisted	3	3	20	32063863	0.09356327401972744
+england	unknown	unknown	mammal	genus	9753	Physeter	unlisted	3	2	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	genus	13150	Micromys	unlisted	3	2	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	species	3371109	Leucopleurus acutus	unlisted	3	2	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	species	61862	Plecotus auritus	unlisted	3	2	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	species	9433	Miniopterus schreibersii	unlisted	3	2	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	species	9612	Canis lupus	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	genus	48867	Jaculus	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	species	9601	Pongo abelii	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	species	9767	Balaenoptera acutorostrata	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	species	48745	Mesoplodon bidens	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	genus	542827	Rhinopithecus	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	species	9805	Diceros bicornis	unlisted	3	2	20	797567444	0.0037614373838458733
+england	unknown	unknown	plant	genus	54940	Hakea	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	species	9974	Manis javanica	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	genus	33561	Dromiciops	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	genus	9703	Zalophus	unlisted	3	2	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	genus	3371041	Leucopleurus	unlisted	3	2	20	797567444	0.0037614373838458733
+england	unknown	unknown	plant	clade	2233838	Hologalegina	unlisted	3	2	20	797567444	0.0037614373838458733
+england	unknown	unknown	plant	family	3629	Malvaceae	unlisted	3	2	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	family	9750	Physeteridae	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	species	60711	Chlorocebus sabaeus	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	plant	genus	22662	Punica	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	genus	39081	Muscardinus	unlisted	3	3	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	genus	9282	Antechinus	unlisted	3	2	20	797567444	0.0037614373838458733
+england	unknown	unknown	mammal	family	9376	Soricidae	unlisted	3	2	20	797567444	0.0037614373838458733
+Wxiamen	unknown	unknown	plant	genus	3980	Hevea	unlisted	2	1	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	98922	Myotis daubentonii	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	10093	Mus pahari	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	family	9415	Phyllostomidae	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	9906	Bos javanicus	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	9258	Ornithorhynchus anatinus	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	9704	Zalophus californianus	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	9601	Pongo abelii	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	32536	Acinonyx jubatus	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	superorder	9348	Xenarthra	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	order	9255	Monotremata	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	subfamily	169418	Mustelinae	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	genus	9741	Phocoena	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	37174	Ovis canadensis	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	family	3977	Euphorbiaceae	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	subfamily	3410119	Monachinae	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	9838	Camelus dromedarius	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	family	9709	Phocidae	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	9646	Ailuropoda melanoleuca	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	30532	Dama dama	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	order	3524	Caryophyllales	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	9874	Odocoileus virginianus	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	43179	Ictidomys tridecemlineatus	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	genus	3482	Cannabis	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	37181	Budorcas taxicolor	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	genus	13823	Lygodium	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	clade	91882	campanulids	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	tribe	235880	Acalypheae	unlisted	2	1	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	genus	4119	Ipomoea	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	34865	Capricornis sumatraensis	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	30538	Vicugna pacos	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	859984	Eulemur rufifrons	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	genus	48230	Dryas	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	order	4143	Lamiales	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	1047088	Arvicola amphibius	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	52113	Mesoplodon mirus	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	subfamily	9569	Colobinae	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	genus	4685	Asparagus	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	genus	4346	Rhododendron	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	249018	Saccopteryx leptura	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	36239	Mustela nivalis	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	family	9979	Leporidae	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	subclass	1521262	Polypodiidae	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	genus	3990	Euphorbia	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	genus	3441	Coptis	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	subfamily	147368	Pooideae	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	species	60711	Chlorocebus sabaeus	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	family	16714	Juglandaceae	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	mammal	order	9975	Lagomorpha	unlisted	2	1	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	subfamily	171637	Amygdaloideae	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	genus	3867	Lotus	unlisted	2	2	20	32063863	0.06237551601315163
+Wxiamen	unknown	unknown	plant	genus	3877	Medicago	unlisted	2	1	20	32063863	0.06237551601315163
+england	unknown	unknown	plant	subfamily	235631	Crotonoideae	unlisted	2	1	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	species	9643	Ursus americanus	unlisted	2	1	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	9260	Tachyglossus	unlisted	2	1	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	9360	Dasypus	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	1960649	Notamacropus	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	9446	Lemur	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	46841	Leopardus	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	species	9555	Papio anubis	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	9984	Oryctolagus	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	325166	Symphalangus	unlisted	2	1	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	37031	Suricata	unlisted	2	1	20	797567444	0.0025076249225639154
+england	unknown	unknown	plant	genus	3846	Glycine	unlisted	2	1	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	9520	Saimiri	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	plant	order	41937	Sapindales	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	species	9590	Symphalangus syndactylus	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	family	9498	Cebidae	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	37442	Perognathus	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	9922	Capra	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	9257	Ornithorhynchus	unlisted	2	1	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	1141637	Callospermophilus	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	species	89248	Equus quagga	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	species	9838	Camelus dromedarius	unlisted	2	1	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	species	3119969	Bubalus kerabau	unlisted	2	1	20	797567444	0.0025076249225639154
+england	unknown	unknown	plant	genus	3648	Carica	unlisted	2	1	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	superorder	311790	Afrotheria	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	94438	Tenrec	unlisted	2	1	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	9751	Kogia	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	plant	genus	3131914	Argentina	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	species	61388	Prionailurus viverrinus	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	species	32536	Acinonyx jubatus	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	9456	Cynocephalus	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	68410	Moschus	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	10128	Apodemus	unlisted	2	1	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	species	29078	Eptesicus fuscus	unlisted	2	2	20	797567444	0.0025076249225639154
+england	unknown	unknown	mammal	genus	27609	Lagenorhynchus	unlisted	2	1	20	797567444	0.0025076249225639154
+Wxiamen	unknown	unknown	plant	family	4328	Proteaceae	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	61383	Lynx canadensis	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9666	Mustela lutreola	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9627	Vulpes vulpes	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9696	Puma concolor	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9925	Capra hircus	goat	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	3898	Trifolium	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	27610	Lagenorhynchus albirostris	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	order	3502	Fagales	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	family	3700	Brassicaceae	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	59479	Rhinolophus ferrumequinum	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9600	Pongo pygmaeus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9805	Diceros bicornis	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	genus	9658	Martes	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	54954	Telopea	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	22662	Punica	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9694	Panthera tigris	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9793	Equus asinus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	3701	Arabidopsis	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	3826	Cicer	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	genus	39081	Muscardinus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	infraorder	376915	Lemuriformes	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	32107	Dipteris	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	parvorder	9761	Mysticeti	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9807	Ceratotherium simum	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9771	Balaenoptera musculus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9999	Urocitellus parryii	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9764	Eschrichtius robustus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	3515	Alnus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	subfamily	235631	Crotonoideae	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9590	Symphalangus syndactylus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	38669	Perognathus longimembris	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	59482	Saccopteryx bilineata	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	4264	Cynara	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	3982	Manihot	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	452646	Neogale vison	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	29064	Panthera uncia	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	3869	Lupinus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	3402	Magnolia	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	54940	Hakea	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	genus	10067	Acomys	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	clade	147370	PACMAD clade	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	42100	Phocoena sinus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	subfamily	241778	Apioideae	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	order	948950	Pilosa	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	123484	Tripterygium	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9662	Meles meles	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	269649	Chionomys nivalis	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	order	4069	Solanales	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	36723	Mustela erminea	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	3932	Eucalyptus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	3984	Mercurialis	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	16718	Juglans	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	41874	Bathycoccus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	order	13792	Mamiellales	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	family	3563	Amaranthaceae	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	3371109	Leucopleurus acutus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	family	9445	Lemuridae	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	subfamily	34878	Cervinae	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9733	Orcinus orca	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	4480	Aegilops	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	46844	Leopardus geoffroyi	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9644	Ursus arctos	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	genus	9766	Balaenoptera	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	order	3646	Malpighiales	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	family	9577	Hylobatidae	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	3987	Ricinus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9913	Bos taurus	cattle	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9657	Lutra lutra	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	tribe	721789	Potentilleae	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9737	Stenella coeruleoalba	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	genus	13330	Akebia	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	other_vertebrate	species	9103	Meleagris gallopavo	turkey	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	genus	1960649	Notamacropus	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	plant	tribe	147429	Andropogoneae	unlisted	1	1	20	32063863	0.031187758006575816
+Wxiamen	unknown	unknown	mammal	species	9433	Miniopterus schreibersii	unlisted	1	1	20	32063863	0.031187758006575816
+england	unknown	unknown	mammal	genus	10028	Cricetulus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	291302	Miniopterus natalensis	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	37181	Budorcas taxicolor	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	9768	Balaenoptera borealis	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	9906	Bos javanicus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	27673	Plecotus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	48744	Hyperoodon ampullatus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	9822	Sus	pig genus	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	9782	Elephas	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	9871	Odocoileus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	591932	Piliocolobus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	plant	no rank	2291027	Salvia incertae sedis	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	9965	Capricornis	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	9793	Equus asinus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	82174	Pseudorca crassidens	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	392815	Chlorocebus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	83652	Grampus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	13149	Microcebus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	9554	Papio	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	plant	order	41944	Myrtales	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	9771	Balaenoptera musculus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	419612	Camelus ferus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	order	948950	Pilosa	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	9592	Gorilla	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	37029	Prionailurus bengalensis	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	plant	genus	3640	Theobroma	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	30539	Vicugna	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	30521	Bos grunniens	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	plant	genus	72171	Ziziphus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	9598	Pan troglodytes	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	54602	Macaca thibetana	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	146712	Puma	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	9666	Mustela lutreola	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	29088	Neomonachus schauinslandi	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	10042	Peromyscus maniculatus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	9992	Marmota	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	9600	Pongo pygmaeus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	9784	Loxodonta	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	9644	Ursus arctos	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	9597	Pan paniscus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	9867	Dama	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	species	9785	Loxodonta africana	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	9732	Orcinus	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	10184	Castor	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	family	9415	Phyllostomidae	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	1141640	Ictidomys	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	mammal	genus	9763	Eschrichtius	unlisted	1	1	20	797567444	0.0012538124612819577
+england	unknown	unknown	plant	genus	1502711	Erythranthe	unlisted	1	1	20	797567444	0.0012538124612819577

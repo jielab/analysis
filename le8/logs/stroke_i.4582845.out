@@ -1,0 +1,47 @@
+proxy_seek stroke_i (108778, 364) nested family folds 5 3
+Landmarks stroke_i dated_history {'mode': 'hospital_episode_records', 'aligned': 294585, 'excluded_icd': 'I63'}
+{'Y': 'stroke_i', 'kind': 'incident', 'role': 'secondary', 'n': 294585, 'horizon': 10.0, 'pgs_format': 'csx', 'provenance': 'unknown', 'pgs_overlap_unresolved': True, 'status': 'risk_complete', 'tail': 'complete', 'biom': 'ok', 'interaction_tests': 'screened', 'met': 'ok_without_YSP', 'flux_status': 'dated_history', 'number_models': 4}
+Saved /work/sph-huangj/analysis/le8/main/stroke_i
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b04u25b>
+Subject: Job 4582845: <le8.stroke_i> in cluster <qmhpc> Done
+
+Job <le8.stroke_i> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Fri Jan  1 20:22:05 2027
+Job was executed on host(s) <24*b04u25b>, in queue <38>, as user <sph-huangj> in cluster <qmhpc> at Fri Jan  1 20:22:07 2027
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/le8> was used as the working directory.
+Started at Fri Jan  1 20:22:07 2027
+Terminated at Fri Jan  1 20:28:51 2027
+Results reported at Fri Jan  1 20:28:51 2027
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+bash /work/sph-huangj/scripts/le8/le8.sh run --_worker stroke_i
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   1925.88 sec.
+    Max Memory :                                 8433 MB
+    Average Memory :                             1964.98 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                64
+    Run time :                                   401 sec.
+    Turnaround time :                            406 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/le8/logs/stroke_i.4582845.err> for stderr output of this job.
+

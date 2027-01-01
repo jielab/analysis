@@ -1,0 +1,3 @@
+model	split	horizon_years	endpoints	recorded_auroc	recorded_auroc_endpoints	recorded_ap	recorded_ap_endpoints	ipcw_auroc	ipcw_auroc_endpoints	ipcw_brier	ipcw_brier_endpoints	harrell_c_index	harrell_c_index_endpoints
+lightgbm	test	5.0	1541	0.7737556839462183	1305	0.028139463066052823	1305	0.7983896480539551	1305	0.003571165471423215	1321	0.7765603292692437	1314
+lightgbm	test	10.0	1541	0.757968421540155	1310	0.030749456378121345	1310	0.8171385638538696	1310		0	0.7765603292692437	1314

@@ -1,0 +1,30 @@
+2026-12-03T12:19:00+00:00
+/work/sph-huangj/scripts/0f/0os.r.sh /work/sph-huangj/scripts/diet/dose/adapter.R
+DOSE mechanism/sem_sensitivity
+         rule measurement                  id n_met_selected n_inf_selected
+      cox_all      latent      cox_all_latent             31              4
+ cox_positive      latent cox_positive_latent             23              4
+ aft_positive      latent aft_positive_latent             31              5
+     xm_top10      latent     xm_top10_latent             10              7
+      cox_all      pruned      cox_all_pruned             31              4
+ cox_positive      pruned cox_positive_pruned             23              4
+ aft_positive      pruned aft_positive_pruned             31              5
+     xm_top10      pruned     xm_top10_pruned             10              7
+      cox_all         pca         cox_all_pca             31              4
+ cox_positive         pca    cox_positive_pca             23              4
+ aft_positive         pca    aft_positive_pca             31              5
+     xm_top10         pca        xm_top10_pca             10              7
+Output: /work/sph-huangj/analysis/diet/main/dose/ygb/05mechanism/sem/sensitivity/20261203_201901_3dd73c2617341a
+Fitting 1/12: cox_all_latent
+Fitting 2/12: cox_positive_latent
+Fitting 3/12: aft_positive_latent
+Fitting 4/12: xm_top10_latent
+Fitting 5/12: cox_all_pruned
+Fitting 6/12: cox_positive_pruned
+Fitting 7/12: aft_positive_pruned
+Fitting 8/12: xm_top10_pruned
+Fitting 9/12: cox_all_pca
+Fitting 10/12: cox_positive_pca
+Fitting 11/12: aft_positive_pca
+Fitting 12/12: xm_top10_pca
+Complete. Review model_comparison.csv and README.txt; no P-value-based winner selected.

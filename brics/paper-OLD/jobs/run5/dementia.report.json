@@ -1,0 +1,24 @@
+{
+  "trait": "dementia",
+  "status": "complete",
+  "discovery_panels": "EUR",
+  "disco_status": "not applicable",
+  "disco_reason": "",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/dementia/performance.tsv",
+      "size": 29551,
+      "mtime_ns": 1798497279381136000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/dementia/contrasts.tsv",
+      "size": 22356,
+      "mtime_ns": 1798497279383994000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/dementia/index.tsv",
+      "size": 253,
+      "mtime_ns": 1798497279387830163
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "trait": "asthma",
+  "status": "complete",
+  "discovery_panels": "EUR,AFR,EAS,SAS,AMR",
+  "disco_status": "complete",
+  "disco_reason": "",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/asthma/performance.tsv",
+      "size": 37519,
+      "mtime_ns": 1798465842085219000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/asthma/contrasts.tsv",
+      "size": 24241,
+      "mtime_ns": 1798465842088332000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/asthma/index.tsv",
+      "size": 107,
+      "mtime_ns": 1798465842092192235
+    }
+  ]
+}

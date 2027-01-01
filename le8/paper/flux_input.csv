@@ -1,0 +1,17 @@
+Y,status,mode,aligned,excluded_icd
+ad,outside_auto_CVD,,,
+asthma,outside_auto_CVD,,,
+bip,outside_auto_CVD,,,
+ca_breast,outside_auto_CVD,,,
+ca_prostate,outside_auto_CVD,,,
+cd,outside_auto_CVD,,,
+cvd_afib,dated_history,hospital_episode_records,290515,I48
+cvd_cad,dated_history,hospital_episode_records,281062,I20|I21|I22|I23|I24|I25
+dementia,outside_auto_CVD,,,
+gout,outside_auto_CVD,,,
+mdd,outside_auto_CVD,,,
+poag,outside_auto_CVD,,,
+ra,outside_auto_CVD,,,
+stroke_i,dated_history,hospital_episode_records,294585,I63
+t2dm,outside_auto_CVD,,,
+uc,outside_auto_CVD,,,

@@ -1,0 +1,24 @@
+{
+  "trait": "ca_breast",
+  "status": "complete",
+  "discovery_panels": "EUR,AFR,EAS",
+  "disco_status": "complete",
+  "disco_reason": "",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/ca_breast/performance.tsv",
+      "size": 36087,
+      "mtime_ns": 1798465890678102000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/ca_breast/contrasts.tsv",
+      "size": 23738,
+      "mtime_ns": 1798465890681572000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/ca_breast/index.tsv",
+      "size": 107,
+      "mtime_ns": 1798465890683969191
+    }
+  ]
+}

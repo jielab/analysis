@@ -1,0 +1,24 @@
+{
+  "trait": "ca_prostate",
+  "status": "complete",
+  "discovery_panels": "EUR,AFR,EAS,AMR",
+  "disco_status": "unavailable",
+  "disco_reason": "Fewer than two usable fine-tuning cohorts; inspect anchor_table()",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/ca_prostate/performance.tsv",
+      "size": 18975,
+      "mtime_ns": 1798480986151463000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/ca_prostate/contrasts.tsv",
+      "size": 10964,
+      "mtime_ns": 1798480986153740000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/ca_prostate/index.tsv",
+      "size": 107,
+      "mtime_ns": 1798480986156316508
+    }
+  ]
+}

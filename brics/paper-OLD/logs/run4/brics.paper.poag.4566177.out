@@ -1,0 +1,55 @@
+[stage] poag/paper
+[PRSformer] poag no_completed_export | Missing /work/sph-huangj/analysis/brics/4.prsformer/main/poag/test_predictions.tsv.gz, /work/sph-huangj/analysis/brics/4.prsformer/main/poag/prsformer.predictions.tsv.gz
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b07u17a>
+Subject: Job 4566177: <brics.paper.poag> in cluster <qmhpc> Done
+
+Job <brics.paper.poag> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Mon Dec 28 23:24:14 2026
+Job was executed on host(s) <8*b07u17a>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Mon Dec 28 23:24:14 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Mon Dec 28 23:24:14 2026
+Terminated at Mon Dec 28 23:29:08 2026
+Results reported at Mon Dec 28 23:29:08 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+echo '[stage] poag/paper'
+export WORKFLOW_CORES=8
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+export NUMEXPR_NUM_THREADS=1
+/work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/paper/jobs/run4 poag paper
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   238.45 sec.
+    Max Memory :                                 1198 MB
+    Average Memory :                             943.43 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                6
+    Run time :                                   292 sec.
+    Turnaround time :                            294 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/paper/logs/run4/brics.paper.poag.4566177.err> for stderr output of this job.
+

@@ -1,0 +1,24 @@
+{
+  "trait": "gout",
+  "status": "complete",
+  "discovery_panels": "EUR,EAS",
+  "disco_status": "unavailable",
+  "disco_reason": "Fewer than two usable fine-tuning cohorts; inspect anchor_table()",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/gout/performance.tsv",
+      "size": 19457,
+      "mtime_ns": 1798473641791601000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/gout/contrasts.tsv",
+      "size": 9676,
+      "mtime_ns": 1798473641794183000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/gout/index.tsv",
+      "size": 107,
+      "mtime_ns": 1798473641796653920
+    }
+  ]
+}

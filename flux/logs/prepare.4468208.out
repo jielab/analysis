@@ -1,0 +1,510 @@
+[2026-12-03 08:57:24] prepare: /work/sph-huangj/analysis/flux
+[flux] SQLite build=/tmp/flux-prepare-oo1ahz9a/cohort.sqlite; cache=1024 MiB; publication=/work/sph-huangj/analysis/flux/main/data/cohort.sqlite.building
+[flux] participants: start
+[flux] events: start
+[flux] observations: start
+[flux] import clinical: /work/sph-huangj/phe/ygb/rap/vip.tab.gz; workers=4; batch=256
+[flux] clinical: 25,600 people; 4892.8/s; elapsed=5s
+[flux] clinical: 51,200 people; 5057.3/s; elapsed=10s
+[flux] clinical: 76,800 people; 5236.6/s; elapsed=15s
+[flux] clinical: 102,400 people; 5253.7/s; elapsed=19s
+[flux] clinical: 128,000 people; 5218.2/s; elapsed=25s
+[flux] clinical: 153,600 people; 5249.9/s; elapsed=29s
+[flux] clinical: 179,200 people; 5229.8/s; elapsed=34s
+[flux] clinical: 204,800 people; 5249.7/s; elapsed=39s
+[flux] clinical: 230,400 people; 5270.2/s; elapsed=44s
+[flux] clinical: 256,000 people; 5232.8/s; elapsed=49s
+[flux] clinical: 281,600 people; 5254.9/s; elapsed=54s
+[flux] clinical: 307,200 people; 5252.0/s; elapsed=58s
+[flux] clinical: 332,800 people; 5243.9/s; elapsed=63s
+[flux] clinical: 358,400 people; 5261.0/s; elapsed=68s
+[flux] clinical: 384,000 people; 5278.5/s; elapsed=73s
+[flux] clinical: 409,600 people; 5277.5/s; elapsed=78s
+[flux] clinical: 435,200 people; 5291.5/s; elapsed=82s
+[flux] clinical: 460,800 people; 5302.1/s; elapsed=87s
+[flux] clinical: 486,400 people; 5311.5/s; elapsed=92s
+[flux] finished clinical: 501,936 people in 94.2s
+[flux] import bbc: /work/sph-huangj/phe/ygb/rap/bbc.tab.gz; workers=4; batch=256
+[flux] bbc: 25,600 people; 11007.6/s; elapsed=2s
+[flux] bbc: 51,200 people; 11177.5/s; elapsed=5s
+[flux] bbc: 76,800 people; 11204.0/s; elapsed=7s
+[flux] bbc: 102,400 people; 10954.3/s; elapsed=9s
+[flux] bbc: 128,000 people; 10980.1/s; elapsed=12s
+[flux] bbc: 153,600 people; 10981.0/s; elapsed=14s
+[flux] bbc: 179,200 people; 10942.0/s; elapsed=16s
+[flux] bbc: 204,800 people; 10926.1/s; elapsed=19s
+[flux] bbc: 230,400 people; 10933.0/s; elapsed=21s
+[flux] bbc: 256,000 people; 10919.3/s; elapsed=23s
+[flux] bbc: 281,600 people; 10911.7/s; elapsed=26s
+[flux] bbc: 307,200 people; 10903.6/s; elapsed=28s
+[flux] bbc: 332,800 people; 10894.4/s; elapsed=31s
+[flux] bbc: 358,400 people; 10865.4/s; elapsed=33s
+[flux] bbc: 384,000 people; 10817.8/s; elapsed=35s
+[flux] bbc: 409,600 people; 10810.1/s; elapsed=38s
+[flux] bbc: 435,200 people; 10791.0/s; elapsed=40s
+[flux] bbc: 460,800 people; 10742.0/s; elapsed=43s
+[flux] bbc: 486,400 people; 10744.2/s; elapsed=45s
+[flux] finished bbc: 501,936 people in 48.0s
+[flux] import prot: /work/sph-huangj/phe/ygb/rap/raw/prot.tab.gz; workers=4; batch=22
+[flux] prot: 2,200 people; 220.2/s; elapsed=10s
+[flux] prot: 4,400 people; 218.3/s; elapsed=20s
+[flux] prot: 6,600 people; 222.5/s; elapsed=30s
+[flux] prot: 8,800 people; 224.7/s; elapsed=39s
+[flux] prot: 11,000 people; 223.5/s; elapsed=49s
+[flux] prot: 13,200 people; 223.1/s; elapsed=59s
+[flux] prot: 15,400 people; 223.0/s; elapsed=69s
+[flux] prot: 17,600 people; 224.2/s; elapsed=79s
+[flux] prot: 19,800 people; 224.5/s; elapsed=88s
+[flux] prot: 22,000 people; 222.7/s; elapsed=99s
+[flux] prot: 24,200 people; 223.4/s; elapsed=108s
+[flux] prot: 26,400 people; 224.1/s; elapsed=118s
+[flux] prot: 28,600 people; 223.5/s; elapsed=128s
+[flux] prot: 30,800 people; 223.3/s; elapsed=138s
+[flux] prot: 33,000 people; 223.4/s; elapsed=148s
+[flux] prot: 35,200 people; 223.8/s; elapsed=157s
+[flux] prot: 37,400 people; 225.6/s; elapsed=166s
+[flux] prot: 39,600 people; 227.2/s; elapsed=174s
+[flux] prot: 41,800 people; 228.5/s; elapsed=183s
+[flux] prot: 44,000 people; 229.6/s; elapsed=192s
+[flux] prot: 46,200 people; 230.6/s; elapsed=200s
+[flux] prot: 48,400 people; 231.6/s; elapsed=209s
+[flux] prot: 50,600 people; 232.7/s; elapsed=217s
+[flux] prot: 52,800 people; 234.0/s; elapsed=226s
+[flux] finished prot: 52,995 people in 226.1s
+[flux] import met: /work/sph-huangj/phe/ygb/rap/met.tab.gz; workers=4; batch=256
+[flux] met: 25,600 people; 2961.2/s; elapsed=9s
+[flux] met: 51,200 people; 2996.6/s; elapsed=17s
+[flux] met: 76,800 people; 2957.7/s; elapsed=26s
+[flux] met: 102,400 people; 2897.0/s; elapsed=35s
+[flux] met: 128,000 people; 2851.7/s; elapsed=45s
+[flux] met: 153,600 people; 2831.4/s; elapsed=54s
+[flux] met: 179,200 people; 2802.8/s; elapsed=64s
+[flux] met: 204,800 people; 2786.8/s; elapsed=73s
+[flux] met: 230,400 people; 2779.3/s; elapsed=83s
+[flux] met: 256,000 people; 2769.8/s; elapsed=92s
+[flux] met: 281,600 people; 2758.0/s; elapsed=102s
+[flux] met: 307,200 people; 2751.5/s; elapsed=112s
+[flux] met: 332,800 people; 2747.6/s; elapsed=121s
+[flux] met: 358,400 people; 2739.3/s; elapsed=131s
+[flux] met: 384,000 people; 2733.2/s; elapsed=140s
+[flux] met: 409,600 people; 2729.2/s; elapsed=150s
+[flux] met: 435,200 people; 2726.5/s; elapsed=160s
+[flux] met: 460,800 people; 2721.9/s; elapsed=169s
+[flux] met: 486,400 people; 2717.5/s; elapsed=179s
+[flux] finished met: 501,936 people in 184.9s
+[flux] import img: /work/sph-huangj/phe/ygb/rap/img.tab.gz; workers=4; batch=15
+[flux] img: 1,500 people; 287.1/s; elapsed=5s
+[flux] img: 3,000 people; 297.1/s; elapsed=10s
+[flux] img: 4,500 people; 302.2/s; elapsed=15s
+[flux] img: 6,000 people; 306.5/s; elapsed=20s
+[flux] img: 7,500 people; 310.4/s; elapsed=24s
+[flux] img: 9,000 people; 310.5/s; elapsed=29s
+[flux] img: 10,500 people; 312.5/s; elapsed=34s
+[flux] img: 12,000 people; 313.8/s; elapsed=38s
+[flux] img: 13,500 people; 315.2/s; elapsed=43s
+[flux] img: 15,000 people; 316.4/s; elapsed=47s
+[flux] img: 16,500 people; 317.5/s; elapsed=52s
+[flux] img: 18,000 people; 318.2/s; elapsed=57s
+[flux] img: 19,500 people; 318.8/s; elapsed=61s
+[flux] img: 21,000 people; 319.3/s; elapsed=66s
+[flux] img: 22,500 people; 319.7/s; elapsed=70s
+[flux] img: 24,000 people; 319.3/s; elapsed=75s
+[flux] img: 25,500 people; 318.5/s; elapsed=80s
+[flux] img: 27,000 people; 313.7/s; elapsed=86s
+[flux] img: 28,500 people; 313.6/s; elapsed=91s
+[flux] img: 30,000 people; 308.3/s; elapsed=97s
+[flux] img: 31,500 people; 307.3/s; elapsed=103s
+[flux] img: 33,000 people; 305.7/s; elapsed=108s
+[flux] img: 34,500 people; 303.7/s; elapsed=114s
+[flux] img: 36,000 people; 303.4/s; elapsed=119s
+[flux] img: 37,500 people; 299.5/s; elapsed=125s
+[flux] img: 39,000 people; 299.9/s; elapsed=130s
+[flux] img: 40,500 people; 298.1/s; elapsed=136s
+[flux] img: 42,000 people; 297.7/s; elapsed=141s
+[flux] img: 43,500 people; 297.1/s; elapsed=146s
+[flux] img: 45,000 people; 294.4/s; elapsed=153s
+[flux] img: 46,500 people; 294.9/s; elapsed=158s
+[flux] img: 48,000 people; 293.2/s; elapsed=164s
+[flux] img: 49,500 people; 293.7/s; elapsed=169s
+[flux] img: 51,000 people; 292.5/s; elapsed=174s
+[flux] img: 52,500 people; 291.1/s; elapsed=180s
+[flux] img: 54,000 people; 291.6/s; elapsed=185s
+[flux] img: 55,500 people; 290.0/s; elapsed=191s
+[flux] img: 57,000 people; 290.5/s; elapsed=196s
+[flux] img: 58,500 people; 289.2/s; elapsed=202s
+[flux] img: 60,000 people; 288.6/s; elapsed=208s
+[flux] img: 61,500 people; 288.8/s; elapsed=213s
+[flux] img: 63,000 people; 287.8/s; elapsed=219s
+[flux] img: 64,500 people; 288.3/s; elapsed=224s
+[flux] img: 66,000 people; 286.8/s; elapsed=230s
+[flux] img: 67,500 people; 286.8/s; elapsed=235s
+[flux] img: 69,000 people; 287.5/s; elapsed=240s
+[flux] img: 70,500 people; 288.6/s; elapsed=244s
+[flux] img: 72,000 people; 289.7/s; elapsed=249s
+[flux] img: 73,500 people; 290.7/s; elapsed=253s
+[flux] img: 75,000 people; 291.3/s; elapsed=258s
+[flux] img: 76,500 people; 291.4/s; elapsed=263s
+[flux] img: 78,000 people; 291.6/s; elapsed=267s
+[flux] img: 79,500 people; 292.0/s; elapsed=272s
+[flux] img: 81,000 people; 292.3/s; elapsed=277s
+[flux] img: 82,500 people; 292.7/s; elapsed=282s
+[flux] img: 84,000 people; 293.0/s; elapsed=287s
+[flux] img: 85,500 people; 293.2/s; elapsed=292s
+[flux] img: 87,000 people; 293.5/s; elapsed=296s
+[flux] img: 88,500 people; 293.8/s; elapsed=301s
+[flux] img: 90,000 people; 294.0/s; elapsed=306s
+[flux] img: 91,500 people; 294.3/s; elapsed=311s
+[flux] img: 93,000 people; 294.5/s; elapsed=316s
+[flux] img: 94,500 people; 294.7/s; elapsed=321s
+[flux] img: 96,000 people; 295.0/s; elapsed=325s
+[flux] img: 97,500 people; 295.1/s; elapsed=330s
+[flux] img: 99,000 people; 295.3/s; elapsed=335s
+[flux] img: 100,500 people; 295.3/s; elapsed=340s
+[flux] img: 102,000 people; 295.5/s; elapsed=345s
+[flux] img: 103,500 people; 295.7/s; elapsed=350s
+[flux] img: 105,000 people; 295.9/s; elapsed=355s
+[flux] img: 106,500 people; 296.0/s; elapsed=360s
+[flux] img: 108,000 people; 296.2/s; elapsed=365s
+[flux] img: 109,500 people; 296.3/s; elapsed=370s
+[flux] img: 111,000 people; 296.5/s; elapsed=374s
+[flux] img: 112,500 people; 296.6/s; elapsed=379s
+[flux] img: 114,000 people; 296.7/s; elapsed=384s
+[flux] img: 115,500 people; 296.9/s; elapsed=389s
+[flux] img: 117,000 people; 297.1/s; elapsed=394s
+[flux] img: 118,500 people; 297.3/s; elapsed=399s
+[flux] img: 120,000 people; 297.4/s; elapsed=403s
+[flux] img: 121,500 people; 297.6/s; elapsed=408s
+[flux] img: 123,000 people; 297.7/s; elapsed=413s
+[flux] img: 124,500 people; 297.9/s; elapsed=418s
+[flux] img: 126,000 people; 298.0/s; elapsed=423s
+[flux] img: 127,500 people; 298.1/s; elapsed=428s
+[flux] img: 129,000 people; 298.3/s; elapsed=432s
+[flux] img: 130,500 people; 298.4/s; elapsed=437s
+[flux] img: 132,000 people; 298.7/s; elapsed=442s
+[flux] img: 133,500 people; 299.0/s; elapsed=447s
+[flux] img: 135,000 people; 299.2/s; elapsed=451s
+[flux] img: 136,500 people; 299.4/s; elapsed=456s
+[flux] img: 138,000 people; 299.7/s; elapsed=460s
+[flux] img: 139,500 people; 300.0/s; elapsed=465s
+[flux] img: 141,000 people; 300.3/s; elapsed=470s
+[flux] img: 142,500 people; 300.5/s; elapsed=474s
+[flux] img: 144,000 people; 300.8/s; elapsed=479s
+[flux] img: 145,500 people; 301.0/s; elapsed=483s
+[flux] img: 147,000 people; 301.3/s; elapsed=488s
+[flux] img: 148,500 people; 301.5/s; elapsed=493s
+[flux] img: 150,000 people; 301.7/s; elapsed=497s
+[flux] img: 151,500 people; 301.5/s; elapsed=503s
+[flux] img: 153,000 people; 301.1/s; elapsed=508s
+[flux] img: 154,500 people; 301.1/s; elapsed=513s
+[flux] img: 156,000 people; 300.2/s; elapsed=520s
+[flux] img: 157,500 people; 300.3/s; elapsed=524s
+[flux] img: 159,000 people; 299.8/s; elapsed=530s
+[flux] img: 160,500 people; 299.7/s; elapsed=535s
+[flux] img: 162,000 people; 299.5/s; elapsed=541s
+[flux] img: 163,500 people; 298.8/s; elapsed=547s
+[flux] img: 165,000 people; 298.9/s; elapsed=552s
+[flux] img: 166,500 people; 298.3/s; elapsed=558s
+[flux] img: 168,000 people; 298.5/s; elapsed=563s
+[flux] img: 169,500 people; 298.1/s; elapsed=569s
+[flux] img: 171,000 people; 297.6/s; elapsed=575s
+[flux] img: 172,500 people; 297.7/s; elapsed=579s
+[flux] img: 174,000 people; 297.2/s; elapsed=586s
+[flux] img: 175,500 people; 297.3/s; elapsed=590s
+[flux] img: 177,000 people; 296.8/s; elapsed=596s
+[flux] img: 178,500 people; 296.5/s; elapsed=602s
+[flux] img: 180,000 people; 296.6/s; elapsed=607s
+[flux] img: 181,500 people; 296.1/s; elapsed=613s
+[flux] img: 183,000 people; 296.2/s; elapsed=618s
+[flux] img: 184,500 people; 295.7/s; elapsed=624s
+[flux] img: 186,000 people; 295.6/s; elapsed=629s
+[flux] img: 187,500 people; 295.6/s; elapsed=634s
+[flux] img: 189,000 people; 295.3/s; elapsed=640s
+[flux] img: 190,500 people; 295.4/s; elapsed=645s
+[flux] img: 192,000 people; 294.9/s; elapsed=651s
+[flux] img: 193,500 people; 294.9/s; elapsed=656s
+[flux] img: 195,000 people; 295.1/s; elapsed=661s
+[flux] img: 196,500 people; 295.3/s; elapsed=665s
+[flux] img: 198,000 people; 295.6/s; elapsed=670s
+[flux] img: 199,500 people; 295.9/s; elapsed=674s
+[flux] img: 201,000 people; 296.1/s; elapsed=679s
+[flux] img: 202,500 people; 296.3/s; elapsed=683s
+[flux] img: 204,000 people; 296.2/s; elapsed=689s
+[flux] img: 205,500 people; 296.2/s; elapsed=694s
+[flux] img: 207,000 people; 296.2/s; elapsed=699s
+[flux] img: 208,500 people; 296.1/s; elapsed=704s
+[flux] img: 210,000 people; 296.0/s; elapsed=709s
+[flux] img: 211,500 people; 295.5/s; elapsed=716s
+[flux] img: 213,000 people; 295.4/s; elapsed=721s
+[flux] img: 214,500 people; 294.8/s; elapsed=728s
+[flux] img: 216,000 people; 294.6/s; elapsed=733s
+[flux] img: 217,500 people; 294.7/s; elapsed=738s
+[flux] img: 219,000 people; 294.1/s; elapsed=745s
+[flux] img: 220,500 people; 294.2/s; elapsed=749s
+[flux] img: 222,000 people; 293.8/s; elapsed=756s
+[flux] img: 223,500 people; 293.6/s; elapsed=761s
+[flux] img: 225,000 people; 293.8/s; elapsed=766s
+[flux] img: 226,500 people; 293.3/s; elapsed=772s
+[flux] img: 228,000 people; 293.5/s; elapsed=777s
+[flux] img: 229,500 people; 293.1/s; elapsed=783s
+[flux] img: 231,000 people; 292.9/s; elapsed=789s
+[flux] img: 232,500 people; 293.0/s; elapsed=793s
+[flux] img: 234,000 people; 292.6/s; elapsed=800s
+[flux] img: 235,500 people; 292.5/s; elapsed=805s
+[flux] img: 237,000 people; 292.2/s; elapsed=811s
+[flux] img: 238,500 people; 292.1/s; elapsed=817s
+[flux] img: 240,000 people; 292.2/s; elapsed=821s
+[flux] img: 241,500 people; 291.8/s; elapsed=828s
+[flux] img: 243,000 people; 292.0/s; elapsed=832s
+[flux] img: 244,500 people; 291.8/s; elapsed=838s
+[flux] img: 246,000 people; 291.5/s; elapsed=844s
+[flux] img: 247,500 people; 291.7/s; elapsed=849s
+[flux] img: 249,000 people; 291.4/s; elapsed=855s
+[flux] img: 250,500 people; 291.5/s; elapsed=859s
+[flux] img: 252,000 people; 291.4/s; elapsed=865s
+[flux] img: 253,500 people; 291.0/s; elapsed=871s
+[flux] img: 255,000 people; 291.2/s; elapsed=876s
+[flux] img: 256,500 people; 291.4/s; elapsed=880s
+[flux] img: 258,000 people; 291.6/s; elapsed=885s
+[flux] img: 259,500 people; 291.8/s; elapsed=889s
+[flux] img: 261,000 people; 292.0/s; elapsed=894s
+[flux] img: 262,500 people; 292.2/s; elapsed=898s
+[flux] img: 264,000 people; 292.3/s; elapsed=903s
+[flux] img: 265,500 people; 292.5/s; elapsed=908s
+[flux] img: 267,000 people; 292.7/s; elapsed=912s
+[flux] img: 268,500 people; 292.9/s; elapsed=917s
+[flux] img: 270,000 people; 293.1/s; elapsed=921s
+[flux] img: 271,500 people; 293.2/s; elapsed=926s
+[flux] img: 273,000 people; 293.3/s; elapsed=931s
+[flux] img: 274,500 people; 293.1/s; elapsed=937s
+[flux] img: 276,000 people; 293.2/s; elapsed=941s
+[flux] img: 277,500 people; 293.1/s; elapsed=947s
+[flux] img: 279,000 people; 292.8/s; elapsed=953s
+[flux] img: 280,500 people; 292.9/s; elapsed=958s
+[flux] img: 282,000 people; 292.7/s; elapsed=963s
+[flux] img: 283,500 people; 292.8/s; elapsed=968s
+[flux] img: 285,000 people; 292.7/s; elapsed=974s
+[flux] img: 286,500 people; 292.3/s; elapsed=980s
+[flux] img: 288,000 people; 292.5/s; elapsed=985s
+[flux] img: 289,500 people; 292.4/s; elapsed=990s
+[flux] img: 291,000 people; 292.3/s; elapsed=995s
+[flux] img: 292,500 people; 292.4/s; elapsed=1000s
+[flux] img: 294,000 people; 292.0/s; elapsed=1007s
+[flux] img: 295,500 people; 292.1/s; elapsed=1012s
+[flux] img: 297,000 people; 292.3/s; elapsed=1016s
+[flux] img: 298,500 people; 292.6/s; elapsed=1020s
+[flux] img: 300,000 people; 292.8/s; elapsed=1025s
+[flux] img: 301,500 people; 293.1/s; elapsed=1029s
+[flux] img: 303,000 people; 293.3/s; elapsed=1033s
+[flux] img: 304,500 people; 293.6/s; elapsed=1037s
+[flux] img: 306,000 people; 293.8/s; elapsed=1041s
+[flux] img: 307,500 people; 294.1/s; elapsed=1046s
+[flux] img: 309,000 people; 294.2/s; elapsed=1050s
+[flux] img: 310,500 people; 294.2/s; elapsed=1055s
+[flux] img: 312,000 people; 294.3/s; elapsed=1060s
+[flux] img: 313,500 people; 294.5/s; elapsed=1065s
+[flux] img: 315,000 people; 294.6/s; elapsed=1069s
+[flux] img: 316,500 people; 294.8/s; elapsed=1074s
+[flux] img: 318,000 people; 294.9/s; elapsed=1078s
+[flux] img: 319,500 people; 295.1/s; elapsed=1083s
+[flux] img: 321,000 people; 295.2/s; elapsed=1087s
+[flux] img: 322,500 people; 295.4/s; elapsed=1092s
+[flux] img: 324,000 people; 295.6/s; elapsed=1096s
+[flux] img: 325,500 people; 295.7/s; elapsed=1101s
+[flux] img: 327,000 people; 295.9/s; elapsed=1105s
+[flux] img: 328,500 people; 296.0/s; elapsed=1110s
+[flux] img: 330,000 people; 296.2/s; elapsed=1114s
+[flux] img: 331,500 people; 296.3/s; elapsed=1119s
+[flux] img: 333,000 people; 296.4/s; elapsed=1123s
+[flux] img: 334,500 people; 296.6/s; elapsed=1128s
+[flux] img: 336,000 people; 296.7/s; elapsed=1132s
+[flux] img: 337,500 people; 296.9/s; elapsed=1137s
+[flux] img: 339,000 people; 297.0/s; elapsed=1141s
+[flux] img: 340,500 people; 297.1/s; elapsed=1146s
+[flux] img: 342,000 people; 297.3/s; elapsed=1150s
+[flux] img: 343,500 people; 297.4/s; elapsed=1155s
+[flux] img: 345,000 people; 297.6/s; elapsed=1159s
+[flux] img: 346,500 people; 297.7/s; elapsed=1164s
+[flux] img: 348,000 people; 297.8/s; elapsed=1168s
+[flux] img: 349,500 people; 298.0/s; elapsed=1173s
+[flux] img: 351,000 people; 298.1/s; elapsed=1178s
+[flux] img: 352,500 people; 298.2/s; elapsed=1182s
+[flux] img: 354,000 people; 298.3/s; elapsed=1187s
+[flux] img: 355,500 people; 298.5/s; elapsed=1191s
+[flux] img: 357,000 people; 298.6/s; elapsed=1196s
+[flux] img: 358,500 people; 298.7/s; elapsed=1200s
+[flux] img: 360,000 people; 298.8/s; elapsed=1205s
+[flux] img: 361,500 people; 299.0/s; elapsed=1209s
+[flux] img: 363,000 people; 299.1/s; elapsed=1214s
+[flux] img: 364,500 people; 299.2/s; elapsed=1218s
+[flux] img: 366,000 people; 299.3/s; elapsed=1223s
+[flux] img: 367,500 people; 299.4/s; elapsed=1227s
+[flux] img: 369,000 people; 299.5/s; elapsed=1232s
+[flux] img: 370,500 people; 299.6/s; elapsed=1237s
+[flux] img: 372,000 people; 299.7/s; elapsed=1241s
+[flux] img: 373,500 people; 299.8/s; elapsed=1246s
+[flux] img: 375,000 people; 299.9/s; elapsed=1250s
+[flux] img: 376,500 people; 300.0/s; elapsed=1255s
+[flux] img: 378,000 people; 300.1/s; elapsed=1259s
+[flux] img: 379,500 people; 300.2/s; elapsed=1264s
+[flux] img: 381,000 people; 300.4/s; elapsed=1268s
+[flux] img: 382,500 people; 300.5/s; elapsed=1273s
+[flux] img: 384,000 people; 300.6/s; elapsed=1278s
+[flux] img: 385,500 people; 300.6/s; elapsed=1282s
+[flux] img: 387,000 people; 300.7/s; elapsed=1287s
+[flux] img: 388,500 people; 300.6/s; elapsed=1292s
+[flux] img: 390,000 people; 300.5/s; elapsed=1298s
+[flux] img: 391,500 people; 300.5/s; elapsed=1303s
+[flux] img: 393,000 people; 300.2/s; elapsed=1309s
+[flux] img: 394,500 people; 300.2/s; elapsed=1314s
+[flux] img: 396,000 people; 300.2/s; elapsed=1319s
+[flux] img: 397,500 people; 299.9/s; elapsed=1325s
+[flux] img: 399,000 people; 300.0/s; elapsed=1330s
+[flux] img: 400,500 people; 299.8/s; elapsed=1336s
+[flux] img: 402,000 people; 299.6/s; elapsed=1342s
+[flux] img: 403,500 people; 299.7/s; elapsed=1347s
+[flux] img: 405,000 people; 299.5/s; elapsed=1352s
+[flux] img: 406,500 people; 299.4/s; elapsed=1358s
+[flux] img: 408,000 people; 299.4/s; elapsed=1363s
+[flux] img: 409,500 people; 299.1/s; elapsed=1369s
+[flux] img: 411,000 people; 299.1/s; elapsed=1374s
+[flux] img: 412,500 people; 299.1/s; elapsed=1379s
+[flux] img: 414,000 people; 298.9/s; elapsed=1385s
+[flux] img: 415,500 people; 299.0/s; elapsed=1390s
+[flux] img: 417,000 people; 298.8/s; elapsed=1396s
+[flux] img: 418,500 people; 298.6/s; elapsed=1402s
+[flux] img: 420,000 people; 298.7/s; elapsed=1406s
+[flux] img: 421,500 people; 298.5/s; elapsed=1412s
+[flux] img: 423,000 people; 298.5/s; elapsed=1417s
+[flux] img: 424,500 people; 298.4/s; elapsed=1422s
+[flux] img: 426,000 people; 298.1/s; elapsed=1429s
+[flux] img: 427,500 people; 298.2/s; elapsed=1434s
+[flux] img: 429,000 people; 298.1/s; elapsed=1439s
+[flux] img: 430,500 people; 298.0/s; elapsed=1445s
+[flux] img: 432,000 people; 298.0/s; elapsed=1450s
+[flux] img: 433,500 people; 297.8/s; elapsed=1456s
+[flux] img: 435,000 people; 297.7/s; elapsed=1461s
+[flux] img: 436,500 people; 297.7/s; elapsed=1466s
+[flux] img: 438,000 people; 297.9/s; elapsed=1471s
+[flux] img: 439,500 people; 297.9/s; elapsed=1475s
+[flux] img: 441,000 people; 298.0/s; elapsed=1480s
+[flux] img: 442,500 people; 298.2/s; elapsed=1484s
+[flux] img: 444,000 people; 298.3/s; elapsed=1489s
+[flux] img: 445,500 people; 298.4/s; elapsed=1493s
+[flux] img: 447,000 people; 298.5/s; elapsed=1498s
+[flux] img: 448,500 people; 298.6/s; elapsed=1502s
+[flux] img: 450,000 people; 298.6/s; elapsed=1507s
+[flux] img: 451,500 people; 298.7/s; elapsed=1511s
+[flux] img: 453,000 people; 298.8/s; elapsed=1516s
+[flux] img: 454,500 people; 298.9/s; elapsed=1521s
+[flux] img: 456,000 people; 298.7/s; elapsed=1527s
+[flux] img: 457,500 people; 298.7/s; elapsed=1532s
+[flux] img: 459,000 people; 298.7/s; elapsed=1537s
+[flux] img: 460,500 people; 298.4/s; elapsed=1543s
+[flux] img: 462,000 people; 298.5/s; elapsed=1548s
+[flux] img: 463,500 people; 298.4/s; elapsed=1553s
+[flux] img: 465,000 people; 298.3/s; elapsed=1559s
+[flux] img: 466,500 people; 298.3/s; elapsed=1564s
+[flux] img: 468,000 people; 298.1/s; elapsed=1570s
+[flux] img: 469,500 people; 298.0/s; elapsed=1576s
+[flux] img: 471,000 people; 298.0/s; elapsed=1580s
+[flux] img: 472,500 people; 297.8/s; elapsed=1587s
+[flux] img: 474,000 people; 297.9/s; elapsed=1591s
+[flux] img: 475,500 people; 297.8/s; elapsed=1597s
+[flux] img: 477,000 people; 297.5/s; elapsed=1603s
+[flux] img: 478,500 people; 297.4/s; elapsed=1609s
+[flux] img: 480,000 people; 297.4/s; elapsed=1614s
+[flux] img: 481,500 people; 297.4/s; elapsed=1619s
+[flux] img: 483,000 people; 297.5/s; elapsed=1624s
+[flux] img: 484,500 people; 297.5/s; elapsed=1629s
+[flux] img: 486,000 people; 297.6/s; elapsed=1633s
+[flux] img: 487,500 people; 297.7/s; elapsed=1637s
+[flux] img: 489,000 people; 297.8/s; elapsed=1642s
+[flux] img: 490,500 people; 297.9/s; elapsed=1647s
+[flux] img: 492,000 people; 297.9/s; elapsed=1652s
+[flux] img: 493,500 people; 297.9/s; elapsed=1657s
+[flux] img: 495,000 people; 297.9/s; elapsed=1661s
+[flux] img: 496,500 people; 298.0/s; elapsed=1666s
+[flux] img: 498,000 people; 298.0/s; elapsed=1671s
+[flux] img: 499,500 people; 298.1/s; elapsed=1676s
+[flux] img: 501,000 people; 298.1/s; elapsed=1681s
+[flux] finished img: 501,936 people in 1683.4s
+[flux] import img: /work/sph-huangj/phe/ygb/rap/img.extra.tab.gz; workers=4; batch=256
+[flux] img: 25,600 people; 38309.1/s; elapsed=1s
+[flux] img: 51,200 people; 57316.4/s; elapsed=1s
+[flux] img: 76,800 people; 68887.4/s; elapsed=1s
+[flux] img: 102,400 people; 76573.6/s; elapsed=1s
+[flux] img: 128,000 people; 81777.8/s; elapsed=2s
+[flux] img: 153,600 people; 85635.9/s; elapsed=2s
+[flux] img: 179,200 people; 88623.9/s; elapsed=2s
+[flux] img: 204,800 people; 90866.8/s; elapsed=2s
+[flux] img: 230,400 people; 92822.3/s; elapsed=2s
+[flux] img: 256,000 people; 94270.0/s; elapsed=3s
+[flux] img: 281,600 people; 95643.0/s; elapsed=3s
+[flux] img: 307,200 people; 96489.6/s; elapsed=3s
+[flux] img: 332,800 people; 97315.0/s; elapsed=3s
+[flux] img: 358,400 people; 98180.4/s; elapsed=4s
+[flux] img: 384,000 people; 98813.2/s; elapsed=4s
+[flux] img: 409,600 people; 99396.2/s; elapsed=4s
+[flux] img: 435,200 people; 99854.1/s; elapsed=4s
+[flux] img: 460,800 people; 100291.3/s; elapsed=5s
+[flux] img: 486,400 people; 100830.8/s; elapsed=5s
+[flux] finished img: 501,936 people in 5.0s
+[flux] training statistics: start
+[flux] indexes: start
+[flux] publishing completed database: start
+[flux] prepared 501,936 people, 16,471,088 events, 5,389 numeric features; source=hospital_episode_records
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@b08u26b>
+Subject: Job 4468208: <flux.prepare> in cluster <qmhpc> Done
+
+Job <flux.prepare> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Thu Dec  3 08:57:21 2026
+Job was executed on host(s) <8*b08u26b>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Thu Dec  3 08:57:22 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/flux> was used as the working directory.
+Started at Thu Dec  3 08:57:22 2026
+Terminated at Thu Dec  3 10:00:10 2026
+Results reported at Thu Dec  3 10:00:10 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J flux.prepare
+#BSUB -q 33
+#BSUB -n 8
+#BSUB -R "span[hosts=1] rusage[mem=32GB/host]"
+#BSUB -o "/work/sph-huangj/analysis/flux/logs/prepare.%J.out"
+#BSUB -e "/work/sph-huangj/analysis/flux/logs/prepare.%J.err"
+set -euo pipefail
+cd /work/sph-huangj/scripts/flux
+export WORKFLOW_CORES=8 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+export PYTHONDONTWRITEBYTECODE=1
+exec /work/sph-huangj/.conda/envs/ai/bin/python /work/sph-huangj/scripts/flux/f/flux.py prepare --worker --device cpu --machine local --cores 8 --settings-json '{"seed":2026,"paths":{"ygb":"/work/sph-huangj/phe/ygb","out":"/work/sph-huangj/analysis/flux"},"data":{"split":[0.7,0.15,0.15],"modalities":["clinical","bbc","prot","met","img"],"sources":{},"allow_first_occurrence":false,"prot_date":"baseline","min_token_count":20,"min_feature_count":20,"max_missing_fraction":0.99,"endpoints":"all","landmark":"midpoint","min_clinical_days":2,"max_nodes":96,"admin_end":"2023-04-01"},"model":{"deterministic_dim":256,"stochastic_dim":128,"embedding_dim":256,"context_hidden_dim":128,"age_dim":64,"hidden_dim":384,"dropout":0.1,"max_ode_step_years":1.0,"max_ode_steps":256,"kl_weight":0.01,"kl_balance":0.8,"free_nats":0.0,"time_weight":1.0,"no_ode":false,"no_update":false,"age_scale":100.0},"train":{"workers":0,"ehr_initialization":"local_transition","batch_size":32,"global_batch_size":3072,"accumulation_steps":96,"epochs":100,"max_steps":2000,"learning_rate":0.0006,"weight_decay":0.01,"warmup_steps":100,"schedule_steps":2000,"final_lr_ratio":0.1,"gradient_clip":1.0,"validate_every":50,"validation_batches":0,"patience":1000},"readout":{"horizon_years":5.0,"hidden_dims":[1024,512],"dropout":0.08,"batch_size":4096,"state_batch_size":16,"history_chunk_size":96,"epochs":50,"learning_rate":0.0002,"weight_decay":0.0001,"patience":6,"min_cases":10,"positive_weight_cap":20.0},"baseline":{"methods":["lightgbm","histgb","logistic"],"max_numeric_features":256,"min_cases":10,"max_iter":150,"endpoint_workers":2,"options":{"logistic":{"max_iter":500}}},"evaluation":{"horizons":[5.0,10.0],"weight_cap":20.0},"rollout":{"particles":8,"horizons":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],"max_events":null,"batch_size":16,"min_interval_days":1.0,"calibration_batches":100,"max_calibration_events":50000},"blackout":{"lags":[1,2,3,4,5],"support_lag":10,"min_cases":20,"min_controls":100},"resources":{"gpu_cores":8,"gpus":1,"cpu_queue":"auto","gpu_queue":"2v100-32-e5","cores":20},"followup_provenance":{"date":"2023-04-01","source":"/work/sph-huangj/scripts/0f/pheno.R","variable":"date_follow_end","source_sha256":"6130f7b65b92daeb73674615af92178b62d187f9b112ff72fea65ef0d7461846"}}'
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   6061.84 sec.
+    Max Memory :                                 4188 MB
+    Average Memory :                             3450.34 MB
+    Total Requested Memory :                     32768.00 MB
+    Delta Memory :                               28580.00 MB
+    Max Swap :                                   -
+    Max Processes :                              8
+    Max Threads :                                11
+    Run time :                                   3767 sec.
+    Turnaround time :                            3769 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/flux/logs/prepare.4468208.err> for stderr output of this job.
+

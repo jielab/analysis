@@ -1,0 +1,58 @@
+file,figure_or_table,rows,content,origin
+equal_score_strata.csv,"Supplementary Table 3, context",518,"Displayed crude CAD strata, mean and zero-count groups",jielab/analysis @ 30d0064 / le8/paper
+within_score_composition.csv,Supplementary Table 3,64,"Paired within-stratum event rates, risk differences and support",jielab/analysis @ 30d0064 / le8/paper
+within_score_auc.csv,"1c,d",32,Pair discrimination conditioned on score and matching factors,jielab/analysis @ 30d0064 / le8/paper
+six_models.csv,2a and Table S5,90,M1 to M3 and M5 to M6 test estimates,jielab/analysis @ 30d0064 / le8/paper
+six_contrasts.csv,2b and Table S5,126,Paired differences and pointwise intervals on the same test participants,jielab/analysis @ 30d0064 / le8/paper
+weights.csv,2c and Table S4,608,Component weights from non-negative models,jielab/analysis @ 30d0064 / le8/paper
+risk_test.csv,2d and Table S4,704,Ten-year test metrics by fixed candidate specification,jielab/analysis @ 30d0064 / le8/paper
+risk_contrasts.csv,2d and Table S4,923,Paired differences across clinical candidate models,jielab/analysis @ 30d0064 / le8/paper
+six_ROC.csv,S1,16080,Held-out ROC curves,jielab/analysis @ 30d0064 / le8/paper
+continuous_test.csv,Table S5,80,Education and height test performance,jielab/analysis @ 30d0064 / le8/paper
+continuous_contrasts.csv,Table S5,104,Paired explained-variance contrasts,jielab/analysis @ 30d0064 / le8/paper
+interaction_screen.csv,S7a and S2 and Table S6,2816,"Planned interaction terms, scale, fit and test results, directional testing",jielab/analysis @ 30d0064 / le8/paper
+interaction_excess.csv,"S7b,c",144,Four-cell risks and predicted additive-logit contrast,jielab/analysis @ 30d0064 / le8/paper
+interaction_joint.csv,S7 and Table S6,512,Omnibus tests,jielab/analysis @ 30d0064 / le8/paper
+module_members.csv,3a and S3b and Table S8,10400,Feature membership and loadings for each panel,jielab/analysis @ 30d0064 / le8/paper
+module_ablations.csv,3a-c,2304,Omission regressions for the eight components,jielab/analysis @ 30d0064 / le8/paper
+proxy_fidelity.csv,3b,1248,Reconstruction from mean and profile,jielab/analysis @ 30d0064 / le8/paper
+matched_profiles.csv,3d and Results,2012,Matched molecular contrasts and support,jielab/analysis @ 30d0064 / le8/paper
+module_risk_residual.csv,Table S8,1164,Residual association by module,jielab/analysis @ 30d0064 / le8/paper
+profile_modules.csv,Table S8,1248,Conditional profile reconstruction,jielab/analysis @ 30d0064 / le8/paper
+group_paths.csv,3 and Table S8,55872,Joint exposure and residual association tests,"Archived source table. All 55,872 residual covariances and residual P values checked against the current module tests."
+design.csv,3 and Table S7,32,Assay sample counts and panel availability,jielab/analysis @ 30d0064 / le8/paper
+paired_recovery.csv,S3a and Table S7,912,Paired reconstruction comparisons,jielab/analysis @ 30d0064 / le8/paper
+explanation.csv,Table S7,624,Mean recovery by panel and exposure family,jielab/analysis @ 30d0064 / le8/paper
+pillar_recovery.csv,S3a,9984,Recovery of individual exposures,jielab/analysis @ 30d0064 / le8/paper
+pillar_edges.csv,4 and Table S9,118443,Protein and metabolite exposure-screen edges,"Archived source table. All 72,335 protein edges checked against the new crosswalk. NMR edges retained."
+pillar_pathways.csv,4a and Table S9,86371,Protein-set enrichment with measured counts and overlap lists,Archived discovery table. All 323 evaluated gene sets checked against current validation. Discovery statistics recomputed.
+pillar_tests.csv,4a and Table S9,16,Multiplicity denominator including terms with zero hits,jielab/analysis @ 30d0064 / le8/paper
+pathway_validation.csv,4a and Table S9,323,Held-out alignment and residual association for pathway scores,jielab/analysis @ 30d0064 / le8/paper
+protein_alignment.csv,4b,11900,Individual protein alignment and joint evidence,jielab/analysis @ 30d0064 / le8/paper
+marker_residual.csv,"4b,c",700,Individual protein–outcome residual tests and module contributions,jielab/analysis @ 30d0064 / le8/paper
+protein_adjustment.csv,S4,700,COJO conditioning of observed proteins on matched samples,jielab/analysis @ 30d0064 / le8/paper
+cohort.csv,Table S1,18,Eligibility and ten-year outcomes by endpoint,jielab/analysis @ 30d0064 / le8/paper
+endpoint_source.csv,Table S1,18,Endpoint record fields,jielab/analysis @ 30d0064 / le8/paper
+partitions.csv,Table S1,72,Family partition sizes and event counts,jielab/analysis @ 30d0064 / le8/paper
+missing.csv,Tables S1–S2,396,Availability before complete-case selection,jielab/analysis @ 30d0064 / le8/paper
+baseline_audit.csv,Methods,72,Reconstruction of baseline variables,jielab/analysis @ 30d0064 / le8/paper
+ipcw.csv,Methods,64,Censoring diagnostics,jielab/analysis @ 30d0064 / le8/paper
+pgs_audit.csv,Methods,18,Polygenic score summaries and provenance,jielab/analysis @ 30d0064 / le8/paper
+pgs_inputs.csv,Methods,18,Score file match counts with machine paths removed,jielab/analysis @ 30d0064 / le8/paper
+status.csv,Methods,18,Processing status of all 18 traits,jielab/analysis @ 30d0064 / le8/paper
+omics_status.csv,Methods,32,Assay and disease association availability,jielab/analysis @ 30d0064 / le8/paper
+development.csv,Methods,784,Development comparisons and candidate choice,jielab/analysis @ 30d0064 / le8/paper
+P3_membership.csv,S3b,16,Post hoc overlap with the eight CAD P3 proteins by disease,Derived from module_members
+pathways_both.csv,4a and Table S9,25,Descriptive intersection at discovery and evaluation q < 0.05,Derived from pillar_pathways and current pathway_validation
+primary.csv,"1c,d comparator",18,"Unadjusted mean with PGS, unadjusted and adjusted candidate choices",jielab/analysis @ 30d0064 / le8/paper
+health_pgs_grid.csv,"1a,b, S5 and Table S10",1071,"Disease, health component and genetic score groups",jielab/analysis @ 30d0064 / le8/paper
+validation_strata.csv,S1,1100,Decile calibration and additional evaluation strata,jielab/analysis @ 30d0064 / le8/paper
+low_score_yield.csv,S5 and Table S10,9,CAD sample fractions and observed event counts within the top genetic fifth,Derived from health_pgs_grid and six_models
+tail_P95.csv,S6,144,Upper tails among participants reaching the fitting mean,jielab/analysis @ 30d0064 / le8/paper
+tail_masked.csv,S6,576,"Raw thresholds, event counts, comparator risks and subgroup predictions",jielab/analysis @ 30d0064 / le8/paper
+tail_masked_pairs.csv,S6,288,Matching restricted to participants reaching the fitting mean,jielab/analysis @ 30d0064 / le8/paper
+tail_twins.csv,S6,1840,Pair counts across the entire score distribution and alternative designs,jielab/analysis @ 30d0064 / le8/paper
+tail_other7.csv,S6,1104,Risk by the mean of the seven remaining components,jielab/analysis @ 30d0064 / le8/paper
+tail_budget.csv,S6,992,Positive predictive value and recall for equal alert counts,jielab/analysis @ 30d0064 / le8/paper
+tail_rates.csv,Supplementary methods,1008,Prevalence and case counts for threshold rules,jielab/analysis @ 30d0064 / le8/paper
+tail_increment.csv,Supplementary methods,2784,Incremental prediction in selected subsets,jielab/analysis @ 30d0064 / le8/paper

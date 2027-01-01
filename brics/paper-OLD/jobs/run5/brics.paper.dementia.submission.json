@@ -1,0 +1,28 @@
+{
+  "status": "submitted",
+  "argv": [
+    "bsub",
+    "-J",
+    "brics.paper.dementia",
+    "-n",
+    "8",
+    "-R",
+    "span[hosts=1]",
+    "-oo",
+    "/work/sph-huangj/analysis/brics/paper/logs/run5/brics.paper.dementia.%J.out",
+    "-eo",
+    "/work/sph-huangj/analysis/brics/paper/logs/run5/brics.paper.dementia.%J.err",
+    "-q",
+    "33",
+    "-w",
+    "done(4565629)"
+  ],
+  "submitted_at": "2026-12-28T15:56:00.912669+00:00",
+  "job_id": "4566333",
+  "returncode": 0,
+  "stdout": "Job <4566333> is submitted to queue <33>.\n",
+  "stderr": "",
+  "timeout_seconds": 300.0,
+  "command_sha256": "da40f9a4ab30d49c14b53b2c906835ac72c503e2025623fccd95f97590e96101",
+  "finished_at": "2026-12-28T15:56:00.991208+00:00"
+}

@@ -1,0 +1,454 @@
+topic	measure	value	unit
+census	allofus_R1	875333431	count
+census	allofus_R2	112061964	count
+census	allofus_R3	6871169	count
+census	gnomad_R1	524786197	count
+census	gnomad_R2	39150177	count
+census	gnomad_R3	1587502	count
+rank_transfer	AFR_fold_1_AF_0.0001	92.1455209681	%
+rank_transfer	AFR_fold_1_AF_0.001	93.789556962	%
+rank_transfer	AFR_fold_1_AF_0.01	94.3224829674	%
+rank_transfer	AFR_fold_2_AF_0.0001	93.1395902811	%
+rank_transfer	AFR_fold_2_AF_0.001	95.1102588686	%
+rank_transfer	AFR_fold_2_AF_0.01	96.449704142	%
+rank_transfer	EAS_fold_1_AF_0.0001	86.0066371681	%
+rank_transfer	EAS_fold_1_AF_0.001	87.1201157742	%
+rank_transfer	EAS_fold_1_AF_0.01	86.1290322581	%
+rank_transfer	EAS_fold_2_AF_0.0001	85.2161785216	%
+rank_transfer	EAS_fold_2_AF_0.001	86.4016736402	%
+rank_transfer	EAS_fold_2_AF_0.01	84.8101265823	%
+impact	gnomad_focal	-0.204920238827	AVI PHRED
+impact	gnomad_unused	-0.214740483463	AVI PHRED
+impact	gnomad_estimate	0.00982024463566	AVI PHRED
+impact	allofus_focal	-0.234970299436	AVI PHRED
+impact	allofus_unused	-0.241608999631	AVI PHRED
+impact	allofus_estimate	0.00663870019542	AVI PHRED
+impact	allofus_paired_balanced_within_site	0.00386707410496	AVI PHRED
+impact	allofus_three_ALT_ALT2_minus_ALT1	-0.323983998529	AVI PHRED
+impact	allofus_three_ALT_ALT3_minus_ALT1	-0.526610482726	AVI PHRED
+impact	allofus_three_ALT_ALT3_minus_ALT2	-0.202626484197	AVI PHRED
+impact	gnomad_paired_balanced_within_site	0.00310231752531	AVI PHRED
+impact	gnomad_three_ALT_ALT2_minus_ALT1	-0.191246179018	AVI PHRED
+impact	gnomad_three_ALT_ALT3_minus_ALT1	-0.332062952306	AVI PHRED
+impact	gnomad_three_ALT_ALT3_minus_ALT2	-0.140816773288	AVI PHRED
+detection	observed	39.8222598392	pp
+detection	standardized_143	2.93426307897	pp
+context	affinity_higher_is_closer_vs_lower_is_closer_higher_observed	0.000796720349793	proportion
+context	balance_allofus_middle_vs_left_allofus_extra_1e4	0.000807526126291	proportion
+context	balance_allofus_middle_vs_left_gnomad_extra_1e4	0.00118114683724	proportion
+context	balance_allofus_middle_vs_left_same_extra_1e3	0.000266161346912	proportion
+context	balance_allofus_middle_vs_left_same_extra_1e4	0.000666623923218	proportion
+context	balance_allofus_middle_vs_left_same_extra_positive	0.00529875317242	proportion
+context	balance_allofus_middle_vs_left_two_same_extras_1e4	5.27510972217e-05	proportion
+context	balance_allofus_middle_vs_right_allofus_extra_1e4	0.000432794243946	proportion
+context	balance_allofus_middle_vs_right_gnomad_extra_1e4	-7.64012178125e-05	proportion
+context	balance_allofus_middle_vs_right_same_extra_1e3	-0.000584679026993	proportion
+context	balance_allofus_middle_vs_right_same_extra_1e4	-0.000355566949192	proportion
+context	balance_allofus_middle_vs_right_same_extra_positive	-0.00193686917131	proportion
+context	balance_allofus_middle_vs_right_two_same_extras_1e4	1.16242651798e-05	proportion
+context	balance_gnomad_middle_vs_left_allofus_extra_1e4	0.000363825446996	proportion
+context	balance_gnomad_middle_vs_left_gnomad_extra_1e4	0.000879336388612	proportion
+context	balance_gnomad_middle_vs_left_same_extra_1e3	0.00033405126386	proportion
+context	balance_gnomad_middle_vs_left_same_extra_1e4	0.000589857995882	proportion
+context	balance_gnomad_middle_vs_left_same_extra_positive	0.00608973517842	proportion
+context	balance_gnomad_middle_vs_left_two_same_extras_1e4	3.09284879261e-05	proportion
+context	balance_gnomad_middle_vs_right_allofus_extra_1e4	-0.000433006229158	proportion
+context	balance_gnomad_middle_vs_right_gnomad_extra_1e4	-0.000287551349614	proportion
+context	balance_gnomad_middle_vs_right_same_extra_1e3	-0.000303154694266	proportion
+context	balance_gnomad_middle_vs_right_same_extra_1e4	-0.000327429341145	proportion
+context	balance_gnomad_middle_vs_right_same_extra_positive	-0.00118404336369	proportion
+context	balance_gnomad_middle_vs_right_two_same_extras_1e4	-1.73149044469e-05	proportion
+context	family_ERV1_vs_ERVL_allofus_extra_1e4	0.00134671159744	proportion
+context	family_ERV1_vs_ERVL_gnomad_extra_1e4	0.000835535698509	proportion
+context	family_ERV1_vs_ERVL_same_extra_1e3	0.00021645021645	proportion
+context	family_ERV1_vs_ERVL_same_extra_1e4	0.00101028611816	proportion
+context	family_ERV1_vs_ERVL_same_extra_positive	0.0103864930017	proportion
+context	family_ERV1_vs_ERVL_two_same_extras_1e4	0	proportion
+context	family_ERV1_vs_ERVL-MaLR_allofus_extra_1e4	0.00132060809365	proportion
+context	family_ERV1_vs_ERVL-MaLR_gnomad_extra_1e4	0.00130275209724	proportion
+context	family_ERV1_vs_ERVL-MaLR_same_extra_1e3	0.00021968894453	proportion
+context	family_ERV1_vs_ERVL-MaLR_same_extra_1e4	0.00121146582349	proportion
+context	family_ERV1_vs_ERVL-MaLR_same_extra_positive	0.0105322577317	proportion
+context	family_ERV1_vs_ERVL-MaLR_two_same_extras_1e4	5.41698767334e-05	proportion
+context	family_ERVK_vs_ERVL_allofus_extra_1e4	0.000562413047983	proportion
+context	family_ERVK_vs_ERVL_gnomad_extra_1e4	-0.000347808069147	proportion
+context	family_ERVK_vs_ERVL_same_extra_1e3	-0.000162803777048	proportion
+context	family_ERVK_vs_ERVL_same_extra_1e4	-0.000192404463784	proportion
+context	family_ERVK_vs_ERVL_same_extra_positive	0.00486043276204	proportion
+context	family_ERVK_vs_ERVL_two_same_extras_1e4	0	proportion
+context	family_ERVK_vs_ERVL-MaLR_allofus_extra_1e4	0.00177287930544	proportion
+context	family_ERVK_vs_ERVL-MaLR_gnomad_extra_1e4	0.0015745089667	proportion
+context	family_ERVK_vs_ERVL-MaLR_same_extra_1e3	-6.2268716197e-05	proportion
+context	family_ERVK_vs_ERVL-MaLR_same_extra_1e4	0.00130764304014	proportion
+context	family_ERVK_vs_ERVL-MaLR_same_extra_positive	-0.000324813956325	proportion
+context	family_ERVK_vs_ERVL-MaLR_two_same_extras_1e4	0.000106746370623	proportion
+context	region_ERV1_vs_outside_allofus_extra_1e4	0.00126771016009	proportion
+context	region_ERV1_vs_outside_gnomad_extra_1e4	0.00133529371836	proportion
+context	region_ERV1_vs_outside_same_extra_1e3	0.00024643641034	proportion
+context	region_ERV1_vs_outside_same_extra_1e4	0.00107230637387	proportion
+context	region_ERV1_vs_outside_same_extra_positive	0.00996440797736	proportion
+context	region_ERV1_vs_outside_two_same_extras_1e4	1.5115725965e-05	proportion
+context	region_ERVK_vs_outside_allofus_extra_1e4	0.00211671820397	proportion
+context	region_ERVK_vs_outside_gnomad_extra_1e4	0.00215814608849	proportion
+context	region_ERVK_vs_outside_same_extra_1e3	0.00022495861707	proportion
+context	region_ERVK_vs_outside_same_extra_1e4	0.00177893054274	proportion
+context	region_ERVK_vs_outside_same_extra_positive	0.0062398579363	proportion
+context	region_ERVK_vs_outside_two_same_extras_1e4	-2.91566005953e-05	proportion
+context	region_ERVL-MaLR_vs_outside_allofus_extra_1e4	-1.74698665367e-05	proportion
+context	region_ERVL-MaLR_vs_outside_gnomad_extra_1e4	-4.73684415546e-05	proportion
+context	region_ERVL-MaLR_vs_outside_same_extra_1e3	3.08640126382e-06	proportion
+context	region_ERVL-MaLR_vs_outside_same_extra_1e4	3.47680044274e-06	proportion
+context	region_ERVL-MaLR_vs_outside_same_extra_positive	0.00171369119942	proportion
+context	region_ERVL-MaLR_vs_outside_two_same_extras_1e4	-1.66498867209e-05	proportion
+context	region_ERVL_vs_outside_allofus_extra_1e4	-0.000395563043544	proportion
+context	region_ERVL_vs_outside_gnomad_extra_1e4	-0.000359217906876	proportion
+context	region_ERVL_vs_outside_same_extra_1e3	-9.93643768932e-05	proportion
+context	region_ERVL_vs_outside_same_extra_1e4	-0.000324568982519	proportion
+context	region_ERVL_vs_outside_same_extra_positive	0.000704319702445	proportion
+context	region_ERVL_vs_outside_two_same_extras_1e4	-2.39416750581e-06	proportion
+context	tract_1kg_inside_vs_outside_allofus_extra_1e4	-0.000170984673001	proportion
+context	tract_1kg_inside_vs_outside_gnomad_extra_1e4	-0.000108829984209	proportion
+context	tract_1kg_inside_vs_outside_same_extra_1e3	-1.1026296816e-05	proportion
+context	tract_1kg_inside_vs_outside_same_extra_1e4	-0.000110231291178	proportion
+context	tract_1kg_inside_vs_outside_same_extra_positive	-0.000772799451516	proportion
+context	tract_1kg_inside_vs_outside_two_same_extras_1e4	-3.88328949796e-06	proportion
+context	tract_ygb_inside_vs_outside_allofus_extra_1e4	-0.00193549130005	proportion
+context	tract_ygb_inside_vs_outside_gnomad_extra_1e4	-0.001970672623	proportion
+context	tract_ygb_inside_vs_outside_same_extra_1e3	-0.000313111299018	proportion
+context	tract_ygb_inside_vs_outside_same_extra_1e4	-0.00152899410577	proportion
+context	tract_ygb_inside_vs_outside_same_extra_positive	-0.0111743989941	proportion
+context	tract_ygb_inside_vs_outside_two_same_extras_1e4	-5.95699229372e-05	proportion
+balance	balance_allofus_allofus_extra_1e4	0.988158954624	BH q
+balance	balance_allofus_gnomad_extra_1e4	0.988158954624	BH q
+balance	balance_allofus_same_extra_1e3	0.988158954624	BH q
+balance	balance_allofus_same_extra_1e4	0.988158954624	BH q
+balance	balance_allofus_same_extra_positive	0.988158954624	BH q
+balance	balance_allofus_two_same_extras_1e4	0.988158954624	BH q
+balance	balance_gnomad_allofus_extra_1e4	0.988158954624	BH q
+balance	balance_gnomad_gnomad_extra_1e4	0.988158954624	BH q
+balance	balance_gnomad_same_extra_1e3	0.988158954624	BH q
+balance	balance_gnomad_same_extra_1e4	0.988158954624	BH q
+balance	balance_gnomad_same_extra_positive	0.988158954624	BH q
+balance	balance_gnomad_two_same_extras_1e4	0.988158954624	BH q
+carriers	ALT2_tested	7508	count
+carriers	ALT2_joint	3043	count
+carriers	shared_ALT2_tested	7089	count
+carriers	shared_ALT2_joint	2851	count
+carriers	shared_ALT2_no6_tested	6602	count
+carriers	shared_ALT2_no6_joint	2657	count
+carriers	regional_ALT2_tested	5455	count
+carriers	regional_ALT2_joint	2356	count
+carriers	K2_shared_ALT2_tested	6024	count
+carriers	K2_shared_ALT2_joint	2415	count
+carriers	K3_shared_ALT2_tested	1065	count
+carriers	K3_shared_ALT2_joint	436	count
+carriers	ALT3_tested	9	count
+carriers	ALT3_joint	2	count
+carriers	shared_ALT3_tested	7	count
+carriers	shared_ALT3_joint	2	count
+order	switch_margin_0.0	147	count
+order	switch_margin_2.0	30	count
+order	switch_margin_5.0	5	count
+order	switch_margin_10.0	2	count
+published_ALT2	rs11630467_oldest	1.74825175	%
+published_ALT2	rs11630467_early	2.63157895	%
+published_ALT2	rs11630467_middle	6.31463803	%
+published_ALT2	rs11630467_recent	8.38668374	%
+published_ALT2	rs11630467_modern	12.6242545	%
+QC	reference	479	count
+QC	unique_nucleotide_pair	455	count
+QC	summary_matched	452	count
+QC	rounded_X_agrees	452	count
+QC	measured	450	count
+QC	windows	4050	count
+QC	mae_q25_pp	0.0127437634296	pp
+QC	mae_median_pp	0.027885540225	pp
+QC	mae_q75_pp	0.0479182429686	pp
+QC	mae_max_pp	0.095623892454	pp
+QC	increasing	307	count
+QC	decreasing	143	count
+QC	direction_agrees	450	count
+QC	passing_records_gt_5p45	31374	count
+QC	ld_snvs	25929	count
+QC	ld_leads	484	count
+QC	eligible_published	447	count
+QC	exact_leads	362	count
+QC	groups_including_published	400	count
+QC	outside_HQ_controls	3	count
+paired_non_MHC	eligible	3772	count
+paired_non_MHC	opposing_5pp	59	count
+paired_non_MHC	within_1pp	19	count
+paired_non_MHC	no_reversal	18	count
+paired_non_MHC	ALT1_all	17	count
+paired_non_MHC	three_periods_under_95_monotone	4	count
+paired_non_MHC	gap_Holm_lt_05	1548	count
+paired_non_MHC	hits	14	count
+paired_non_MHC	ALT2_hits	4	count
+paired_non_MHC	joint	2	count
+paired_non_MHC	pointwise_sum_CI_within_1pp	5	count
+selection	jointly_testable	2826	count
+selection	ALT1_only	8	count
+selection	ALT2_only	4	count
+selection	neither	2814	count
+selection	not_jointly_testable	946	count
+architecture	primary_within_share	44.7752281957	%
+architecture	primary_loss_ALT1_only	42.3016730741	%
+architecture	all_nonMHC_within_share	44.8060199271	%
+architecture	incl_MHC_within_share	46.6691154979	%
+architecture	no_chr6_within_share	45.0220244666	%
+architecture	joint_within_share	45.2370702346	%
+architecture	joint_X_le_5.45_within_share	45.2648145995	%
+architecture	joint_X_lt_3_within_share	44.5436535657	%
+architecture	under95_within_share	44.5740364856	%
+architecture	sum_le_100_within_share	44.7752281957	%
+architecture	no_screen_within_share	44.0419723015	%
+architecture	floor_0.005_within_share	42.7742627933	%
+architecture	floor_0.02_within_share	46.9316344533	%
+architecture	floor_0.05_within_share	50.041620998	%
+architecture	midpoint_within_share	45.2628351322	%
+architecture	uncorrected_within_share	44.9960129121	%
+architecture	Hellinger_raw_within_share	47.5522879876	%
+architecture	ALT2_1_2_within_share	35.6448697413	%
+architecture	ALT2_2_5_within_share	41.5375900995	%
+architecture	ALT2_5_10_within_share	48.021468523	%
+architecture	ALT2_10_20_within_share	50.3274505023	%
+architecture	ALT2_20_100_within_share	61.4552339552	%
+architecture	top_minus_bottom_contrast_pp	25.8103642139	pp
+architecture	all_ordered_raw_ALT2_share	19.5758154536	%
+architecture	all_ordered_mean_sq_ALT1	17.6839551154	pp squared
+architecture	all_ordered_mean_sq_ALT2	4.30439977454	pp squared
+architecture	joint_abs_X2_minus_X1	0.0250803211417	X
+architecture	under95_abs_X2_minus_X1	0.0226568785614	X
+architecture	no_chr6_abs_X2_minus_X1	0.0335636966958	X
+pooling	1_observed	59.5270776812	%
+pooling	1_upper	58.7222762134	%
+pooling	2_observed	42.2130983949	%
+pooling	2_upper	32.047281462	%
+pooling	3_observed	33.9900437727	%
+pooling	3_upper	19.9553791504	%
+pooling	4_observed	28.7766692004	%
+pooling	4_upper	13.7017780093	%
+pooling	5_observed	24.9755699575	%
+pooling	5_upper	10.0019443822	%
+pooling	6_observed	22.2265210787	%
+pooling	6_upper	7.63721135421	%
+pooling	7_observed	20.0033406759	%
+pooling	7_upper	5.94779403058	%
+pooling	8_observed	18.3299447324	%
+pooling	8_upper	4.78736547779	%
+pooling	9_observed	16.6164994952	%
+pooling	9_upper	3.87434512092	%
+pooling	10_observed	15.2576166509	%
+pooling	10_upper	3.23895226129	%
+pooling	all_observed	54.1426749229	%
+pooling	all_upper	50.7666676482	%
+modern	AFR_0.01_All_of_Us	35.1276811207	%
+modern	AFR_0.01_cross	35.2397181175	%
+modern	AFR_0.01_gnomAD	35.8485010349	%
+modern	AFR_0.02_All_of_Us	38.211031088	%
+modern	AFR_0.02_cross	38.3384652088	%
+modern	AFR_0.02_gnomAD	38.9764517955	%
+modern	AFR_0.05_All_of_Us	43.5368191735	%
+modern	AFR_0.05_cross	43.9366670238	%
+modern	AFR_0.05_gnomAD	44.7310582067	%
+modern	EAS_0.01_All_of_Us	40.1172557529	%
+modern	EAS_0.01_cross	40.6044752513	%
+modern	EAS_0.01_gnomAD	41.8308527022	%
+modern	EAS_0.02_All_of_Us	42.1760073423	%
+modern	EAS_0.02_cross	42.6682938191	%
+modern	EAS_0.02_gnomAD	43.8871884274	%
+modern	EAS_0.05_All_of_Us	44.5005655137	%
+modern	EAS_0.05_cross	44.9747302205	%
+modern	EAS_0.05_gnomAD	46.2383261786	%
+precision	under95_95CI_within_1pp	0	count
+precision	under95_halfwidth_under_1pp	0	count
+regional	primary_first	21.7501539153	pp squared
+regional	primary_second	1.0071628456	pp squared
+regional	primary_difference	20.7429910697	pp squared
+regional	primary_adjacent	-0.6205981133	pp squared
+regional	equal_first	20.0909872409	pp squared
+regional	equal_second	0.605478842776	pp squared
+regional	equal_difference	19.4855083981	pp squared
+regional	equal_adjacent	0.652716954458	pp squared
+regional	all_nonMHC_first	20.9114120473	pp squared
+regional	all_nonMHC_second	0.984815817419	pp squared
+regional	all_nonMHC_difference	19.9265962299	pp squared
+regional	all_nonMHC_adjacent	-0.544485635705	pp squared
+regional	no_chr6_first	21.7322878672	pp squared
+regional	no_chr6_second	1.02191334426	pp squared
+regional	no_chr6_difference	20.710374523	pp squared
+regional	no_chr6_adjacent	-0.654390146476	pp squared
+regional	no_screen_first	21.0165573724	pp squared
+regional	no_screen_second	1.0059631758	pp squared
+regional	no_screen_difference	20.0105941966	pp squared
+regional	no_screen_adjacent	-0.655508660799	pp squared
+regional	joint_X_le_3_first	24.5613534551	pp squared
+regional	joint_X_le_3_second	0.750482405034	pp squared
+regional	joint_X_le_3_difference	23.81087105	pp squared
+regional	joint_X_le_3_adjacent	-1.39533014128	pp squared
+regional	joint_X_gt_3_first	35.1347718461	pp squared
+regional	joint_X_gt_3_second	5.46151166921	pp squared
+regional	joint_X_gt_3_difference	29.6732601768	pp squared
+regional	joint_X_gt_3_adjacent	5.0025929291	pp squared
+regional	omit_C_first	16.7720783436	pp squared
+regional	omit_C_second	-0.249040827767	pp squared
+regional	omit_C_difference	17.0211191713	pp squared
+regional	omit_C_adjacent	-0.348587813034	pp squared
+regional	omit_E_first	22.6525702337	pp squared
+regional	omit_E_second	0.672300578013	pp squared
+regional	omit_E_difference	21.9802696556	pp squared
+regional	omit_E_adjacent	2.89920564594	pp squared
+regional	omit_N_first	21.026593474	pp squared
+regional	omit_N_second	0.945654355204	pp squared
+regional	omit_N_difference	20.0809391188	pp squared
+regional	omit_N_adjacent	-1.18309315142	pp squared
+regional	omit_SE_first	22.4824902162	pp squared
+regional	omit_SE_second	1.76951392818	pp squared
+regional	omit_SE_difference	20.7129762881	pp squared
+regional	omit_SE_adjacent	-0.984044152406	pp squared
+regional	omit_SW_first	24.0639135296	pp squared
+regional	omit_SW_second	1.36503607893	pp squared
+regional	omit_SW_difference	22.6988774507	pp squared
+regional	omit_SW_adjacent	-2.39557889285	pp squared
+observed_order	All_share_of_all_composition	100	%
+observed_order	All_composition_within_group	44.7752281957	%
+observed_order	Same order_share_of_all_composition	89.9029252312	%
+observed_order	Same order_composition_within_group	43.4015839538	%
+observed_order	ALT1 leads_share_of_all_composition	88.4343631232	%
+observed_order	ALT1 leads_composition_within_group	43.1122216368	%
+observed_order	ALT2 leads_share_of_all_composition	1.46856210802	%
+observed_order	ALT2 leads_composition_within_group	72.8429355474	%
+observed_order	Order varies_share_of_all_composition	10.0970747688	%
+observed_order	Order varies_composition_within_group	62.3440114016	%
+observed_order	No screen_share_of_all_composition	97.0881455278	%
+observed_order	No screen_composition_within_group	44.0419723015	%
+observed_order	Without top 1%_share_of_all_composition	94.8046245057	%
+observed_order	Without top 1%_composition_within_group	45.0462861288	%
+observed_order	ALT1 leads by >5 pp_share_of_all_composition	72.747410362	%
+observed_order	ALT1 leads by >5 pp_composition_within_group	43.08837857	%
+regional_share	equal_early_middle_0.01	45.3258506831	%
+regional_share	omit_C_early_middle_0.01	45.549608311	%
+regional_share	omit_E_early_middle_0.01	44.9304623591	%
+regional_share	omit_N_early_middle_0.01	44.8440718346	%
+regional_share	omit_SE_early_middle_0.01	45.4180016708	%
+regional_share	omit_SW_early_middle_0.01	45.2001766752	%
+regional_share	primary_early_middle_0.01	45.1509788945	%
+regional_share	equal_early_middle_0.02	47.5277642542	%
+regional_share	omit_C_early_middle_0.02	47.7208164078	%
+regional_share	omit_E_early_middle_0.02	47.1903829725	%
+regional_share	omit_N_early_middle_0.02	47.2674297178	%
+regional_share	omit_SE_early_middle_0.02	47.6312363494	%
+regional_share	omit_SW_early_middle_0.02	47.5961914813	%
+regional_share	primary_early_middle_0.02	47.4663494605	%
+regional_share	equal_early_middle_0.05	51.1088378511	%
+regional_share	omit_C_early_middle_0.05	51.1436412298	%
+regional_share	omit_E_early_middle_0.05	51.0590061657	%
+regional_share	omit_N_early_middle_0.05	50.6786912585	%
+regional_share	omit_SE_early_middle_0.05	50.9418713936	%
+regional_share	omit_SW_early_middle_0.05	51.0392335634	%
+regional_share	primary_early_middle_0.05	50.9471150787	%
+regional_share	equal_early_recent_0.01	44.7142772513	%
+regional_share	omit_C_early_recent_0.01	44.9650395188	%
+regional_share	omit_E_early_recent_0.01	44.1787039759	%
+regional_share	omit_N_early_recent_0.01	44.6257250947	%
+regional_share	omit_SE_early_recent_0.01	45.1394478291	%
+regional_share	omit_SW_early_recent_0.01	44.9326561743	%
+regional_share	primary_early_recent_0.01	44.7377379264	%
+regional_share	equal_early_recent_0.02	46.9833779589	%
+regional_share	omit_C_early_recent_0.02	47.0034360981	%
+regional_share	omit_E_early_recent_0.02	46.6748752695	%
+regional_share	omit_N_early_recent_0.02	46.7428223719	%
+regional_share	omit_SE_early_recent_0.02	47.2917166019	%
+regional_share	omit_SW_early_recent_0.02	47.1389057696	%
+regional_share	primary_early_recent_0.02	46.9621643598	%
+regional_share	equal_early_recent_0.05	50.5663222948	%
+regional_share	omit_C_early_recent_0.05	50.6140239872	%
+regional_share	omit_E_early_recent_0.05	50.4537857403	%
+regional_share	omit_N_early_recent_0.05	49.9115356205	%
+regional_share	omit_SE_early_recent_0.05	50.5160890492	%
+regional_share	omit_SW_early_recent_0.05	50.0097732711	%
+regional_share	primary_early_recent_0.05	50.2605021753	%
+regional_share	equal_middle_recent_0.01	36.7199836005	%
+regional_share	omit_E_middle_recent_0.01	35.2742793093	%
+regional_share	omit_N_middle_recent_0.01	38.046256869	%
+regional_share	omit_SE_middle_recent_0.01	42.9144828428	%
+regional_share	omit_SW_middle_recent_0.01	41.2933782649	%
+regional_share	primary_middle_recent_0.01	39.6383122339	%
+regional_share	equal_middle_recent_0.02	36.1873632075	%
+regional_share	omit_E_middle_recent_0.02	37.5286480799	%
+regional_share	omit_N_middle_recent_0.02	38.1557025884	%
+regional_share	omit_SE_middle_recent_0.02	42.9246000327	%
+regional_share	omit_SW_middle_recent_0.02	41.9110768627	%
+regional_share	primary_middle_recent_0.02	39.85136084	%
+regional_share	equal_middle_recent_0.05	32.0513082488	%
+regional_share	omit_E_middle_recent_0.05	33.9006009697	%
+regional_share	omit_N_middle_recent_0.05	34.1876044214	%
+regional_share	omit_SE_middle_recent_0.05	41.7564530217	%
+regional_share	omit_SW_middle_recent_0.05	40.5295045754	%
+regional_share	primary_middle_recent_0.05	37.0960838161	%
+time_order	both_led	375	count
+time_order	oldest_sites	3772	count
+time_order	oldest_ALT1_leads	3475	count
+time_order	oldest_ties	44	count
+time_order	oldest_ALT2_leads	253	count
+time_order	oldest_ALT2_gt5pp	65	count
+time_order	early_sites	3772	count
+time_order	early_ALT1_leads	3614	count
+time_order	early_ties	2	count
+time_order	early_ALT2_leads	156	count
+time_order	early_ALT2_gt5pp	17	count
+time_order	middle_sites	3772	count
+time_order	middle_ALT1_leads	3711	count
+time_order	middle_ties	2	count
+time_order	middle_ALT2_leads	59	count
+time_order	middle_ALT2_gt5pp	1	count
+time_order	recent_sites	3772	count
+time_order	recent_ALT1_leads	3738	count
+time_order	recent_ties	1	count
+time_order	recent_ALT2_leads	33	count
+time_order	recent_ALT2_gt5pp	0	count
+time_order	modern_sites	3772	count
+time_order	modern_ALT1_leads	3700	count
+time_order	modern_ties	7	count
+time_order	modern_ALT2_leads	65	count
+time_order	modern_ALT2_gt5pp	0	count
+time_spectrum	REF_oldest_median	44.2307692307	%
+time_spectrum	REF_oldest_sites	94	count
+time_spectrum	REF_early_median	49.9408633945	%
+time_spectrum	REF_early_sites	94	count
+time_spectrum	REF_middle_median	47.4791169451	%
+time_spectrum	REF_middle_sites	94	count
+time_spectrum	REF_recent_median	52.1873666239	%
+time_spectrum	REF_recent_sites	94	count
+time_spectrum	REF_modern_median	48.9065606362	%
+time_spectrum	REF_modern_sites	94	count
+time_spectrum	ALT1_oldest_median	23.4265734266	%
+time_spectrum	ALT1_oldest_sites	3456	count
+time_spectrum	ALT1_early_median	23.0780603193	%
+time_spectrum	ALT1_early_sites	3456	count
+time_spectrum	ALT1_middle_median	23.09566428	%
+time_spectrum	ALT1_middle_sites	3456	count
+time_spectrum	ALT1_recent_median	23.1683027458	%
+time_spectrum	ALT1_recent_sites	3456	count
+time_spectrum	ALT1_modern_median	23.1610337972	%
+time_spectrum	ALT1_modern_sites	3456	count
+time_spectrum	ALT2_oldest_median	2.0979020979	%
+time_spectrum	ALT2_oldest_sites	3456	count
+time_spectrum	ALT2_early_median	2.45416913069	%
+time_spectrum	ALT2_early_sites	3456	count
+time_spectrum	ALT2_middle_median	2.58552108194	%
+time_spectrum	ALT2_middle_sites	3456	count
+time_spectrum	ALT2_recent_median	2.62483994878	%
+time_spectrum	ALT2_recent_sites	3456	count
+time_spectrum	ALT2_modern_median	2.68389662028	%
+time_spectrum	ALT2_modern_sites	3456	count
+time_spectrum	ALT3_oldest_median	0.699300699	%
+time_spectrum	ALT3_oldest_sites	9	count
+time_spectrum	ALT3_early_median	0.53222945	%
+time_spectrum	ALT3_early_sites	9	count
+time_spectrum	ALT3_middle_median	0.725934765	%
+time_spectrum	ALT3_middle_sites	9	count
+time_spectrum	ALT3_recent_median	0.789586001	%
+time_spectrum	ALT3_recent_sites	9	count
+time_spectrum	ALT3_modern_median	0.69582505	%
+time_spectrum	ALT3_modern_sites	9	count

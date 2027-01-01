@@ -1,0 +1,24 @@
+{
+  "trait": "t2dm",
+  "status": "complete",
+  "discovery_panels": "EUR,AFR,EAS,SAS,HIS",
+  "disco_status": "complete",
+  "disco_reason": "",
+  "outputs": [
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/t2dm/performance.tsv",
+      "size": 37039,
+      "mtime_ns": 1798465863438966000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/t2dm/contrasts.tsv",
+      "size": 23501,
+      "mtime_ns": 1798465863442490000
+    },
+    {
+      "path": "/work/sph-huangj/analysis/brics/paper/t2dm/index.tsv",
+      "size": 107,
+      "mtime_ns": 1798465863444791807
+    }
+  ]
+}

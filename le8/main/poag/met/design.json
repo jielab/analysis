@@ -1,0 +1,30 @@
+{
+  "source": "met.raw.rds",
+  "discovery": 87373,
+  "test": 59314,
+  "family1": 37934,
+  "family2": 38259,
+  "measured_features": 315,
+  "eligible": 315,
+  "outside": 0,
+  "budget": 50,
+  "modules": 6,
+  "available": [
+    "NS",
+    "YS",
+    "YS_blind",
+    "reserve",
+    "LE8_main",
+    "LE8_pairs"
+  ],
+  "reserve_definition": "Secondary molecular panel outside selected YS, not outside the eligible pool",
+  "YSP_definition": "equal-budget molecular panel outside all replicated YS-eligible markers",
+  "YSP_support": "insufficient complement or degenerate clusters",
+  "discovery_uses_disease_labels": false,
+  "restricted_pool_sizes": {
+    "LE8_main": 315,
+    "LE8_pairs": 315,
+    "PGS_only": 20
+  },
+  "upstream_imputation_possible": false
+}

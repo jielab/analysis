@@ -1,0 +1,55 @@
+[stage] height/paper
+[PRSformer] height no_completed_export | Missing /work/sph-huangj/analysis/brics/4.prsformer/main/height/test_predictions.tsv.gz, /work/sph-huangj/analysis/brics/4.prsformer/main/height/prsformer.predictions.tsv.gz
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@r13n20>
+Subject: Job 4566339: <brics.paper.height> in cluster <qmhpc> Done
+
+Job <brics.paper.height> was submitted from host <b04u17l> by user <sph-huangj> in cluster <qmhpc> at Mon Dec 28 23:56:02 2026
+Job was executed on host(s) <8*r13n20>, in queue <33>, as user <sph-huangj> in cluster <qmhpc> at Tue Dec 29 08:20:23 2026
+</work/sph-huangj> was used as the home directory.
+</work/sph-huangj/scripts/brics> was used as the working directory.
+Started at Tue Dec 29 08:20:23 2026
+Terminated at Tue Dec 29 08:22:00 2026
+Results reported at Tue Dec 29 08:22:00 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+echo '[stage] height/paper'
+export WORKFLOW_CORES=8
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+export NUMEXPR_NUM_THREADS=1
+/work/sph-huangj/.conda/envs/brics/bin/python /work/sph-huangj/scripts/brics/f/brics_driver.py worker /work/sph-huangj/analysis/brics/paper/jobs/run5 height paper
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   64.60 sec.
+    Max Memory :                                 1201 MB
+    Average Memory :                             682.62 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                6
+    Run time :                                   96 sec.
+    Turnaround time :                            30358 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file </work/sph-huangj/analysis/brics/paper/logs/run5/brics.paper.height.4566339.err> for stderr output of this job.
+

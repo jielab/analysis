@@ -1,0 +1,13 @@
+panel,variable,group,estimate,lower95,upper95,unit,source,doi,locator
+a,Mean air temperature,Parks,17.2,,,degrees C,Krol et al. 2024,10.1186/s13071-024-06120-z,Results microclimate text accompanying Fig. 6A
+a,Mean air temperature,Residential areas,18.3,,,degrees C,Krol et al. 2024,10.1186/s13071-024-06120-z,Results microclimate text accompanying Fig. 6A
+a,Maximum air temperature,Parks,22.9,,,degrees C,Krol et al. 2024,10.1186/s13071-024-06120-z,Results microclimate text accompanying Fig. 6A
+a,Maximum air temperature,Residential areas,22.9,,,degrees C,Krol et al. 2024,10.1186/s13071-024-06120-z,Results microclimate text accompanying Fig. 6A
+b,Adult females,Parks,6624,,,count,Krol et al. 2024,10.1186/s13071-024-06120-z,Results adult females text accompanying Fig. 3
+b,Adult females,Residential areas,3603,,,count,Krol et al. 2024,10.1186/s13071-024-06120-z,Results adult females text accompanying Fig. 3
+b,Egg rafts,Parks,774,,,count,Krol et al. 2024,10.1186/s13071-024-06120-z,Results egg rafts text accompanying Fig. 4
+b,Egg rafts,Residential areas,2067,,,count,Krol et al. 2024,10.1186/s13071-024-06120-z,Results egg rafts text accompanying Fig. 4
+b,Larvae,Parks,0,,,count,Krol et al. 2024,10.1186/s13071-024-06120-z,Results larval dip counts text accompanying Fig. 5A
+b,Larvae,Residential areas,665,,,count,Krol et al. 2024,10.1186/s13071-024-06120-z,Results larval dip counts text accompanying Fig. 5A
+c,Mosquito abundance,Count ratio,1.00,0.85,1.17,ratio,Tantowijoyo et al. 2022,10.1371/journal.pntd.0010284,Abstract post-deployment Ae. aegypti comparison
+c,Symptomatic dengue,Odds ratio,0.23,0.15,0.35,ratio,Utarini et al. 2021,10.1056/NEJMoa2030243,Abstract intention-to-treat aggregate odds ratio

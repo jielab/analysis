@@ -1,0 +1,187 @@
+rule,percentile,source,unit,threshold,n_fit_valid,fit_tail_n,test_missing,scope,ranking,discordant,correct,ties,accuracy
+BMI,95,bmi,kg/m2,35.3767215771,176220.0,8812.0,0.0,same_total,M1,11,7,0,0.6364813480390333
+BMI,95,bmi,kg/m2,35.3767215771,176220.0,8812.0,0.0,same_total,M2,11,8,0,0.7271849664106022
+BMI,95,bmi,kg/m2,35.3767215771,176220.0,8812.0,0.0,same_total,M3,11,8,0,0.7271643123031377
+BMI,95,bmi,kg/m2,35.3767215771,176220.0,8812.0,0.0,same_total,M4,11,9,0,0.8181840313746841
+BMI,95,bmi,kg/m2,35.3767215771,176220.0,8812.0,0.0,same_total,veto,11,7,0,0.636248872048538
+BMI,95,bmi,kg/m2,35.3767215771,176220.0,8812.0,0.0,same_total,penalty,11,9,0,0.8181840313746841
+BMI,95,bmi,kg/m2,35.3767215771,176220.0,8812.0,0.0,masked,M1,1,0,0,0.0
+BMI,95,bmi,kg/m2,35.3767215771,176220.0,8812.0,0.0,masked,M2,1,0,0,0.0
+BMI,95,bmi,kg/m2,35.3767215771,176220.0,8812.0,0.0,masked,M3,1,1,0,1.0
+BMI,95,bmi,kg/m2,35.3767215771,176220.0,8812.0,0.0,masked,M4,1,1,0,1.0
+BMI,95,bmi,kg/m2,35.3767215771,176220.0,8812.0,0.0,masked,veto,1,1,0,1.0
+BMI,95,bmi,kg/m2,35.3767215771,176220.0,8812.0,0.0,masked,penalty,1,1,0,1.0
+LDL,95,bb_LDL,mmol/L,5.048,176220.0,8831.0,0.0,same_total,M1,19,11,0,0.5786528341168933
+LDL,95,bb_LDL,mmol/L,5.048,176220.0,8831.0,0.0,same_total,M2,19,13,0,0.6840132605971723
+LDL,95,bb_LDL,mmol/L,5.048,176220.0,8831.0,0.0,same_total,M3,19,14,0,0.7368070291319394
+LDL,95,bb_LDL,mmol/L,5.048,176220.0,8831.0,0.0,same_total,M4,19,14,0,0.7368070291319394
+LDL,95,bb_LDL,mmol/L,5.048,176220.0,8831.0,0.0,same_total,veto,19,9,0,0.47379107987975383
+LDL,95,bb_LDL,mmol/L,5.048,176220.0,8831.0,0.0,same_total,penalty,19,14,0,0.7368070291319394
+LDL,95,bb_LDL,mmol/L,5.048,176220.0,8831.0,0.0,masked,M1,2,1,0,0.500342401840125
+LDL,95,bb_LDL,mmol/L,5.048,176220.0,8831.0,0.0,masked,M2,2,0,0,0.0
+LDL,95,bb_LDL,mmol/L,5.048,176220.0,8831.0,0.0,masked,M3,2,1,0,0.500342401840125
+LDL,95,bb_LDL,mmol/L,5.048,176220.0,8831.0,0.0,masked,M4,2,1,0,0.500342401840125
+LDL,95,bb_LDL,mmol/L,5.048,176220.0,8831.0,0.0,masked,veto,2,1,0,0.500342401840125
+LDL,95,bb_LDL,mmol/L,5.048,176220.0,8831.0,0.0,masked,penalty,2,1,0,0.500342401840125
+BP,95,"max(SBP,DBP FIT mid-ranks)",fraction,0.9710163432073544,176220.0,8930.0,0.0,same_total,M1,11,9,0,0.8180592626218907
+BP,95,"max(SBP,DBP FIT mid-ranks)",fraction,0.9710163432073544,176220.0,8930.0,0.0,same_total,M2,11,6,0,0.5452546315148524
+BP,95,"max(SBP,DBP FIT mid-ranks)",fraction,0.9710163432073544,176220.0,8930.0,0.0,same_total,M3,11,9,0,0.8184299831341123
+BP,95,"max(SBP,DBP FIT mid-ranks)",fraction,0.9710163432073544,176220.0,8930.0,0.0,same_total,M4,11,7,0,0.6364892457560031
+BP,95,"max(SBP,DBP FIT mid-ranks)",fraction,0.9710163432073544,176220.0,8930.0,0.0,same_total,veto,11,4,0,0.3634666850054203
+BP,95,"max(SBP,DBP FIT mid-ranks)",fraction,0.9710163432073544,176220.0,8930.0,0.0,same_total,penalty,11,7,0,0.6364892457560031
+BP,95,"max(SBP,DBP FIT mid-ranks)",fraction,0.9710163432073544,176220.0,8930.0,0.0,masked,M1,1,0,0,0.0
+BP,95,"max(SBP,DBP FIT mid-ranks)",fraction,0.9710163432073544,176220.0,8930.0,0.0,masked,M2,1,1,0,1.0
+BP,95,"max(SBP,DBP FIT mid-ranks)",fraction,0.9710163432073544,176220.0,8930.0,0.0,masked,M3,1,1,0,1.0
+BP,95,"max(SBP,DBP FIT mid-ranks)",fraction,0.9710163432073544,176220.0,8930.0,0.0,masked,M4,1,1,0,1.0
+BP,95,"max(SBP,DBP FIT mid-ranks)",fraction,0.9710163432073544,176220.0,8930.0,0.0,masked,veto,1,0,0,0.0
+BP,95,"max(SBP,DBP FIT mid-ranks)",fraction,0.9710163432073544,176220.0,8930.0,0.0,masked,penalty,1,1,0,1.0
+Any_of_3,95,"BMI, LDL, BP",count,1.0,176220.0,24771.0,0.0,same_total,M1,34,18,0,0.5292621717743456
+Any_of_3,95,"BMI, LDL, BP",count,1.0,176220.0,24771.0,0.0,same_total,M2,34,20,0,0.5880502413645226
+Any_of_3,95,"BMI, LDL, BP",count,1.0,176220.0,24771.0,0.0,same_total,M3,34,23,0,0.6763874027885367
+Any_of_3,95,"BMI, LDL, BP",count,1.0,176220.0,24771.0,0.0,same_total,M4,34,22,0,0.6469539736808603
+Any_of_3,95,"BMI, LDL, BP",count,1.0,176220.0,24771.0,0.0,same_total,veto,34,18,0,0.5293522942848365
+Any_of_3,95,"BMI, LDL, BP",count,1.0,176220.0,24771.0,0.0,same_total,penalty,34,22,0,0.6469539736808603
+Any_of_3,95,"BMI, LDL, BP",count,1.0,176220.0,24771.0,0.0,masked,M1,4,0,0,0.0
+Any_of_3,95,"BMI, LDL, BP",count,1.0,176220.0,24771.0,0.0,masked,M2,4,1,0,0.2502432451803848
+Any_of_3,95,"BMI, LDL, BP",count,1.0,176220.0,24771.0,0.0,masked,M3,4,2,0,0.4998910474250535
+Any_of_3,95,"BMI, LDL, BP",count,1.0,176220.0,24771.0,0.0,masked,M4,4,2,0,0.4998910474250535
+Any_of_3,95,"BMI, LDL, BP",count,1.0,176220.0,24771.0,0.0,masked,veto,4,2,0,0.4998735167577665
+Any_of_3,95,"BMI, LDL, BP",count,1.0,176220.0,24771.0,0.0,masked,penalty,4,2,0,0.4998910474250535
+At_least_2,95,"BMI, LDL, BP",count,2.0,176220.0,1757.0,0.0,same_total,M1,3,3,0,1.0
+At_least_2,95,"BMI, LDL, BP",count,2.0,176220.0,1757.0,0.0,same_total,M2,3,2,0,0.6664712725052876
+At_least_2,95,"BMI, LDL, BP",count,2.0,176220.0,1757.0,0.0,same_total,M3,3,3,0,1.0
+At_least_2,95,"BMI, LDL, BP",count,2.0,176220.0,1757.0,0.0,same_total,M4,3,3,0,1.0
+At_least_2,95,"BMI, LDL, BP",count,2.0,176220.0,1757.0,0.0,same_total,veto,3,1,0,0.3329115465507674
+At_least_2,95,"BMI, LDL, BP",count,2.0,176220.0,1757.0,0.0,same_total,penalty,3,3,0,1.0
+HbA1c,95,hba1c_ngsp,%,6.09365,176220.0,8846.0,0.0,same_total,M1,13,7,0,0.5382803569658993
+HbA1c,95,hba1c_ngsp,%,6.09365,176220.0,8846.0,0.0,same_total,M2,13,6,0,0.4613231069607623
+HbA1c,95,hba1c_ngsp,%,6.09365,176220.0,8846.0,0.0,same_total,M3,13,11,0,0.8460389052915838
+HbA1c,95,hba1c_ngsp,%,6.09365,176220.0,8846.0,0.0,same_total,M4,13,11,0,0.8460465405683395
+HbA1c,95,hba1c_ngsp,%,6.09365,176220.0,8846.0,0.0,same_total,veto,13,6,0,0.46142694237070314
+HbA1c,95,hba1c_ngsp,%,6.09365,176220.0,8846.0,0.0,masked,M1,2,1,0,0.4994513182470911
+HbA1c,95,hba1c_ngsp,%,6.09365,176220.0,8846.0,0.0,masked,M2,2,1,0,0.4994513182470911
+HbA1c,95,hba1c_ngsp,%,6.09365,176220.0,8846.0,0.0,masked,M3,2,1,0,0.4994513182470911
+HbA1c,95,hba1c_ngsp,%,6.09365,176220.0,8846.0,0.0,masked,M4,2,1,0,0.4994513182470911
+HbA1c,95,hba1c_ngsp,%,6.09365,176220.0,8846.0,0.0,masked,veto,2,1,0,0.4994513182470911
+nonHDL,95,nonhdl,mg/dL,236.04168,176220.0,8832.0,0.0,same_total,M1,17,10,0,0.587953172886804
+nonHDL,95,nonhdl,mg/dL,236.04168,176220.0,8832.0,0.0,same_total,M2,17,12,0,0.7057225215771131
+nonHDL,95,nonhdl,mg/dL,236.04168,176220.0,8832.0,0.0,same_total,M3,17,12,0,0.7059159623349048
+nonHDL,95,nonhdl,mg/dL,236.04168,176220.0,8832.0,0.0,same_total,M4,17,11,0,0.6470311157886749
+nonHDL,95,nonhdl,mg/dL,236.04168,176220.0,8832.0,0.0,same_total,veto,17,7,0,0.4118452471941895
+nonHDL,95,nonhdl,mg/dL,236.04168,176220.0,8832.0,0.0,masked,M1,1,0,0,0.0
+nonHDL,95,nonhdl,mg/dL,236.04168,176220.0,8832.0,0.0,masked,M2,1,0,0,0.0
+nonHDL,95,nonhdl,mg/dL,236.04168,176220.0,8832.0,0.0,masked,M3,1,0,0,0.0
+nonHDL,95,nonhdl,mg/dL,236.04168,176220.0,8832.0,0.0,masked,M4,1,0,0,0.0
+nonHDL,95,nonhdl,mg/dL,236.04168,176220.0,8832.0,0.0,masked,veto,1,0,0,0.0
+BMI,99,bmi,kg/m2,41.1522633745,176220.0,1764.0,0.0,same_total,M1,1,0,0,0.0
+BMI,99,bmi,kg/m2,41.1522633745,176220.0,1764.0,0.0,same_total,M2,1,0,0,0.0
+BMI,99,bmi,kg/m2,41.1522633745,176220.0,1764.0,0.0,same_total,M3,1,1,0,1.0
+BMI,99,bmi,kg/m2,41.1522633745,176220.0,1764.0,0.0,same_total,M4,1,1,0,1.0
+BMI,99,bmi,kg/m2,41.1522633745,176220.0,1764.0,0.0,same_total,veto,1,1,0,1.0
+BMI,99,bmi,kg/m2,41.1522633745,176220.0,1764.0,0.0,same_total,penalty,1,1,0,1.0
+LDL,99,bb_LDL,mmol/L,5.769,176220.0,1767.0,0.0,same_total,M1,3,1,0,0.3329797088461388
+LDL,99,bb_LDL,mmol/L,5.769,176220.0,1767.0,0.0,same_total,M2,3,3,0,1.0
+LDL,99,bb_LDL,mmol/L,5.769,176220.0,1767.0,0.0,same_total,M3,3,2,0,0.6664888791131713
+LDL,99,bb_LDL,mmol/L,5.769,176220.0,1767.0,0.0,same_total,M4,3,2,0,0.6664888791131713
+LDL,99,bb_LDL,mmol/L,5.769,176220.0,1767.0,0.0,same_total,veto,3,2,0,0.6664888791131713
+LDL,99,bb_LDL,mmol/L,5.769,176220.0,1767.0,0.0,same_total,penalty,3,2,0,0.6664888791131713
+BP,99,"max(SBP,DBP FIT mid-ranks)",fraction,0.9945664510271252,176220.0,1812.0,0.0,same_total,M1,3,2,0,0.6664443989668554
+BP,99,"max(SBP,DBP FIT mid-ranks)",fraction,0.9945664510271252,176220.0,1812.0,0.0,same_total,M2,3,2,0,0.6664443989668554
+BP,99,"max(SBP,DBP FIT mid-ranks)",fraction,0.9945664510271252,176220.0,1812.0,0.0,same_total,M3,3,2,0,0.6670743264507716
+BP,99,"max(SBP,DBP FIT mid-ranks)",fraction,0.9945664510271252,176220.0,1812.0,0.0,same_total,M4,3,1,0,0.33351872541762706
+BP,99,"max(SBP,DBP FIT mid-ranks)",fraction,0.9945664510271252,176220.0,1812.0,0.0,same_total,veto,3,0,0,0.0
+BP,99,"max(SBP,DBP FIT mid-ranks)",fraction,0.9945664510271252,176220.0,1812.0,0.0,same_total,penalty,3,1,0,0.33351872541762706
+Any_of_3,99,"BMI, LDL, BP",count,1.0,176220.0,5232.0,0.0,same_total,M1,7,4,0,0.5711403562846813
+Any_of_3,99,"BMI, LDL, BP",count,1.0,176220.0,5232.0,0.0,same_total,M2,7,6,0,0.8570559595456823
+Any_of_3,99,"BMI, LDL, BP",count,1.0,176220.0,5232.0,0.0,same_total,M3,7,5,0,0.7143676929861071
+Any_of_3,99,"BMI, LDL, BP",count,1.0,176220.0,5232.0,0.0,same_total,M4,7,4,0,0.5714236525317894
+Any_of_3,99,"BMI, LDL, BP",count,1.0,176220.0,5232.0,0.0,same_total,veto,7,3,0,0.42849541498847055
+Any_of_3,99,"BMI, LDL, BP",count,1.0,176220.0,5232.0,0.0,same_total,penalty,7,4,0,0.5714236525317894
+HbA1c,99,hba1c_ngsp,%,7.6766,176220.0,1767.0,0.0,same_total,M1,2,1,0,0.4999243286916183
+HbA1c,99,hba1c_ngsp,%,7.6766,176220.0,1767.0,0.0,same_total,M2,2,1,0,0.5000756713083818
+HbA1c,99,hba1c_ngsp,%,7.6766,176220.0,1767.0,0.0,same_total,M3,2,2,0,1.0
+HbA1c,99,hba1c_ngsp,%,7.6766,176220.0,1767.0,0.0,same_total,M4,2,2,0,1.0
+HbA1c,99,hba1c_ngsp,%,7.6766,176220.0,1767.0,0.0,same_total,veto,2,2,0,1.0
+nonHDL,99,nonhdl,mg/dL,271.69542,176220.0,1764.0,0.0,same_total,M1,3,1,0,0.3329797088461388
+nonHDL,99,nonhdl,mg/dL,271.69542,176220.0,1764.0,0.0,same_total,M2,3,3,0,1.0
+nonHDL,99,nonhdl,mg/dL,271.69542,176220.0,1764.0,0.0,same_total,M3,3,2,0,0.6664888791131713
+nonHDL,99,nonhdl,mg/dL,271.69542,176220.0,1764.0,0.0,same_total,M4,3,2,0,0.6664888791131713
+nonHDL,99,nonhdl,mg/dL,271.69542,176220.0,1764.0,0.0,same_total,veto,3,2,0,0.6664888791131713
+diet,0,,,0.0,,,,same_total,M1,2,1,0,0.5
+diet,0,,,0.0,,,,same_total,M2,2,2,0,1.0
+diet,0,,,0.0,,,,same_total,M3,2,1,0,0.5
+diet,0,,,0.0,,,,same_total,M4,2,1,0,0.5
+diet,0,,,0.0,,,,same_total,veto,2,2,0,1.0
+diet,0,,,0.0,,,,same_total,penalty,2,1,0,0.5
+smoke,0,,,0.0,,,,same_total,M1,29,21,0,0.7239851617448473
+smoke,0,,,0.0,,,,same_total,M2,29,23,0,0.7929778811668541
+smoke,0,,,0.0,,,,same_total,M3,29,21,0,0.7240723243676066
+smoke,0,,,0.0,,,,same_total,M4,29,21,0,0.7241233616319032
+smoke,0,,,0.0,,,,same_total,veto,29,20,0,0.6896485354844295
+smoke,0,,,0.0,,,,same_total,penalty,29,22,0,0.7585854741195865
+smoke,0,,,0.0,,,,masked,M1,2,2,0,1.0
+smoke,0,,,0.0,,,,masked,M2,2,2,0,1.0
+smoke,0,,,0.0,,,,masked,M3,2,2,0,1.0
+smoke,0,,,0.0,,,,masked,M4,2,2,0,1.0
+smoke,0,,,0.0,,,,masked,veto,2,2,0,1.0
+smoke,0,,,0.0,,,,masked,penalty,2,2,0,1.0
+sleep,0,,,0.0,,,,same_total,M1,2,1,0,0.49967169489483665
+sleep,0,,,0.0,,,,same_total,M2,2,1,0,0.49967169489483665
+sleep,0,,,0.0,,,,same_total,M3,2,2,0,1.0
+sleep,0,,,0.0,,,,same_total,M4,2,2,0,1.0
+sleep,0,,,0.0,,,,same_total,veto,2,2,0,1.0
+sleep,0,,,0.0,,,,same_total,penalty,2,2,0,1.0
+bmi,0,,,0.0,,,,same_total,M1,3,2,0,0.6667735806547431
+bmi,0,,,0.0,,,,same_total,M2,3,2,0,0.6667735806547431
+bmi,0,,,0.0,,,,same_total,M3,3,3,0,1.0
+bmi,0,,,0.0,,,,same_total,M4,3,3,0,1.0
+bmi,0,,,0.0,,,,same_total,veto,3,2,0,0.6668042952231602
+bmi,0,,,0.0,,,,same_total,penalty,3,3,0,1.0
+nonhdl,0,,,0.0,,,,same_total,M1,33,23,0,0.6968067831628082
+nonhdl,0,,,0.0,,,,same_total,M2,33,20,0,0.6059958510322273
+nonhdl,0,,,0.0,,,,same_total,M3,33,28,0,0.8485375018639287
+nonhdl,0,,,0.0,,,,same_total,M4,33,23,0,0.6970498742300464
+nonhdl,0,,,0.0,,,,same_total,veto,33,18,0,0.5454764089578563
+nonhdl,0,,,0.0,,,,same_total,penalty,33,24,0,0.7273380422457033
+nonhdl,0,,,0.0,,,,masked,M1,5,3,0,0.6001542873765919
+nonhdl,0,,,0.0,,,,masked,M2,5,2,0,0.40009160704562896
+nonhdl,0,,,0.0,,,,masked,M3,5,3,0,0.600183378729458
+nonhdl,0,,,0.0,,,,masked,M4,5,4,0,0.7999722392536897
+nonhdl,0,,,0.0,,,,masked,veto,5,3,0,0.5999153871545135
+nonhdl,0,,,0.0,,,,masked,penalty,5,4,0,0.7999722392536897
+hba1c,0,,,0.0,,,,same_total,M1,1,1,0,1.0
+hba1c,0,,,0.0,,,,same_total,M2,1,0,0,0.0
+hba1c,0,,,0.0,,,,same_total,M3,1,1,0,1.0
+hba1c,0,,,0.0,,,,same_total,M4,1,1,0,1.0
+hba1c,0,,,0.0,,,,same_total,veto,1,1,0,1.0
+hba1c,0,,,0.0,,,,same_total,penalty,1,1,0,1.0
+bp,0,,,0.0,,,,same_total,M1,19,15,0,0.7894298616057926
+bp,0,,,0.0,,,,same_total,M2,19,13,0,0.6841400434274254
+bp,0,,,0.0,,,,same_total,M3,19,14,0,0.7369905775412959
+bp,0,,,0.0,,,,same_total,M4,19,12,0,0.6317241597651134
+bp,0,,,0.0,,,,same_total,veto,19,7,0,0.36833220944574097
+bp,0,,,0.0,,,,same_total,penalty,19,13,0,0.6843184234588614
+bp,0,,,0.0,,,,masked,M1,4,2,0,0.4997948504226377
+bp,0,,,0.0,,,,masked,M2,4,3,0,0.7499280146839743
+bp,0,,,0.0,,,,masked,M3,4,3,0,0.7499280146839743
+bp,0,,,0.0,,,,masked,M4,4,3,0,0.7499280146839743
+bp,0,,,0.0,,,,masked,veto,4,1,0,0.25007198531602576
+bp,0,,,0.0,,,,masked,penalty,4,3,0,0.7499280146839743
+any_zero,0,,,,,,,same_total,M1,51,30,0,0.5881520404293435
+any_zero,0,,,,,,,same_total,M2,51,31,0,0.6077225550123331
+any_zero,0,,,,,,,same_total,M3,51,32,0,0.6274767782738837
+any_zero,0,,,,,,,same_total,M4,51,28,0,0.5490886437514724
+any_zero,0,,,,,,,same_total,veto,51,29,0,0.5686340880132248
+any_zero,0,,,,,,,same_total,penalty,51,29,0,0.5686725743955604
+any_zero,0,,,,,,,masked,M1,9,3,0,0.3332575303008379
+any_zero,0,,,,,,,masked,M2,9,4,0,0.4444155944363414
+any_zero,0,,,,,,,masked,M3,9,5,0,0.5555626334153282
+any_zero,0,,,,,,,masked,M4,9,5,0,0.5554098575701544
+any_zero,0,,,,,,,masked,veto,9,6,0,0.6665258075934897
+any_zero,0,,,,,,,masked,penalty,9,5,0,0.5554098575701544
+two_zero,0,,,,,,,same_total,M1,13,12,0,0.9229982238530591
+two_zero,0,,,,,,,same_total,M2,13,12,0,0.92318144623579
+two_zero,0,,,,,,,same_total,M3,13,10,0,0.7691630467825532
+two_zero,0,,,,,,,same_total,M4,13,10,0,0.7692769152653998
+two_zero,0,,,,,,,same_total,veto,13,9,0,0.6923593295406147
+two_zero,0,,,,,,,same_total,penalty,13,11,0,0.8461648229294942
